@@ -31,9 +31,17 @@ let ready = null;
 const init = () =>
   (ready ||= (async () => {
     try {
-      const r = await fetch('/api/config');
-      if (!r.ok) return;
-      const c = await r.json();
+      let c = {};
+      try {
+        const r = await fetch('/api/config'); // our Node server
+        if (r.ok && (r.headers.get('content-type') || '').includes('json')) c = await r.json();
+      } catch {}
+      if (!c.url) {
+        try {
+          const r = await fetch('config.json'); // static hosting (GitHub Pages), written at build time
+          if (r.ok && (r.headers.get('content-type') || '').includes('json')) c = await r.json();
+        } catch {}
+      }
       if (c.url && c.anonKey) sb = createClient(c.url, c.anonKey, { auth: { persistSession: true, autoRefreshToken: true, flowType: 'pkce', detectSessionInUrl: true } });
     } catch {}
   })());
