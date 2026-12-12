@@ -14,7 +14,7 @@ const NAV = [
   { key: 'profile', path: '/profile', icon: 'user', label: 'Профиль', short: 'Профиль' },
 ];
 
-export function shell(active, body, { title = '', wide = false } = {}) {
+export function shell(active, body, { title = '', wide = false, cls = '' } = {}) {
   const u = store.user;
   const s = stats(u);
   return html`<div class="app">
@@ -39,7 +39,7 @@ export function shell(active, body, { title = '', wide = false } = {}) {
           <a class="avatar" href="#/profile" aria-label="Профиль">${esc(initials(u.name))}</a>
         </div>
       </header>
-      <main class="content ${wide ? 'wide' : ''}" id="content">${body}</main>
+      <main class="content ${wide ? 'wide' : ''} ${cls}" id="content">${body}</main>
     </div>
     <nav class="bottom-nav" aria-label="Мобильді навигация">
       ${NAV.filter((n) => n.key !== 'profile').map((n) => `<a class="bn-item ${active === n.key ? 'active' : ''}" href="#${n.path}">${icon(n.icon, 22)}<span>${n.short}</span></a>`)}

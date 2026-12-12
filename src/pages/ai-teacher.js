@@ -6,7 +6,7 @@ import { bar, badge, empty } from '../components/widgets.js';
 import { LESSONS, lessonById } from '../data/curriculum.js';
 import { nextLesson, topMistakes, currentLevelLabel, stats } from '../services/progress.js';
 import { askTeacher, aiStatus, greetingMessage, SUGGESTIONS } from '../services/ai.js';
-import { on, onForm, actions, onChange, rerender, toast, confirmModal } from '../core/ui.js';
+import { on, onForm, actions, onChange, rerender, toast, confirmModal, openModal, closeModal } from '../core/ui.js';
 
 const A = { busy: false, pending: null, lessonId: null, greet: null, greetUid: null };
 
@@ -84,7 +84,7 @@ export const aiTeacher = {
           <header class="chat-head">
             <span class="m-av bot lg">${icon('bot', 22)}</span>
             <div><b>Max AI</b><span class="online"><i></i>Онлайн · ${aiStatus.live ? 'Max AI' : 'Max AI · демо'}</span></div>
-            <div class="chat-topic">${icon('book', 15)}<span>${esc(lesson.title)}</span></div>
+            <button type="button" class="chat-topic" data-act="topic-open" aria-label="Сабақ тақырыбы: ${esc(lesson.title)}" title="Сабақ тақырыбын таңдау">${icon('book', 16)}<span>${esc(lesson.title)}</span></button>
             <button class="icon-btn" data-act="chat-clear" aria-label="Чатты тазалау" title="Чатты тазалау">${icon('trash', 18)}</button>
           </header>
           <div class="chat-scroll" id="chat-scroll">
@@ -94,7 +94,7 @@ export const aiTeacher = {
           <div class="chat-suggest">${SUGGESTIONS.map((t) => `<button class="chip-btn" data-act="chat-suggest" data-t="${esc(t)}" ${A.busy ? 'disabled' : ''}>${esc(t)}</button>`)}</div>
           <form class="chat-input" data-form="chat">
             <button type="button" class="icon-btn" data-act="chat-mic" aria-label="Дауыспен енгізу">${icon('mic', 20)}</button>
-            <textarea id="ai-input" name="msg" rows="1" data-keep="ai-input" data-enter="chat-submit" placeholder="Сұрақ қой немесе ағылшынша сөйлем жаз…" aria-label="Хабарлама"></textarea>
+            <textarea id="ai-input" name="msg" rows="1" data-keep="ai-input" data-enter="chat-submit" placeholder="Сұрақ қой немесе сөйлем жаз…" aria-label="Хабарлама"></textarea>
             <button class="btn primary send" ${A.busy ? 'disabled' : ''} aria-label="Жіберу">${icon('send', 18)}</button>
           </form>
         </section>
@@ -124,7 +124,7 @@ export const aiTeacher = {
           </div>
         </aside>
       </div>`;
-    return shell('ai', body, { title: 'AI мұғалім', wide: true });
+    return shell('ai', body, { title: 'AI мұғалім', wide: true, cls: 'ai-page' });
   },
   mount() {
     const sc = document.getElementById('chat-scroll');
@@ -186,3 +186,28 @@ onChange('ai-topic', (el) => {
   rerender();
 });
 onForm('chat', () => document.querySelector('[data-enter="chat-submit"]') && actions['chat-submit']());
+
+// Mobile: lesson topic picker (the side panel is hidden on phones)
+on('topic-open', () => {
+  const cur = lessonById(A.lessonId) || LESSONS[0];
+  const groups = ['A0', 'A1']
+    .map((lv) => {
+      const items = LESSONS.filter((l) => l.level === lv);
+      return items.length ? `<div class="tp-group">${lv}</div>${items.map((l) => `<button class="tp-item ${l.id === cur.id ? 'on' : ''}" data-act="topic-pick" data-id="${l.id}"><span><b>${esc(l.title)}</b><small>${esc(l.kk)}</small></span>${l.id === cur.id ? icon('check', 18) : ''}</button>`).join('')}` : '';
+    })
+    .join('');
+  openModal(html`<h3 class="modal-title">Сабақ тақырыбы</h3>
+    <p class="muted small">AI осы тақырып бойынша түсіндіреді және жаттығу береді.</p>
+    <button class="btn primary block" data-act="topic-explain">${icon('bulb', 16)}«${esc(cur.title)}» түсіндір</button>
+    <div class="tp-list">${groups}</div>`);
+});
+on('topic-pick', (el) => {
+  A.lessonId = el.dataset.id;
+  closeModal();
+  rerender();
+  toast('Тақырып: ' + lessonById(A.lessonId).title, 'info');
+});
+on('topic-explain', () => {
+  closeModal();
+  send(`${lessonById(A.lessonId).title} тақырыбын түсіндір`);
+});
