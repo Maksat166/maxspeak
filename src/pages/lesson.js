@@ -39,7 +39,7 @@ function evaluate(ex, c) {
     const yours = c.picked.map((i) => c.bank.find((b) => b.i === i).w).join(' ');
     return { ok: normalize(yours) === normalize(ex.sentence), yours, correct: ex.sentence, label: 'Сөйлем құрау' };
   }
-  if (ex.type === 'speak') return { ok: true, yours: `${c.score}%`, correct: ex.text, label: `Айт: ${ex.text}` };
+  if (ex.type === 'speak') return { ok: true, yours: 'Айттым', correct: ex.text, label: `Айт: ${ex.text}` };
   const n = normalize(c.text);
   const ok = (ex.accepted && ex.accepted.map(normalize).includes(n)) || (ex.any && ex.any.some((p) => n.includes(p))) || (ex.must && ex.must.every((p) => n.includes(p)));
   return { ok: !!ok, yours: c.text, correct: ex.model, label: ex.prompt };
@@ -70,8 +70,8 @@ function exercise(q) {
       <div class="speak-card"><p class="speak-en">${esc(ex.text)}</p>${ex.tr ? `<p class="muted">${esc(ex.tr)}</p>` : ''}<button class="btn ghost sm" data-act="say" data-say="${esc(ex.text)}">${icon('volume', 16)}Үлгіні тыңда</button></div>
       <div class="mic-zone">
         <button class="mic ${c.speak}" data-act="q-mic" ${c.speak === 'rec' || lock ? 'disabled' : ''} aria-label="Жазуды бастау">${icon('mic', 30)}</button>
-        ${c.speak === 'rec' ? `<div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="muted small">Тыңдап жатырмын…</p>` : c.speak === 'done' ? `<p class="speak-score">${icon('check', 18)}Айтылуы: <b>${c.score}%</b></p>` : `<p class="muted small">Микрофонды бас және фразаны айт</p>`}
-        <p class="demo-note">Демо режим: нақты дауыс тану кейін қосылады</p>
+        ${c.speak === 'rec' ? `<div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="muted small">Тыңдап жатырмын…</p>` : c.speak === 'done' ? `<p class="speak-score">${icon('check', 18)}Дауыстап айттың. <b>Жарайсың!</b></p>` : `<p class="muted small">Микрофонды бас, фразаны дауыстап айт</p>`}
+        <p class="demo-note">Айтылымды автоматты бағаламаймын: өзің үлгімен салыстыр</p>
       </div>`;
   } else {
     inner = html`<h3 class="q-text">${esc(ex.prompt)}</h3><textarea class="write-in ${lock ? (c.ok ? 'right' : 'wrong') : ''}" id="write" rows="3" data-input="q-text" data-keep="write" placeholder="Ағылшынша жаз…" ${lock ? 'disabled' : ''}>${esc(c.text)}</textarea>`;

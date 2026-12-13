@@ -16,6 +16,7 @@ export const newUser = ({ name, email, password }) => ({
     flags: {}, // lessonId -> {video, theory, vocab}
   },
   plan: { tasks: [], confirmed: false },
+  practice: { level: null, tasks: {}, stats: {} }, // «Практика»: tasks[id] = {ok, n, at, self?}, stats['A0.listening'] = {a, c, last}
   mistakes: [], // {id, lessonId, topic, q, yours, correct, why, date}
   activity: [], // {key, date, minutes, xp}
   chat: [],

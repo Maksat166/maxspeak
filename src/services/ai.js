@@ -4,6 +4,7 @@ import { LESSONS, lessonById, VOCAB_INDEX } from '../data/curriculum.js';
 import { delay, uid } from '../core/utils.js';
 import { nextLesson, topMistakes } from './progress.js';
 import { api } from './api.js';
+import { practiceLevel } from './practice.js';
 
 // ---- English error detection (rules) ----
 const third = { go: 'goes', do: 'does', watch: 'watches', study: 'studies', have: 'has' };
@@ -159,7 +160,10 @@ export function recommend(u) {
   const top = topMistakes(u, 1)[0];
   const n = nextLesson(u);
   if (top && top.count >= 2) {
-    return { title: `«${top.topic}» тақырыбын қайталауды ұсынамын`, text: `Соңғы жаттығуларда осы тақырып бойынша ${top.count} қате жібердің. 10 минуттық қайталау нәтижені жақсартады.`, cta: { label: 'Қайталау сабағын ашу', path: `/lesson/${top.lessonId}?tab=practice` }, lessonId: top.lessonId, topic: top.topic };
+    const text = `Соңғы жаттығуларда осы тақырып бойынша ${top.count} қате жібердің. 10 минуттық қайталау нәтижені жақсартады.`;
+    const title = `«${top.topic}» тақырыбын қайталауды ұсынамын`;
+    if (!top.lessonId) return { title, text, cta: { label: 'Практикаға өту', path: '/practice' } }; // practice-only topic (e.g. A2)
+    return { title, text, cta: { label: 'Қайталау сабағын ашу', path: `/lesson/${top.lessonId}?tab=practice` }, lessonId: top.lessonId, topic: top.topic };
   }
   if (n) return { title: `Келесі қадам: ${n.title}`, text: `Сабақ шамамен ${n.minutes} минут. Алдымен видео мен теорияны қара, содан кейін жаттығуды орында.`, cta: { label: 'Сабақты бастау', path: `/lesson/${n.id}` }, lessonId: n.id };
   return { title: 'Керемет нәтиже!', text: 'Барлық A0–A1 сабақтары аяқталды. Қателерді қайталап, AI-мен сөйлесу практикасын жалғастыр.', cta: { label: 'AI-мен сөйлесу', path: '/ai' } };
@@ -180,7 +184,7 @@ export async function askTeacher(message, ctx) {
       body: JSON.stringify({
         message,
         history: u.chat.slice(-9, -1).map((m) => ({ role: m.role, text: m.text })),
-        context: { level: u.profile.level, goal: u.profile.goal, lesson: l ? `${l.title} (${l.kk})` : '-', mistakes: u.mistakes.slice(0, 3).map((m) => `${m.topic}: ${m.yours} → ${m.correct}`) },
+        context: { level: practiceLevel(u), goal: u.profile.goal, lesson: l ? `${l.title} (${l.kk})` : '-', mistakes: u.mistakes.slice(0, 3).map((m) => `${m.topic}: ${m.yours} → ${m.correct}`) },
       }),
     });
     if (r.status === 429) {

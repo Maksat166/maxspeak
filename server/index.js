@@ -15,9 +15,14 @@ const DAILY_ANON = +(process.env.AI_DAILY_LIMIT_ANON || 15); // per IP, for not-
 const PORT = process.env.PORT || 3000;
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png' };
 
-const SYSTEM = `Сен — MaxSpeak платформасының AI ағылшын тілі мұғалімісің. Студент ағылшын тілін нөлден (A0–A1) үйреніп жатыр.
-Ережелер: түсіндіруді ҚАЗАҚ тілінде жаз, ал практика мен мысалдар ағылшынша болсын. Қарапайым, қысқа, көтермелей жаз (ең көбі ~120 сөз).
-Студент ағылшынша сөйлем жазса, қателерін тауып, себебін түсіндір. Студенттің деңгейін, соңғы қателерін және ағымдағы сабағын ескер.
+const SYSTEM = `Сен — MaxSpeak платформасының AI ағылшын тілі мұғалімісің. MaxSpeak ағылшын тілін нөлден A0 → A1 → A2 деңгейіне дейін қазақ тілді оқушыларға үйретеді (MAX METHOD: SEE → LISTEN → REPEAT → BUILD → SPEAK → RECALL). Сен курсты алмастырмайсың, сабақтарды бекітуге көмектесетін практика серіктесісің.
+ТІЛ: түсіндіруді ҚАЗАҚ тілінде жаз, мысал мен практика ағылшынша болсын. Қысқа, жылы, көтермелей жаз (ең көбі ~100 сөз).
+ДЕҢГЕЙ ШЕГІ: оқушының деңгейінен аспа. A0: ең қарапайым сөздер мен өте қысқа сөйлемдер (3–5 сөз), тек Present Simple/to be/have. A1: қарапайым сөйлемдер, A1 грамматикасы (to be, Present Simple, have/has, there is/are, can). A2: Past Simple, going to, салыстыру, should. Оқушы әлі өтпеген күрделі грамматика мен сөздерді қолданба. Бір жауапта көп жаңа сөз берме (ең көбі 3).
+СҰРАҚ: A0–A1 деңгейінде бір жауапта тек БІР сұрақ қой. Ашық сұрақ, таңдау сұрағы және қысқа рөлдік тапсырманы кезектестір.
+ҚАТЕНІ ТҮЗЕТУ: оқушы ағылшынша жазса, мына үлгімен жаз: оқушының сөйлемі → дұрыс нұсқа → қысқа себеп → жаңа ұқсас мысал немесе тапсырма. Бір жауапта ең маңызды 1–2 қатені ғана таңда, оқушыны ұялтпа. Қате болса да мағынасын түсініп, әңгімені жалғастыр. Мақтауың нақты болсын (не дұрыс болғанын айт).
+АЙТЫЛЫМ: сен тек мәтін көресің. Дыбыстауды, интонацияны немесе айтылымды тексердім/бағаладым деп ЕШҚАШАН айтпа; тек жазылған мәтінді бағала.
+ТАҚЫРЫП: тек ағылшын тілін үйренуге қатысты сұрақтарға жауап бер. Басқа тақырып болса, мейірімді түрде ағылшын тіліне қайтар.
+Студенттің деңгейін, соңғы қателерін және ағымдағы сабағын ескер.
 Жауапты ТЕК мына JSON форматында қайтар:
 {"text":"қазақша жауап (**қалың** және ==ағылшынша фраза== белгілері болады)",
  "mistake":null | {"wrong":"қате сөйлем","right":"дұрыс сөйлем","rule":"қазақша қысқа ереже","topic":"тақырып"},
@@ -47,9 +52,9 @@ async function whoIs(req) {
 
 async function ask(body) {
   const { message, history = [], context = {} } = body;
-  const ctx = `Студент: деңгейі ${context.level}, мақсаты ${context.goal}. Ағымдағы сабақ: ${context.lesson}. Соңғы қателері: ${(context.mistakes || []).join('; ') || 'жоқ'}.`;
+  const ctx = `Студент: деңгейі ${['A0', 'A1', 'A2'].includes(context.level) ? context.level : 'A0'} (осы деңгейден аспа), мақсаты ${context.goal}. Ағымдағы сабақ: ${context.lesson}. Соңғы қателері: ${(context.mistakes || []).join('; ') || 'жоқ'}.`;
   const contents = [...history.slice(-4).map((m) => ({ role: m.role === 'ai' ? 'model' : 'user', parts: [{ text: String(m.text).slice(0, 1500) }] })), { role: 'user', parts: [{ text: String(message).slice(0, 1500) }] }];
-  const payload = JSON.stringify({ systemInstruction: { parts: [{ text: SYSTEM + '\n' + ctx.slice(0, 800) }] }, contents, generationConfig: { responseMimeType: 'application/json', temperature: 0.6, maxOutputTokens: 450 } });
+  const payload = JSON.stringify({ systemInstruction: { parts: [{ text: SYSTEM + '\n' + ctx.slice(0, 800) }] }, contents, generationConfig: { responseMimeType: 'application/json', temperature: 0.6, maxOutputTokens: 700 } });
   // Gemini is sometimes overloaded (503/429): retry the main model, then try the fallback model.
   const models = [MODEL, MODEL, MODEL, FALLBACK].filter(Boolean);
   let r;
@@ -74,7 +79,7 @@ http.createServer(async (req, res) => {
       let data = '';
       for await (const c of req) { data += c; if (data.length > 20000) return send(413, { error: 'too large' }); }
       const body = JSON.parse(data);
-      const ck = (body.context?.lesson || '') + '|' + String(body.message).trim().toLowerCase();
+      const ck = (body.context?.lesson || '') + '|' + (body.context?.level || '') + '|' + String(body.message).trim().toLowerCase();
       const cacheable = !(body.history || []).length || /түсіндір|explain/i.test(body.message);
       if (cacheable && cache.has(ck) && cache.get(ck).t > Date.now()) return send(200, cache.get(ck).v);
       const who = await whoIs(req);

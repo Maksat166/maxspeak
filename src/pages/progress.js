@@ -68,7 +68,7 @@ export const progress = {
         </section>
         <section class="card">
           <div class="card-head"><h3>Жиі кездесетін қателер</h3></div>
-          ${mis.length ? `<div class="mis-list">${mis.map((t) => `<div class="mis"><div class="row-between"><b>${esc(t.topic)}</b>${badge(t.count + ' рет', 'red')}</div><div class="mini-fix"><s>${esc(t.items[0].yours)}</s><span>→</span><b>${esc(t.items[0].correct)}</b></div><a class="link" href="#/lesson/${t.lessonId}?tab=practice">Қайталау ${icon('right', 15)}</a></div>`).join('')}</div>`
+          ${mis.length ? `<div class="mis-list">${mis.map((t) => `<div class="mis"><div class="row-between"><b>${esc(t.topic)}</b>${badge(t.count + ' рет', 'red')}</div><div class="mini-fix"><s>${esc(t.items[0].yours)}</s><span>→</span><b>${esc(t.items[0].correct)}</b></div><a class="link" href="#${t.lessonId ? `/lesson/${t.lessonId}?tab=practice` : '/practice'}">Қайталау ${icon('right', 15)}</a></div>`).join('')}</div>`
             : empty('smile', 'Қате жоқ', 'Қателер жаттығу кезінде осында жиналады.')}
         </section>
         <section class="card ai-card">
