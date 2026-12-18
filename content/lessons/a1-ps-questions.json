@@ -1,0 +1,390 @@
+{
+ "id": "a1-ps-questions",
+ "title": "Do / Does questions",
+ "kk": "Do / Does сұрақтары",
+ "minutes": 22,
+ "skills": [
+  "reading",
+  "listening",
+  "speaking",
+  "writing"
+ ],
+ "intro": "Бүгін Present Simple-де сұрақ қоюды үйренесің: Do you…? Does he…? және What time do you get up? сияқты сұрақтар.",
+ "theory": [
+  {
+   "type": "p",
+   "text": "Present Simple-де сұрақ құру үшін сөйлемнің басына көмекші етістік ==do== немесе ==does== қойылады. Қазақшада сұрақ «-ма/-ме/-ба/-бе» жұрнағымен жасалады, ағылшынша — сөз тәртібі арқылы."
+  },
+  {
+   "type": "rule",
+   "title": "Иә / жоқ сұрақтары",
+   "text": "==Do== + I / you / we / they + етістік: ==Do you like tea?== ==Does== + he / she / it + етістік: ==Does she work here?== Does-тен кейін етістік өзгермейді: ==Does he work?== (works емес!)."
+  },
+  {
+   "type": "rule",
+   "title": "Қысқа жауаптар",
+   "text": "==Yes, I do.== / ==No, I don't.== ==Yes, she does.== / ==No, she doesn't.== Қысқа жауапта негізгі етістік қайталанбайды."
+  },
+  {
+   "type": "rule",
+   "title": "Wh- сұрақтары",
+   "text": "Сұрақ сөзі + do/does + бастауыш + етістік: ==Where do you live?== ==What does he do?== ==What time do you get up?== ==How often do you play tennis?== Сұрақ сөздері: ==what, where, when, why, who, how=="
+  },
+  {
+   "type": "table",
+   "head": [
+    "Сұрақ сөзі",
+    "Мағынасы",
+    "Мысал"
+   ],
+   "rows": [
+    [
+     "what",
+     "не",
+     "What do you drink?"
+    ],
+    [
+     "where",
+     "қайда",
+     "Where does Ali live?"
+    ],
+    [
+     "when",
+     "қашан",
+     "When do you study?"
+    ],
+    [
+     "why",
+     "неге",
+     "Why do you like it?"
+    ],
+    [
+     "who",
+     "кім",
+     "Who do you meet?"
+    ],
+    [
+     "what time",
+     "сағат нешеде",
+     "What time do you get up?"
+    ],
+    [
+     "how often",
+     "қаншалықты жиі",
+     "How often do you swim?"
+    ]
+   ]
+  },
+  {
+   "type": "cmp",
+   "wrong": "Does she works here?",
+   "right": "Does she work here?",
+   "why": "Does -s белгісін өзіне алады, сондықтан негізгі етістік бастапқы түрінде тұрады: work."
+  },
+  {
+   "type": "cmp",
+   "wrong": "You like tea?  /  Where you live?",
+   "right": "Do you like tea?  /  Where do you live?",
+   "why": "Қазақшада «Шай ішесің бе?» дейміз, бірақ ағылшынша do/does қою керек."
+  },
+  {
+   "type": "dialog",
+   "title": "A short survey",
+   "lines": [
+    {
+     "who": "Anna",
+     "en": "Hello! I have some questions.",
+     "kk": "Сәлеметсіз бе! Менің бірнеше сұрағым бар."
+    },
+    {
+     "who": "Ali",
+     "en": "Sure.",
+     "kk": "Әрине."
+    },
+    {
+     "who": "Anna",
+     "en": "What do you do in your free time?",
+     "kk": "Бос уақытыңда не істейсің?"
+    },
+    {
+     "who": "Ali",
+     "en": "I play football and read books.",
+     "kk": "Футбол ойнаймын және кітап оқимын."
+    },
+    {
+     "who": "Anna",
+     "en": "Do you watch TV in the evening?",
+     "kk": "Кешке теледидар көресің бе?"
+    },
+    {
+     "who": "Ali",
+     "en": "No, I don't. I listen to music.",
+     "kk": "Жоқ. Музыка тыңдаймын."
+    },
+    {
+     "who": "Anna",
+     "en": "How often do you play football?",
+     "kk": "Футболды қаншалықты жиі ойнайсың?"
+    },
+    {
+     "who": "Ali",
+     "en": "Three times a week.",
+     "kk": "Аптасына үш рет."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Сұрақтағы do/does айтылымы әлсіз: /də/, /dəz/. ==Where do you live?== жылдам айтқанда «уэдъю лив» сияқты естіледі. Иә/жоқ сұрағында (Do you like tea?) дауыс соңында көтеріледі."
+  }
+ ],
+ "vocab": [
+  [
+   "what",
+   "не",
+   "/wɒt/"
+  ],
+  [
+   "where",
+   "қайда",
+   "/weə/"
+  ],
+  [
+   "when",
+   "қашан",
+   "/wen/"
+  ],
+  [
+   "why",
+   "неге",
+   "/waɪ/"
+  ],
+  [
+   "who",
+   "кім",
+   "/huː/"
+  ],
+  [
+   "how",
+   "қалай",
+   "/haʊ/"
+  ],
+  [
+   "what time",
+   "сағат нешеде",
+   "/wɒt taɪm/"
+  ],
+  [
+   "how often",
+   "қаншалықты жиі",
+   "/haʊ ˈɒf.ən/"
+  ],
+  [
+   "free time",
+   "бос уақыт",
+   "/friː taɪm/"
+  ],
+  [
+   "swim",
+   "жүзу",
+   "/swɪm/"
+  ],
+  [
+   "cook",
+   "тамақ әзірлеу",
+   "/kʊk/"
+  ],
+  [
+   "listen to music",
+   "музыка тыңдау",
+   "/ˈlɪs.ən tə ˈmjuː.zɪk/"
+  ],
+  [
+   "play tennis",
+   "теннис ойнау",
+   "/pleɪ ˈten.ɪs/"
+  ],
+  [
+   "read books",
+   "кітап оқу",
+   "/riːd bʊks/"
+  ],
+  [
+   "go shopping",
+   "дүкенге бару",
+   "/ɡəʊ ˈʃɒp.ɪŋ/"
+  ]
+ ],
+ "examples": [
+  [
+   "Do you speak English?",
+   "Сен ағылшынша сөйлейсің бе?"
+  ],
+  [
+   "Does Aida live in Almaty?",
+   "Айда Алматыда тұра ма?"
+  ],
+  [
+   "Where do you work?",
+   "Сен қайда жұмыс істейсің?"
+  ],
+  [
+   "What time does the shop open?",
+   "Дүкен сағат нешеде ашылады?"
+  ],
+  [
+   "Yes, I do. / No, she doesn't.",
+   "Иә. / Жоқ, ол істемейді."
+  ],
+  [
+   "How often does he play tennis?",
+   "Ол теннисті қаншалықты жиі ойнайды?"
+  ]
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "___ you like coffee?",
+   "options": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "answer": 0,
+   "why": "You-мен do қолданылады: Do you like coffee?",
+   "topic": "Do / Does"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "___ Nurlan play football?",
+   "options": [
+    "Do",
+    "Is",
+    "Does",
+    "Are"
+   ],
+   "answer": 2,
+   "why": "Nurlan = he, сондықтан does.",
+   "topic": "Do / Does"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Does she ___ in a bank?",
+   "options": [
+    "works",
+    "working",
+    "work",
+    "is work"
+   ],
+   "answer": 2,
+   "why": "Does-тен кейін етістік бастапқы түрінде: work.",
+   "topic": "Does + base verb"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "passage": "Dana is a nurse. She works in Astana. She gets up at six. She starts work at eight. In the evening she reads books.",
+   "q": "What time does Dana start work?",
+   "options": [
+    "At six",
+    "At eight",
+    "At nine",
+    "In the evening"
+   ],
+   "answer": 1,
+   "why": "Мәтінде: «She starts work at eight.» At six — тұратын уақыты.",
+   "topic": "Reading"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "Where ",
+   "after": " your sister live?",
+   "accepted": [
+    "does"
+   ],
+   "why": "Sister = she, сондықтан does: Where does your sister live?",
+   "topic": "Wh-questions"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "Do you play tennis? No, I ",
+   "after": ".",
+   "accepted": [
+    "don't",
+    "do not"
+   ],
+   "why": "Теріс қысқа жауап: No, I don't.",
+   "topic": "Short answers"
+  },
+  {
+   "type": "order",
+   "skill": "writing",
+   "sentence": "What time do you get up",
+   "why": "Сұрақ сөзі + do + you + етістік: What time do you get up?",
+   "topic": "Word order"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "Does he work here",
+   "options": [
+    "Does he work here",
+    "Do you work here",
+    "Does she work here",
+    "Does he walk here"
+   ],
+   "answer": 0,
+   "why": "Естілген сұрақ: Does he work here? Do you, she, walk — ұқсас дыбысты алаңдатқыштар.",
+   "topic": "Listening"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where do you live",
+   "options": [
+    "Where do you leave",
+    "Where does he live",
+    "Where do you live",
+    "What do you live"
+   ],
+   "answer": 2,
+   "why": "Live /lɪv/ және leave /liːv/ ұқсас, бірақ мағынасы басқа. Дұрыс сұрақ: Where do you live?",
+   "topic": "Listening"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "Do you like music?",
+   "tr": "Музыканы жақсы көресің бе?",
+   "topic": "Questions"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "What time do you get up?",
+   "tr": "Сағат нешеде тұрасың?",
+   "topic": "Questions"
+  },
+  {
+   "type": "write",
+   "skill": "writing",
+   "prompt": "Жаңа таныс адамға ағылшынша 2 сұрақ қой (мысалы, қайда тұрады, не істейді).",
+   "any": [
+    "do you",
+    "does he",
+    "does she",
+    "where do",
+    "what do"
+   ],
+   "model": "Where do you live? What do you do in your free time?",
+   "why": "Сұрақ do/does арқылы басталады: Where do you live? Do you play tennis?",
+   "topic": "Writing questions"
+  }
+ ]
+}

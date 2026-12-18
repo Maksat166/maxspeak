@@ -1,0 +1,78 @@
+{
+ "id": "a2-opinions",
+ "title": "Opinions, feelings, technology and weather",
+ "kk": "Пікір, сезім, технология және ауа райы",
+ "minutes": 40,
+ "skills": ["speaking", "writing", "reading", "listening"],
+ "intro": "Бүгін өз пікіріңді себебімен айтуды, сезімің мен ауа райы туралы сөйлеуді және технология туралы әңгімелесуді үйренесің.",
+ "theory": [
+  {"type": "p", "text": "Әңгімеде тек «жақсы» немесе «жаман» деп айту жеткіліксіз — пікірді себебімен түсіндіру керек. Ағылшынша: пікір + because + себеп. Бұл сабақта пікір білдіретін тіркестерді, сезім сөздерін, технология мен ауа райы лексикасын жинап үйренеміз."},
+  {"type": "rule", "title": "Пікір айту", "text": "==I think (that) …== — менің ойымша; ==In my opinion, …== — менің пікірім бойынша; ==I love / I like / I hate …== — жақсы көремін / ұнайды / жек көремін. Себеп үшін: ==because==. Мысалы: ==I think this app is great because it is free.=="},
+  {"type": "table", "head": ["Мақсат", "Ағылшынша", "Қазақша"], "rows": [
+   ["Келісу", "I agree. / Me too.", "Келісемін. / Мен де."],
+   ["Келіспеу", "I disagree. / I don't think so.", "Келіспеймін. / Олай деп ойламаймын."],
+   ["Тамаша", "It's great. / It's amazing.", "Бұл тамаша."],
+   ["Нашар", "It's terrible. / It's boring.", "Бұл өте нашар. / Жалықтырады."],
+   ["Себеп", "I like it because it's easy.", "Маған ұнайды, өйткені ол оңай."]
+  ]},
+  {"type": "rule", "title": "Ауа райы және сезім", "text": "Ауа райы туралы ==It is== қолданамыз: ==It's sunny.==, ==It's cold.==, ==It's 20 degrees.== Етістікпен де айтуға болады: ==It's raining.==, ==It's snowing.== Сезім — to be: ==I'm happy / sad / angry / worried / excited.== Ағылшын сөйлемінде бастауыш міндетті: «It's cold» дейміз, «Is cold» деп айтпаймыз."},
+  {"type": "table", "head": ["Ауа райы", "Қазақша", "Технология", "Қазақша"], "rows": [
+   ["sunny", "күн ашық", "phone", "телефон"],
+   ["rainy", "жаңбырлы", "app", "қосымша"],
+   ["windy", "желді", "password", "құпиясөз"],
+   ["cloudy", "бұлтты", "download", "жүктеу"]
+  ]},
+  {"type": "cmp", "wrong": "In my opinion, I think is a good phone.", "right": "I think it is a good phone.", "why": "Бір сөйлемге екі пікір тіркесін (In my opinion + I think) қоспа, біреуі жеткілікті. I think-тен кейін толық сөйлем келеді: I think + it is. Бастауыш (it) түсіп қалмауы керек."},
+  {"type": "cmp", "wrong": "Today is cold and rain.", "right": "Today it is cold and rainy.", "why": "Қазақша «бүгін суық» деп бастауышсыз айтамыз, бірақ ағылшынша it керек. Rain — зат есім/етістік, сын есімі — rainy."},
+  {"type": "dialog", "title": "Weather and a new phone", "lines": [
+   {"who": "Sara", "en": "It's windy and cloudy today. I hate this weather.", "kk": "Бүгін желді әрі бұлтты. Мен бұл ауа райын жек көремін."},
+   {"who": "Tom", "en": "Really? I love it. It's not too hot.", "kk": "Шынымен бе? Маған ұнайды. Тым ыстық емес."},
+   {"who": "Sara", "en": "The forecast says it will rain tomorrow.", "kk": "Болжам бойынша ертең жаңбыр жауады."},
+   {"who": "Tom", "en": "Then I'll stay at home and download some films.", "kk": "Онда үйде қалып, бірнеше фильм жүктеймін."},
+   {"who": "Sara", "en": "Is your new phone good? I think about buying one.", "kk": "Жаңа телефоның жақсы ма? Мен де сатып алуды ойлап жүрмін."},
+   {"who": "Tom", "en": "In my opinion, it's great because the camera is amazing.", "kk": "Менің пікірімше, ол тамаша, өйткені камерасы керемет."},
+   {"who": "Sara", "en": "I agree, but it's expensive. I don't think I need it.", "kk": "Келісемін, бірақ қымбат. Маған қажет деп ойламаймын."},
+   {"who": "Tom", "en": "You're right. Maybe wait for a discount.", "kk": "Дұрыс айтасың. Жеңілдікті күт, мүмкін."}
+  ]},
+  {"type": "tip", "text": "Қазақша «маған ұнайды» дейміз, ал ағылшынша бастауышпен: I like it. Сонымен бірге «жақсы» деген жалпы сөз орнына нақты сөз қолдан: great, amazing, terrible, boring — сонда пікірің әсерлірек естіледі."}
+ ],
+ "vocab": [
+  ["sunny", "күн ашық", "/ˈsʌni/"],
+  ["rainy", "жаңбырлы", "/ˈreɪni/"],
+  ["windy", "желді", "/ˈwɪndi/"],
+  ["cloudy", "бұлтты", "/ˈklaʊdi/"],
+  ["snow", "қар", "/snəʊ/"],
+  ["degrees", "градус", "/dɪˈɡriːz/"],
+  ["forecast", "ауа райы болжамы", "/ˈfɔːkɑːst/"],
+  ["phone", "телефон", "/fəʊn/"],
+  ["internet", "интернет", "/ˈɪntənet/"],
+  ["app", "қосымша", "/æp/"],
+  ["password", "құпиясөз", "/ˈpɑːswɜːd/"],
+  ["laptop", "ноутбук", "/ˈlæptɒp/"],
+  ["download", "жүктеп алу", "/ˌdaʊnˈləʊd/"],
+  ["online", "онлайн, желіде", "/ˌɒnˈlaɪn/"],
+  ["worried", "алаңдаулы", "/ˈwʌrid/"]
+ ],
+ "examples": [
+  ["I think this app is great because it is free.", "Менің ойымша, бұл қосымша тамаша, өйткені ол тегін."],
+  ["In my opinion, winter in Astana is terrible.", "Менің пікірімше, Астанадағы қыс өте қатты."],
+  ["It's sunny today and it's 25 degrees.", "Бүгін күн ашық, 25 градус."],
+  ["I agree with you, but I love hot weather.", "Мен сенімен келісемін, бірақ ыстық ауа райын жақсы көремін."],
+  ["I'm worried because my password doesn't work.", "Құпиясөзім жұмыс істемегендіктен, алаңдаймын."],
+  ["I don't think this website is easy to use.", "Бұл сайтты қолдану оңай деп ойламаймын."]
+ ],
+ "exercises": [
+  {"type": "choice", "skill": "reading", "q": "I love this laptop ___ it is fast and light.", "options": ["because", "but", "so", "or"], "answer": 0, "why": "Себепті айту үшін because қолданылады: «өйткені ол жылдам және жеңіл».", "topic": "Because"},
+  {"type": "choice", "skill": "reading", "q": "Which sentence is correct?", "options": ["Today is very cold.", "It very cold today.", "Today it is very cold.", "Is very cold today."], "answer": 2, "why": "Ауа райында it керек: Today it is very cold. «Today is very cold» ағылшынша табиғи емес.", "topic": "Ауа райы"},
+  {"type": "choice", "skill": "reading", "q": "Sara: \"This film is boring.\" Tom: \"I ___. I think it's great.\"", "options": ["agree", "disagree", "am agree", "don't disagree"], "answer": 1, "why": "Tom Сарамен келіспейді (ол «great» дейді), сондықтан disagree. Agree-ге am қосылмайды.", "topic": "Келісу"},
+  {"type": "choice", "skill": "reading", "q": "Why is Dana worried?", "options": ["Her phone doesn't work", "She forgot her password", "The weather is bad", "She has no internet"], "answer": 1, "why": "Мәтінде: «I forgot my password» — Дана құпиясөзін ұмытқан.", "topic": "Оқу", "passage": "Dana wants to read her email. She opens her laptop, but she can't log in. She says: \"I forgot my password! I'm worried because my work is online. I think I'll call my brother. He is good with computers.\""},
+  {"type": "fill", "skill": "writing", "before": "In my ", "after": ", this app is very useful.", "accepted": ["opinion"], "why": "In my opinion — «менің пікірімше», пікір білдіретін тұрақты тіркес.", "topic": "Пікір"},
+  {"type": "fill", "skill": "writing", "before": "Take an umbrella. ", "after": " raining outside.", "accepted": ["it's", "it is"], "why": "Ауа райында it қолданылады: It's raining (қазір жаңбыр жауып тұр).", "topic": "Ауа райы"},
+  {"type": "order", "skill": "writing", "sentence": "I think this phone is great", "why": "Реті: I think + this phone + is great. I think-тен кейін толық сөйлем тұрады.", "topic": "Сөйлем құрау"},
+  {"type": "listen", "skill": "listening", "text": "It's cloudy and windy today", "options": ["It's cloudy and windy today", "It's cloudy and rainy today", "It's sunny and windy today", "It was cloudy and windy today"], "answer": 0, "why": "Айтылғаны — бұлтты әрі желді. Cloudy мен windy сөздерін ажырат.", "topic": "Тыңдау"},
+  {"type": "listen", "skill": "listening", "text": "I don't think it's a good idea", "options": ["I think it's a good idea", "I don't think it's a good idea", "I don't like this idea", "I don't think it was a good idea"], "answer": 1, "why": "Айтылғаны — «мұны жақсы идея деп ойламаймын». Ағылшындар келіспеуді осылай сыпайы айтады.", "topic": "Тыңдау"},
+  {"type": "speak", "skill": "speaking", "text": "In my opinion, the forecast is wrong.", "tr": "Менің пікірімше, болжам қате.", "topic": "Пікір"},
+  {"type": "speak", "skill": "speaking", "text": "I agree with you, but I love snow.", "tr": "Мен сенімен келісемін, бірақ қарды жақсы көремін.", "topic": "Келісу"},
+  {"type": "write", "skill": "writing", "prompt": "Телефон немесе қосымша туралы пікір мәтінін жаз (60-100 сөз): I think… In my opinion… because… қолдан. Ұнайтын және ұнамайтын жағын жаз.", "any": ["i think", "in my opinion", "because"], "model": "I think my phone is great because it is fast and the camera is good. In my opinion, I use it too much. I love social media, but I don't like long messages. I download many apps, but I only use three of them. My password is long, so it is safe. I agree that phones are useful, but we should not look at them all day.", "why": "Пікір мәтінінде I think / in my opinion + because + себеп болуы керек. Ұнайтын және ұнамайтын жағын да жаз.", "topic": "Жазу"}
+ ]
+}

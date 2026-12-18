@@ -190,7 +190,7 @@ onForm('chat', () => document.querySelector('[data-enter="chat-submit"]') && act
 // Mobile: lesson topic picker (the side panel is hidden on phones)
 on('topic-open', () => {
   const cur = lessonById(A.lessonId) || LESSONS[0];
-  const groups = ['A0', 'A1']
+  const groups = ['A0', 'A1', 'A2']
     .map((lv) => {
       const items = LESSONS.filter((l) => l.level === lv);
       return items.length ? `<div class="tp-group">${lv}</div>${items.map((l) => `<button class="tp-item ${l.id === cur.id ? 'on' : ''}" data-act="topic-pick" data-id="${l.id}"><span><b>${esc(l.title)}</b><small>${esc(l.kk)}</small></span>${l.id === cur.id ? icon('check', 18) : ''}</button>`).join('')}` : '';

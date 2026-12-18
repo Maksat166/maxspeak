@@ -1,0 +1,79 @@
+{
+ "id": "a2-travel",
+ "title": "Travel and directions",
+ "kk": "Саяхат, көлік және бағыт",
+ "minutes": 40,
+ "skills": ["listening", "speaking", "reading", "writing"],
+ "intro": "Бүгін жол сұрауды, бағыт көрсетуді, көлік туралы айтуды және қонақ үйде бөлме брондауды үйренесің.",
+ "theory": [
+  {"type": "p", "text": "Саяхатта ең жиі керек болатын үш нәрсе: жол сұрау, көлік билетін алу және қонақ үйге тіркелу. Бұл сабақта осы жағдайлардағы қысқа, пайдалы тіркестерді үйренеміз."},
+  {"type": "rule", "title": "Жол сұрау", "text": "Сыпайы сұрақтар: ==Excuse me, how do I get to the station?== (Станцияға қалай барамын?), ==Where is the bank?==, ==Is there a pharmacy near here?== Сұрақты ==Excuse me== сөздерімен бастау — сыпайылық белгісі."},
+  {"type": "table", "head": ["Бағыт көрсету", "Ағылшынша", "Қазақша"], "rows": [
+   ["Тура жүр", "Go straight.", "Тура жүріңіз."],
+   ["Солға бұрыл", "Turn left.", "Солға бұрылыңыз."],
+   ["Оңға бұрыл", "Turn right at the corner.", "Бұрышта оңға бұрылыңыз."],
+   ["Қарсы жақта", "It's opposite the park.", "Ол саябақтың қарсысында."],
+   ["Қасында", "It's next to the bank.", "Ол банктің қасында."]
+  ]},
+  {"type": "rule", "title": "Бұйрық рай және орын предлогтары", "text": "Бағыт көрсеткенде етістікті бастапқы формада айтамыз: ==Go straight. Turn left.== Жүріп өту үшін ==Take the second street on the right.== Орын: ==next to== (қасында), ==opposite== (қарсысында), ==between== (арасында), ==at the corner== (бұрышта)."},
+  {"type": "table", "head": ["Көлік және билет", "Қазақша"], "rows": [
+   ["bus, train, taxi, plane", "автобус, пойыз, такси, ұшақ"],
+   ["a single / return ticket", "бір бағыттық / қайтатын билет"],
+   ["platform, gate", "перрон, шығу қақпасы (әуежайда)"],
+   ["departure, arrival", "жөнелу, келу"]
+  ]},
+  {"type": "cmp", "wrong": "How I can get to the station?", "right": "How can I get to the station?", "why": "Қазақ тілінде сөз реті басқаша болғандықтан, сұрақта көмекші етістікті (can) бастапқы орынға қоюды ұмытамыз. Ағылшынша: сұрақ сөз + can + I."},
+  {"type": "cmp", "wrong": "Turn to left and go on straight.", "right": "Turn left and go straight.", "why": "Turn left / turn right тіркесінде to қойылмайды, go straight-те on керек емес. Бұйрық рай қысқа болады."},
+  {"type": "dialog", "title": "At the hotel and on the street", "lines": [
+   {"who": "Receptionist", "en": "Good evening. Do you have a reservation?", "kk": "Қайырлы кеш. Брондауыңыз бар ма?"},
+   {"who": "Dana", "en": "Yes, a room for two nights in the name of Dana Smith.", "kk": "Иә, Дана Смит атына екі түнге арналған бөлме."},
+   {"who": "Receptionist", "en": "Here is your key. Your room is on the third floor.", "kk": "Міне кілтіңіз. Бөлмеңіз үшінші қабатта."},
+   {"who": "Dana", "en": "Thank you. Could you tell me where the museum is?", "kk": "Рахмет. Мұражай қайда екенін айта аласыз ба?"},
+   {"who": "Receptionist", "en": "Go straight and turn left at the corner.", "kk": "Тура жүріңіз де, бұрышта солға бұрылыңыз."},
+   {"who": "Dana", "en": "Is it far from here?", "kk": "Мұнан алыс па?"},
+   {"who": "Receptionist", "en": "No, it's about ten minutes on foot. It's opposite the park.", "kk": "Жоқ, жаяу он минуттай. Ол саябақтың қарсысында."},
+   {"who": "Dana", "en": "Great. Thanks for your help!", "kk": "Тамаша. Көмегіңізге рақмет!"}
+  ]},
+  {"type": "rule", "title": "Қонақ үйде және әуежайда", "text": "Брондау: ==I'd like to book a room for two nights.== Билет: ==One ticket to Almaty, please.== Сұрақ: ==What time does the train leave?==, ==Which platform is it?== Әуежайда: ==My flight leaves at six. Which gate is it?=="},
+  {"type": "tip", "text": "Бағыт айтқанда «to» қоспа: «Turn right», «Turn to right» емес. «Жаяу» дегенді on foot деп айт, by foot деп емес."}
+ ],
+ "vocab": [
+  ["turn left", "солға бұрылу", ""],
+  ["turn right", "оңға бұрылу", ""],
+  ["go straight", "тура жүру", ""],
+  ["corner", "бұрыш", "/ˈkɔːnə/"],
+  ["opposite", "қарсысында", "/ˈɒpəzɪt/"],
+  ["next to", "қасында", "/nekst tuː/"],
+  ["station", "станция, вокзал", "/ˈsteɪʃn/"],
+  ["platform", "перрон", "/ˈplætfɔːm/"],
+  ["ticket", "билет", "/ˈtɪkɪt/"],
+  ["gate", "шығу қақпасы", "/ɡeɪt/"],
+  ["departure", "жөнелу, ұшу", "/dɪˈpɑːtʃə/"],
+  ["arrival", "келу, қону", "/əˈraɪvl/"],
+  ["reservation", "брондау", "/ˌrezəˈveɪʃn/"],
+  ["key", "кілт", "/kiː/"],
+  ["on foot", "жаяу", "/ɒn fʊt/"]
+ ],
+ "examples": [
+  ["Excuse me, where is the bus stop?", "Кешіріңіз, автобус аялдамасы қайда?"],
+  ["Turn left at the corner and go straight.", "Бұрышта солға бұрылып, тура жүріңіз."],
+  ["The bank is next to the pharmacy.", "Банк дәріханың қасында."],
+  ["What time does the train to Astana leave?", "Астанаға пойыз қашан жүреді?"],
+  ["I'd like a room for two nights, please.", "Екі түнге бөлме алғым келеді."],
+  ["My plane arrives at nine in the morning.", "Менің ұшағым таңғы тоғызда қонады."]
+ ],
+ "exercises": [
+  {"type": "choice", "skill": "reading", "q": "Excuse me, ___ I get to the airport?", "options": ["how do", "how I", "how are", "what do"], "answer": 0, "why": "Жол сұрағанда how do I get to … деп айтады. Көмекші етістік do сұрақ сөзден кейін тұрады.", "topic": "Жол сұрау"},
+  {"type": "choice", "skill": "reading", "q": "The pharmacy is ___ the bank. You can see both from the corner.", "options": ["next to", "in to", "at to", "on foot"], "answer": 0, "why": "Next to — «қасында». Қалған нұсқалар орын мағынасын бермейді.", "topic": "Орын предлогтары"},
+  {"type": "choice", "skill": "reading", "q": "Which sentence is correct?", "options": ["Turn to left.", "Turn at left.", "Turn left.", "Turn the left."], "answer": 2, "why": "Ағылшынша turn left дейміз, арасында to, at, the қойылмайды.", "topic": "Бұйрық рай"},
+  {"type": "choice", "skill": "reading", "q": "Where is the museum?", "options": ["Next to the bank, on the right", "Opposite the station, on the left", "At the corner of the park", "Between the school and the hotel"], "answer": 1, "why": "Мәтінде: «It's opposite the station. Turn left» — мұражай станцияның қарсысында, солға бұрылу керек.", "topic": "Оқу", "passage": "Tom is in Almaty for the first time. He asks a woman for directions. She says: \"Go straight for two streets, then turn left. The museum is opposite the station. You can't miss it.\""},
+  {"type": "fill", "skill": "writing", "before": "Go straight and ", "after": " right at the corner.", "accepted": ["turn"], "why": "Бағыт көрсету үшін turn right (оңға бұрыл) қолданылады.", "topic": "Бағыт"},
+  {"type": "fill", "skill": "writing", "before": "The hotel is ", "after": " the park. You can see it from here.", "accepted": ["opposite"], "why": "Opposite — «қарсысында» дегенді білдіреді; артынан предлог қажет емес.", "topic": "Орын"},
+  {"type": "order", "skill": "writing", "sentence": "Turn left at the corner", "why": "Бұйрық рай етістіктен басталады: Turn left + at the corner.", "topic": "Сөйлем құрау"},
+  {"type": "listen", "skill": "listening", "text": "Go straight and turn right", "options": ["Go straight and turn right", "Go straight and turn left", "Go straight and stop here", "Turn right and go straight"], "answer": 0, "why": "Айтылғаны — тура жүріп, оңға бұрылу. Right пен left-ті, сөз ретін ажырат.", "topic": "Тыңдау"},
+  {"type": "listen", "skill": "listening", "text": "The train leaves from platform four", "options": ["The train leaves from platform four", "The train arrives at platform four", "The train leaves from gate four", "The plane leaves from platform four"], "answer": 0, "why": "Айтылғаны — пойыз төртінші перроннан жүреді. Platform мен gate-тің айырмасын біл: platform — вокзалда, gate — әуежайда.", "topic": "Тыңдау"},
+  {"type": "speak", "skill": "speaking", "text": "Excuse me, how do I get to the station?", "tr": "Кешіріңіз, станцияға қалай барамын?", "topic": "Жол сұрау"},
+  {"type": "speak", "skill": "speaking", "text": "I'd like a room for two nights, please.", "tr": "Екі түнге бөлме алғым келеді.", "topic": "Қонақ үй"},
+  {"type": "write", "skill": "writing", "prompt": "Досыңа үйіңнен мектепке / жұмысқа дейінгі жолды түсіндір: кемінде 2 сөйлем жаз (turn, go straight, next to қолдан).", "any": ["turn", "go straight", "next to", "opposite"], "model": "Go straight and turn left at the corner. The school is next to the bank.", "why": "Бағыт үшін қысқа бұйрық сөйлемдер: Go straight. Turn left. Орын үшін next to, opposite қолдан.", "topic": "Жазу"}
+ ]
+}

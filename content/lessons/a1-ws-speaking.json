@@ -1,0 +1,72 @@
+{
+  "id": "a1-ws-speaking",
+  "title": "Speaking workshop",
+  "kk": "Speaking шеберханасы",
+  "minutes": 35,
+  "skills": ["speaking", "listening", "writing"],
+  "intro": "Бүгін қысқа әрі анық сөйлеуді жаттығасың: өзіңді таныстыру, сұрақтарға жауап беру және дүкенде, кафеде сөйлесу. Speak тапсырмаларында үлгіні қайталап, өзіңді өзің тексересің.",
+  "theory": [
+    {"type": "p", "text": "А1 деңгейінде ұзақ сөйлемнің қажеті жоқ. Қысқа, анық сөйлемдер жеткілікті: ==I am Aida. I am from Almaty.== Бір сөйлем — бір ой. Баяу сөйле, сонда қателік аз болады."},
+    {"type": "rule", "title": "1-стратегия: қысқа сөйлемдермен сөйле", "text": "Күрделі сөйлемді бірден құрастырудың орнына екі қысқа сөйлем айт: ==I like tea. I drink it every day.=="},
+    {"type": "rule", "title": "2-стратегия: қайталатуды біл", "text": "Түсінбесең, ==Sorry, can you repeat that?== немесе ==Can you speak slowly, please?== деп айт. Мүлде түсінбесең: ==I don't understand.=="},
+    {"type": "rule", "title": "3-стратегия: дайын тіркестерді қолдан", "text": "Дайын фразалар сөйлеуді жеңілдетеді: ==Excuse me.==, ==Can I have …, please?==, ==Thank you.==, ==Nice to meet you.=="},
+    {"type": "p", "text": "Үлгі: өзін таныстыру. Осы 7 сөйлемді дауыстап оқып шық, содан соң өз мәліметіңмен ауыстыр: ==Hello! My name is Aida. I am 20. I am from Almaty. I am a student. I like music and tea. Nice to meet you!=="},
+    {"type": "table", "head": ["Сұрақ", "Үлгі жауап"], "rows": [["What is your name?", "My name is Aida."], ["Where are you from?", "I am from Almaty."], ["How old are you?", "I am twenty."], ["What do you do?", "I am a student."], ["Do you like music?", "Yes, I do."], ["What time do you get up?", "I get up at seven."]]},
+    {"type": "cmp", "wrong": "Me name Aida, I from Almaty.", "right": "My name is Aida. I am from Almaty.", "why": "Me емес, my. Сөйлемде is және am түсіп қалмауы керек: My name is …, I am …"},
+    {"type": "dialog", "title": "At the café", "lines": [
+      {"who": "Waiter", "en": "Hello! What do you want?", "kk": "Сәлеметсіз бе! Не алғыңыз келеді?"},
+      {"who": "Sara", "en": "Can I have a tea, please?", "kk": "Бір шай берсеңіз бола ма?"},
+      {"who": "Waiter", "en": "Sure. Anything else?", "kk": "Әрине. Тағы не?"},
+      {"who": "Sara", "en": "Yes, some bread, please.", "kk": "Иә, біраз нан берсеңіз."},
+      {"who": "Waiter", "en": "Here you are.", "kk": "Мінеки."},
+      {"who": "Sara", "en": "Thank you!", "kk": "Рахмет!"}
+    ]},
+    {"type": "dialog", "title": "A new classmate", "lines": [
+      {"who": "Tom", "en": "Hi! I am Tom. What is your name?", "kk": "Сәлем! Мен Томмын. Атың кім?"},
+      {"who": "Nurlan", "en": "Hi, Tom. I am Nurlan.", "kk": "Сәлем, Том. Мен Нұрланмын."},
+      {"who": "Tom", "en": "Nice to meet you. Where are you from?", "kk": "Танысқаныма қуаныштымын. Қайдансың?"},
+      {"who": "Nurlan", "en": "I am from Astana. And you?", "kk": "Мен Астанадан. Ал сен?"},
+      {"who": "Tom", "en": "I am from London.", "kk": "Мен Лондоннанмын."}
+    ]},
+    {"type": "tip", "text": "Пауза жасаудан қорықпа. Ойлану үшін ==Well…== немесе ==Let me think.== деп айтуға болады. Үйде дауыстап айтып, өзіңді тыңда: сөйлемдер анық па, баяу ма, толық па?"}
+  ],
+  "vocab": [
+    ["Excuse me", "Кешіріңіз (назар аудару)", ""],
+    ["Nice to meet you", "Танысқаныма қуаныштымын", ""],
+    ["Can I have …?", "… берсеңіз бола ма?", ""],
+    ["Here you are", "Мінеки, алыңыз", ""],
+    ["Anything else?", "Тағы бірдеңе ме?", ""],
+    ["How much is it?", "Бұл қанша тұрады?", ""],
+    ["I'm from …", "Мен … қаласынанмын", ""],
+    ["I don't understand", "Мен түсінбеймін", ""],
+    ["Can you repeat that?", "Қайталай аласыз ба?", ""],
+    ["Speak slowly", "Баяу сөйле", ""],
+    ["Thank you", "Рахмет", ""],
+    ["You're welcome", "Оқасы жоқ", ""],
+    ["student", "студент", "/ˈstjuː.dənt/"],
+    ["classmate", "сыныптас, топтас", "/ˈklɑːs.meɪt/"]
+  ],
+  "examples": [
+    ["Hello! My name is Aida.", "Сәлеметсіз бе! Менің атым — Аида."],
+    ["I am from Almaty.", "Мен Алматыданмын."],
+    ["Can I have a tea, please?", "Бір шай берсеңіз бола ма?"],
+    ["How much is it?", "Бұл қанша тұрады?"],
+    ["Nice to meet you.", "Танысқаныма қуаныштымын."],
+    ["Sorry, I don't understand.", "Кешіріңіз, түсінбедім."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "speaking", "q": "Түсінбесең, не айтасың?", "options": ["Sorry, can you repeat that?", "I am fine.", "Nice to meet you.", "Here you are."], "answer": 0, "why": "Сөйлесуде қайталатуды сұрау — қалыпты әрі пайдалы әдіс.", "topic": "Strategy"},
+    {"type": "choice", "skill": "speaking", "q": "A friend asks: Where are you from?", "options": ["I am twenty.", "I am from Astana.", "I am a student.", "I like tea."], "answer": 1, "why": "Where are you from? — қайдансың? Жауабы: I am from + қала.", "topic": "Personal questions"},
+    {"type": "choice", "skill": "speaking", "q": "In a café you ask politely:", "options": ["Give me tea.", "I tea.", "Can I have a tea, please?", "Tea is you?"], "answer": 2, "why": "Сыпайы өтініш: Can I have …, please?", "topic": "Café"},
+    {"type": "choice", "skill": "speaking", "q": "What does Tom say after he meets Nurlan?", "passage": "Tom: Hi! I am Tom. Nurlan: Hi, Tom. I am Nurlan. Tom: Nice to meet you. Where are you from? Nurlan: I am from Astana.", "options": ["Where are you from?", "How much is it?", "Here you are.", "Can I have a tea?"], "answer": 0, "why": "Танысқан соң Tom: Nice to meet you. Where are you from? — деп сұрайды.", "topic": "New classmate"},
+    {"type": "fill", "skill": "speaking", "before": "Can I ", "after": " a tea, please?", "accepted": ["have"], "why": "Кафеде бірдеңе сұрағанда: Can I have …, please?", "topic": "Café"},
+    {"type": "fill", "skill": "speaking", "before": "Nice to ", "after": " you.", "accepted": ["meet"], "why": "Танысқанда Nice to meet you деп айтамыз.", "topic": "Meeting people"},
+    {"type": "order", "skill": "speaking", "sentence": "Where are you from", "why": "Сұрақта am/is/are сөйлемнің басына шығады: Where are you from?", "topic": "Questions"},
+    {"type": "listen", "skill": "listening", "text": "I am from Almaty", "options": ["I am from Almaty", "I am from Astana", "He is from Almaty", "I am in Almaty"], "answer": 0, "why": "Дұрыс жауап: I am from Almaty. Қала атауын және I/He сөзін тыңда.", "topic": "Listening"},
+    {"type": "listen", "skill": "listening", "text": "Can I have some water", "options": ["Can I have some water", "Can you have some water", "Can I have some tea", "Can I help some water"], "answer": 0, "why": "Дұрыс жауап: Can I have some water — су сұрау.", "topic": "Listening"},
+    {"type": "speak", "skill": "speaking", "text": "Hello! My name is Aida. I am twenty. I am from Almaty. I am a student. I like music and tea. Nice to meet you!", "tr": "Сәлеметсіз бе! Менің атым — Аида. Мен жиырма жастамын. Мен Алматыданмын. Мен студентпін. Маған музыка мен шай ұнайды. Танысқаныма қуаныштымын!", "topic": "Self-introduction"},
+    {"type": "speak", "skill": "speaking", "text": "My name is Aida. I am from Almaty. I am twenty. I get up at seven.", "tr": "Менің атым — Аида. Мен Алматыданмын. Мен жиырма жастамын. Мен жетіде тұрамын.", "topic": "Personal questions"},
+    {"type": "speak", "skill": "speaking", "text": "Excuse me. Can I have some bread, please? How much is it?", "tr": "Кешіріңіз. Біраз нан берсеңіз бола ма? Бұл қанша тұрады?", "topic": "Shop role-play"},
+    {"type": "write", "skill": "writing", "prompt": "Өзің туралы 3 қысқа сөйлем жаз. Кейін дауыстап айтып, өзіңді тексер: атың, қалаң, жасың.", "any": ["i am", "my name is", "i'm"], "model": "My name is Dana. I am from Shymkent. I am nineteen.", "why": "Өзін таныстыру: My name is …, I am from …, I am … (жасың).", "topic": "Self-introduction"}
+  ]
+}

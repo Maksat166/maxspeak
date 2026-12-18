@@ -1,0 +1,216 @@
+{
+  "id": "a0-plurals",
+  "title": "Singular and plural",
+  "kk": "Жекеше және көпше түр",
+  "minutes": 40,
+  "skills": ["reading", "listening", "speaking", "writing"],
+  "intro": "Бүгін бірнеше зат туралы айтуды үйренесің: book — books, box — boxes, city — cities. Ағылшынша екі кітап дегенде -s қосу міндетті.",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Қазақ тілінде сан есімнен кейін зат есім көпше жалғауын алмайды: «екі кітап», «үш бала». Ағылшынша керісінше: сан есімнен кейін міндетті түрде көпше түр қолданылады: ==two books==, ==three children==. Көпше түрдің алдында a/an қойылмайды."
+    },
+    {
+      "type": "table",
+      "head": ["Ереже", "Жекеше", "Көпше"],
+      "rows": [
+        ["Көбіне + -s", "book, cat", "books, cats"],
+        ["s, x, ch, sh-пен бітсе + -es", "bus, box, watch, dish", "buses, boxes, watches, dishes"],
+        ["Дауыссыз + y → -ies", "city, baby", "cities, babies"],
+        ["Дауысты + y → + -s", "boy, key", "boys, keys"]
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "-es қосылатын сөздер",
+      "text": "Сөз ==s, x, ch, sh== әріптерімен бітсе, -s-ті жалғау қиын, сондықтан ==-es== қосылады: ==bus → buses==, ==box → boxes==, ==watch → watches==, ==dish → dishes==."
+    },
+    {
+      "type": "rule",
+      "title": "-y → -ies",
+      "text": "Сөз дауыссыз әріп + ==y== болып бітсе, y түсіп, ==-ies== қосылады: ==city → cities==, ==baby → babies==. Ал y алдында дауысты әріп болса, тек -s қосылады: ==boy → boys==, ==key → keys==."
+    },
+    {
+      "type": "table",
+      "head": ["Жекеше", "Көпше", "Қазақша"],
+      "rows": [
+        ["man", "men", "ер адамдар"],
+        ["woman", "women", "әйелдер"],
+        ["child", "children", "балалар"],
+        ["person", "people", "адамдар"],
+        ["foot", "feet", "аяқтар (табан)"],
+        ["tooth", "teeth", "тістер"],
+        ["mouse", "mice", "тышқандар"]
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "-s қалай айтылады",
+      "text": "Көпше -s үш түрлі айтылады. ==/s/== — p, t, k-дан кейін: ==cats==, ==books==. ==/z/== — дауысты және дауысты дыбыстардан кейін: ==dogs==, ==pens==, ==boys==. ==/ɪz/== — s, x, ch, sh-тан кейін: ==buses==, ==boxes==, ==watches==. Жазылуы бір, естілуі әртүрлі."
+    },
+    {
+      "type": "cmp",
+      "wrong": "Two book are new.",
+      "right": "Two books are new.",
+      "why": "Қазақша «екі кітап» дейміз, жалғау керек емес. Ағылшынша сан есімнен кейін -s міндетті: two books."
+    },
+    {
+      "type": "cmp",
+      "wrong": "Three childs are happy.",
+      "right": "Three children are happy.",
+      "why": "Child — тұрақты емес сөз. Көпше түрі childs емес, children."
+    },
+    {
+      "type": "cmp",
+      "wrong": "Almaty and Astana are two citys.",
+      "right": "Almaty and Astana are two cities.",
+      "why": "City сөзі дауыссыз + y-мен бітеді, сондықтан y түсіп, -ies қосылады: cities."
+    },
+    {
+      "type": "dialog",
+      "title": "At the farm",
+      "lines": [
+        {"who": "Dana", "en": "Look! Two cats and three dogs.", "kk": "Қара! Екі мысық және үш ит."},
+        {"who": "Ali", "en": "Are they small?", "kk": "Олар кішкентай ма?"},
+        {"who": "Dana", "en": "The cats are small. The dogs are big.", "kk": "Мысықтар кішкентай. Иттер үлкен."},
+        {"who": "Ali", "en": "And the children?", "kk": "Ал балалар ше?"},
+        {"who": "Dana", "en": "They are happy! Two boys and two girls.", "kk": "Олар бақытты! Екі ұл бала және екі қыз бала."},
+        {"who": "Ali", "en": "Great! Four children and five animals.", "kk": "Тамаша! Төрт бала және бес жануар."}
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "People — «адамдар», ол әрқашан көпше: The people are happy. Peoples деп айтпа. Сонымен қатар сан есімнен кейін жекеше түр қою — қазақ тілінің әсерінен болатын ең жиі қате: two child емес, two children."
+    }
+  ],
+  "vocab": [
+    ["book", "кітап", "/bʊk/"],
+    ["desk", "парта, үстел", "/desk/"],
+    ["box", "қорап", "/bɒks/"],
+    ["bus", "автобус", "/bʌs/"],
+    ["watch", "қол сағат", "/wɒtʃ/"],
+    ["dish", "тәрелке, ыдыс", "/dɪʃ/"],
+    ["city", "қала", "/ˈsɪt.i/"],
+    ["baby", "нәресте", "/ˈbeɪ.bi/"],
+    ["child", "бала", "/tʃaɪld/"],
+    ["person", "адам", "/ˈpɜː.sən/"],
+    ["foot", "аяқ (табан)", "/fʊt/"],
+    ["tooth", "тіс", "/tuːθ/"],
+    ["mouse", "тышқан", "/maʊs/"],
+    ["cat", "мысық", "/kæt/"],
+    ["dog", "ит", "/dɒɡ/"]
+  ],
+  "examples": [
+    ["Two cats are small.", "Екі мысық кішкентай."],
+    ["The boxes are big.", "Қораптар үлкен."],
+    ["Three children are happy.", "Үш бала бақытты."],
+    ["Aida and Sara are women.", "Айда мен Сара — әйелдер."],
+    ["Almaty and Astana are cities.", "Алматы мен Астана — қалалар."],
+    ["The dogs are big.", "Иттер үлкен."]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "What is the plural of \"box\"?",
+      "options": ["boxs", "boxes", "boxies", "boxen"],
+      "answer": 1,
+      "why": "Box x әрпімен бітеді, сондықтан -es қосылады: boxes.",
+      "topic": "-s / -es"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "What is the plural of \"city\"?",
+      "options": ["citys", "cityes", "cities", "cites"],
+      "answer": 2,
+      "why": "City дауыссыз + y-мен бітеді: y түсіп, -ies қосылады — cities.",
+      "topic": "-ies"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "How many children are at the party?",
+      "options": ["two", "three", "four", "five"],
+      "answer": 2,
+      "why": "Мәтінде «four children» делінген. Two men — екі ер адам, three women — үш әйел.",
+      "topic": "Reading",
+      "passage": "Tom is at a party. Two men, three women and four children are at the party."
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Three ___ are at the door.",
+      "options": ["childs", "child", "childrens", "children"],
+      "answer": 3,
+      "why": "Child сөзінің көпше түрі — children. Ол тұрақты емес, оған тағы -s қосылмайды.",
+      "topic": "Irregular plurals"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "A bus is big. Two ",
+      "after": " are very big.",
+      "accepted": ["buses"],
+      "why": "Bus s-пен бітеді, сондықтан -es: buses.",
+      "topic": "-es"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "Anna is a woman. Aida and Sara are ",
+      "after": " too.",
+      "accepted": ["women"],
+      "why": "Woman сөзінің көпше түрі — women (тұрақты емес).",
+      "topic": "Irregular plurals"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "The children are happy",
+      "why": "Children — көпше, сондықтан are қолданылады. Тәртіп: бастауыш (the children), are, happy.",
+      "topic": "Word order"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "They are two buses",
+      "options": ["They are two bus", "They are two boxes", "They are two busy", "They are two buses"],
+      "answer": 3,
+      "why": "Two-дан кейін көпше түр керек: two buses, /ˈbʌs.ɪz/. Бұл бір ғана -es дыбысымен ажыратылады.",
+      "topic": "Plural -es"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "The women are teachers",
+      "options": ["The woman is a teacher", "The women are doctors", "The men are teachers", "The women are teachers"],
+      "answer": 3,
+      "why": "Women /ˈwɪm.ɪn/ — көпше, woman /ˈwʊm.ən/ — жекеше. Бірінші дыбыс пен соңғы дыбыс әртүрлі.",
+      "topic": "Irregular plurals"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Two men and three women.",
+      "tr": "Екі ер адам және үш әйел.",
+      "topic": "Irregular plurals"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Three children are happy.",
+      "tr": "Үш бала бақытты.",
+      "topic": "Plurals"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Сыныптағы немесе үйдегі заттар туралы екі сөйлем жаз. Көпше түрді қолдан. Мысалы: Two books are new. The pens are old.",
+      "any": ["two ", "three ", "four ", "five ", "s are", "es are", "ies are", "men ", "children"],
+      "model": "Two books are new. The pens are old.",
+      "why": "Сан есімнен кейін және are-мен көпше түр қолданылады: two books, the pens are.",
+      "topic": "Plurals"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "a2-linking",
+  "title": "Linking words",
+  "kk": "Байланыстырушы сөздер: and, but, because, so",
+  "minutes": 40,
+  "skills": ["reading", "writing", "speaking", "listening"],
+  "intro": "Бүгін қысқа сөйлемдерді and, but, because, so, or арқылы біріктіріп, байланысқан 60-100 сөзден тұратын мәтін жазуды үйренесің.",
+  "theory": [
+    {"type": "p", "text": "Тек қысқа сөйлемдермен сөйлесең, сөзің «роботқа» ұқсайды: I get up. I have breakfast. I go to work. Байланыстырушы сөздер сөйлемдерді біріктіріп, ойыңды табиғи әрі түсінікті етеді."},
+    {"type": "rule", "title": "and, but, or", "text": "==and== — қосу: ==I like tea and cake.== ==but== — қарама-қайшылық: ==I like tea, but I don't like coffee.== ==or== — таңдау: ==Do you want tea or coffee?=="},
+    {"type": "rule", "title": "because және so", "text": "==because== себепті айтады (өйткені): ==I stay at home because it is raining.== ==so== нәтижені айтады (сондықтан): ==It is raining, so I stay at home.== Екеуі бір ойды айтады, бірақ орны әртүрлі."},
+    {"type": "table", "head": ["Сөз", "Қызметі", "Мысал"], "rows": [["and", "қосу", "She cooks and cleans."], ["but", "қарама-қайшылық", "He is young, but he is clever."], ["because", "себеп", "I'm happy because it is Friday."], ["so", "нәтиже", "I'm tired, so I go to bed."], ["or", "таңдау", "Tea or coffee?"]]},
+    {"type": "rule", "title": "Ретті білдіретін сөздер", "text": "Әрекеттердің ретін ==first== (алдымен), ==then== / ==next== (содан кейін), ==finally== (соңында) арқылы айтамыз: ==First, I wake up. Then, I have breakfast. Finally, I go to work.=="},
+    {"type": "rule", "title": "Үтір (comma)", "text": "==but== және ==so== алдында үтір қоямыз: ==I like tea, but I don't like coffee.== ==because== алдында әдетте үтір қоймаймыз: ==I stay at home because it is cold.== ==First,== / ==Then,== сөздерінен кейін де үтір қоюға болады."},
+    {"type": "cmp", "wrong": "I'm tired so I work a lot.", "right": "I'm tired because I work a lot.", "why": "Себепті (жұмыс көп істеймін) because айтады, ал so нәтижені айтады: I work a lot, so I'm tired. Қазақша «өйткені» = because, «сондықтан» = so."},
+    {"type": "cmp", "wrong": "Because I'm hungry, so I eat.", "right": "I'm hungry, so I eat.", "why": "Қазақ тілінде «өйткені … сондықтан» қатар айтылуы мүмкін, ал ағылшынша because мен so бір сөйлемде бірге қолданылмайды. Біреуін таңда."},
+    {"type": "dialog", "title": "Why do you study English?", "lines": [
+      {"who": "Tom", "en": "Why do you study English, Aida?", "kk": "Аида, сен ағылшын тілін неге үйреніп жатырсың?"},
+      {"who": "Aida", "en": "I study it because I want a good job.", "kk": "Жақсы жұмыс істегім келеді, сол себепті үйреніп жатырмын."},
+      {"who": "Tom", "en": "That's a good reason. Is it difficult?", "kk": "Жақсы себеп. Қиын ба?"},
+      {"who": "Aida", "en": "Grammar is easy, but speaking is hard.", "kk": "Грамматика жеңіл, бірақ сөйлеу қиын."},
+      {"who": "Tom", "en": "So you practise speaking every day?", "kk": "Демек, күн сайын сөйлеуді жаттықтырасың ба?"},
+      {"who": "Aida", "en": "Yes. First, I listen to a short story. Then I say it aloud.", "kk": "Иә. Алдымен қысқа әңгіме тыңдаймын. Содан кейін дауыстап айтамын."},
+      {"who": "Tom", "en": "Do you also write texts?", "kk": "Мәтін де жазасың ба?"},
+      {"who": "Aida", "en": "Yes, I write a few sentences and send them to my teacher.", "kk": "Иә, бірнеше сөйлем жазып, мұғалімге жіберемін."}
+    ]},
+    {"type": "tip", "text": "Қазақша «себебі» және «сондықтан» сөздерін жиі шатастырамыз. Ескерту: because + себеп (I'm late because the bus is slow), so + нәтиже (The bus is slow, so I'm late). Мәтін жазғанда and, but, because, so-ны араластырып қолдан, сонда мәтінің 60-100 сөзге оңай жетеді."}
+  ],
+  "vocab": [
+    ["and", "және", "/ænd/"],
+    ["but", "бірақ", "/bʌt/"],
+    ["because", "өйткені", "/bɪˈkɒz/"],
+    ["so", "сондықтан", "/səʊ/"],
+    ["or", "немесе", "/ɔː(r)/"],
+    ["also", "сондай-ақ", "/ˈɔːl.səʊ/"],
+    ["then", "содан кейін", "/ðen/"],
+    ["first", "алдымен", "/fɜːst/"],
+    ["next", "келесі, содан соң", "/nekst/"],
+    ["finally", "соңында", "/ˈfaɪ.nəl.i/"],
+    ["reason", "себеп", "/ˈriː.zən/"],
+    ["I think", "менің ойымша", ""],
+    ["in my opinion", "менің пікірімше", ""],
+    ["comma", "үтір", "/ˈkɒm.ə/"]
+  ],
+  "examples": [
+    ["I live in Almaty and I work in a bank.", "Мен Алматыда тұрамын және банкте жұмыс істеймін."],
+    ["I like football, but I don't like basketball.", "Маған футбол ұнайды, бірақ баскетбол ұнамайды."],
+    ["She is happy because it is her birthday.", "Ол бақытты, өйткені бүгін оның туған күні."],
+    ["It is cold, so I'm wearing a coat.", "Суық, сондықтан мен пальто киіп тұрмын."],
+    ["Do you want tea or coffee?", "Шай ішесің бе, кофе ме?"],
+    ["First, I cook dinner. Then, I eat with my family.", "Алдымен кешкі ас әзірлеймін. Содан кейін отбасыммен тамақтанамын."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "I like tea, ___ I don't like coffee.", "options": ["and", "but", "because", "or"], "answer": 1, "why": "Шай ұнайды, ал кофе ұнамайды — қарама-қайшылық. Ол үшін but қолданылады.", "topic": "but"},
+    {"type": "choice", "skill": "reading", "q": "I'm very hungry, ___ I eat a sandwich.", "options": ["because", "but", "so", "or"], "answer": 2, "why": "Қарын ашты — нәтиже: сэндвич жеймін. Нәтиже so арқылы айтылады.", "topic": "so"},
+    {"type": "choice", "skill": "reading", "q": "I stay at home ___ it is raining.", "options": ["so", "because", "and", "but"], "answer": 1, "why": "Үйде отыруымның себебі — жаңбыр. Себеп because арқылы айтылады.", "topic": "because"},
+    {"type": "choice", "skill": "reading", "q": "Why does Aida go to university by bus?", "passage": "My name is Aida. I live in Almaty with my parents and my brother. I get up at seven, and then I have breakfast. I go to university by bus because it is cheap. I like my classes, but I don't like the exams. In the evening I do my homework and then I watch TV.", "options": ["Because it is cheap", "Because it is fast", "Because she likes buses", "Because her brother drives"], "answer": 0, "why": "Мәтінде: «I go to university by bus because it is cheap». Себепті because-тың артынан іздейміз.", "topic": "Reading"},
+    {"type": "fill", "skill": "writing", "before": "Do you want tea ", "after": " coffee?", "accepted": ["or"], "why": "Екі нәрсенің арасынан таңдағанда or қолданылады: tea or coffee.", "topic": "or"},
+    {"type": "fill", "skill": "writing", "before": "I wake up at seven, and ", "after": " I have breakfast.", "accepted": ["then"], "why": "Әрекеттердің ретін then (содан кейін) арқылы айтамыз: and then I have breakfast.", "topic": "then"},
+    {"type": "order", "skill": "writing", "sentence": "I like cats but I don't like dogs", "why": "Реті: I like cats + but + I don't like dogs. But екі қарама-қайшы ойды жалғайды.", "topic": "but"},
+    {"type": "listen", "skill": "listening", "text": "I am tired so I go to bed", "options": ["I am tired so I go to bed", "I am tired because I go to bed", "I am tired but I go to bed", "I am tired and I go to work"], "answer": 0, "why": "Шаршадым, сондықтан ұйықтаймын: tired — себеп, go to bed — нәтиже, сондықтан so керек.", "topic": "so"},
+    {"type": "listen", "skill": "listening", "text": "I like tea but I don't like coffee", "options": ["I like tea and I like coffee", "I like tea but I don't like coffee", "I like tea or coffee", "I like tea because I like coffee"], "answer": 1, "why": "Тыңдағанда but деген байланыстырушы сөзді ұста: ол қарама-қайшылықты білдіреді.", "topic": "but"},
+    {"type": "speak", "skill": "speaking", "text": "I study English because I want a good job.", "tr": "Мен ағылшын тілін жақсы жұмыс істегім келетіндіктен үйреніп жатырмын.", "topic": "because"},
+    {"type": "speak", "skill": "speaking", "text": "First, I have breakfast. Then, I go to work.", "tr": "Алдымен таңғы ас ішемін. Содан кейін жұмысқа барамын.", "topic": "First, then"},
+    {"type": "write", "skill": "writing", "prompt": "Өзің, отбасың және күн тәртібің туралы 60-100 сөзден тұратын қысқа мәтін жаз. Кемінде 3 байланыстырушы сөз қолдан (and, but, because, so, then).", "any": ["because", "but", "so ", "and "], "model": "My name is Dana. I live in Astana with my parents and my sister. I get up at seven, and then I have breakfast. I work in an office, but I don't like my job very much because it is boring. In the evening I cook dinner and watch TV. I go to bed at eleven because I am tired.", "why": "Мәтінде кемінде 3 байланыстырушы сөз болуы керек: and, but, because, so, then.", "topic": "Paragraph"}
+  ]
+}

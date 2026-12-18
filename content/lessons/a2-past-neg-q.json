@@ -1,0 +1,66 @@
+{
+  "id": "a2-past-neg-q",
+  "title": "Past Simple: negative and questions",
+  "kk": "Past Simple: болымсыз және сұрақ",
+  "minutes": 40,
+  "skills": ["reading", "writing", "listening", "speaking"],
+  "intro": "Бүгін өткен шақта болымсыз сөйлем (didn't) және сұрақ (Did you…?) құруды үйренеміз. Негізгі ереже: did/didn't-тен кейін етістік әрқашан бастапқы формада тұрады.",
+  "theory": [
+    {"type": "rule", "title": "Болымсыз: didn't + бастапқы форма", "text": "Барлық жақта бір ғана форма: didn't (did not) + етістіктің бастапқы формасы: ==I didn't go.== ==She didn't see him.== ==They didn't eat.=="},
+    {"type": "cmp", "wrong": "I didn't went to school.", "right": "I didn't go to school.", "why": "Өткен шақтың белгісі didn't сөзінде тұр. Сондықтан негізгі етістік өзгермейді: go, went емес. Қосарлап өткен шақ қоюға болмайды."},
+    {"type": "rule", "title": "Жалпы сұрақ: Did + жақ + бастапқы форма", "text": "Did сөзі сөйлемнің басына шығады: ==Did you go to the party?== ==Did she call you?== Қысқа жауап: ==Yes, I did.== / ==No, I didn't.=="},
+    {"type": "table", "head": ["Сұрақ", "Иә", "Жоқ"], "rows": [["Did you like it?", "Yes, I did.", "No, I didn't."], ["Did he come?", "Yes, he did.", "No, he didn't."], ["Did they win?", "Yes, they did.", "No, they didn't."]]},
+    {"type": "rule", "title": "Арнайы сұрақ: сұрақ сөзі + did + жақ + етістік", "text": "==What did you do yesterday?== ==Where did you go?== ==When did they arrive?== ==Why did he leave?== Did-тен кейін етістік тағы да бастапқы формада."},
+    {"type": "cmp", "wrong": "Did you were at home yesterday?", "right": "Were you at home yesterday?", "why": "To be етістігі (was/were) did қабылдамайды: сұрақта was/were өзі алдыға шығады. Did тек басқа етістіктермен қолданылады."},
+    {"type": "dialog", "title": "A trip to Turkistan", "lines": [
+      {"who": "Dana", "en": "Hi, Nurlan! Did you have a good trip to Turkistan?", "kk": "Сәлем, Нұрлан! Түркістанға сапарың жақсы өтті ме?"},
+      {"who": "Nurlan", "en": "Yes, I did! It was wonderful.", "kk": "Иә! Керемет болды."},
+      {"who": "Dana", "en": "Where did you stay?", "kk": "Қайда тоқтадың?"},
+      {"who": "Nurlan", "en": "We stayed in a small hotel near the centre.", "kk": "Орталыққа жақын шағын қонақүйде тұрдық."},
+      {"who": "Dana", "en": "Did you visit the old city?", "kk": "Ескі қаланы араладың ба?"},
+      {"who": "Nurlan", "en": "Yes, we did. But we didn't see everything because it rained.", "kk": "Иә. Бірақ жаңбыр жауғандықтан бәрін көре алмадық."},
+      {"who": "Dana", "en": "What did you eat there?", "kk": "Ол жерде не жедің?"},
+      {"who": "Nurlan", "en": "We ate beshbarmak. I didn't like the sweet tea, but the food was great!", "kk": "Бешбармақ жедік. Тәтті шай ұнамады, бірақ тамақ тамаша болды!"}
+    ]},
+    {"type": "tip", "text": "Қазақ тілінде етістік сұрақта да, болымсызда да өзі өзгереді (бардым — бармадым). Ағылшынша өткен шақтың «белгісін» көмекші сөз did алады, ал негізгі етістік «тынышталады». Сөйлемді айтар алдында өзіңе сұра: did немесе didn't бар ма? Онда етістікке -ed де, went/saw да қоспа."}
+  ],
+  "vocab": [
+    ["holiday", "демалыс", "/ˈhɒl.ə.deɪ/"],
+    ["weekend", "демалыс күндері", "/ˌwiːkˈend/"],
+    ["trip", "сапар", "/trɪp/"],
+    ["hotel", "қонақүй", "/həʊˈtel/"],
+    ["beach", "жағажай", "/biːtʃ/"],
+    ["museum", "мұражай", "/mjuˈziː.əm/"],
+    ["party", "кеш, той", "/ˈpɑː.ti/"],
+    ["wedding", "үйлену тойы", "/ˈwed.ɪŋ/"],
+    ["concert", "концерт", "/ˈkɒn.sət/"],
+    ["match", "матч, жарыс", "/mætʃ/"],
+    ["last night", "кеше кешке", "/lɑːst naɪt/"],
+    ["last weekend", "өткен демалыс күндері", "/lɑːst ˌwiːkˈend/"],
+    ["arrive", "келу, жету", "/əˈraɪv/"],
+    ["enjoy", "ұнату, рахаттану", "/ɪnˈdʒɔɪ/"],
+    ["forget", "ұмыту", "/fəˈɡet/"]
+  ],
+  "examples": [
+    ["I didn't sleep well last night.", "Мен кеше түнде жақсы ұйықтамадым."],
+    ["She didn't go to work because she was ill.", "Ол ауырған себепті жұмысқа бармады."],
+    ["Did you enjoy the concert?", "Концерт ұнады ма?"],
+    ["Where did you buy that jacket?", "Ол күртені қайдан сатып алдың?"],
+    ["Were you tired after the trip? — Yes, I was.", "Сапардан кейін шаршадың ба? — Иә, шаршадым."],
+    ["We didn't forget the tickets this time.", "Бұл жолы билеттерді ұмытпадық."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "She ___ to school yesterday.", "options": ["didn't go", "didn't went", "doesn't went", "not go"], "answer": 0, "why": "Өткен шақтағы болымсыз: didn't + бастапқы форма (go). «didn't went» қате: өткен шақ екі рет қойылып тұр.", "topic": "didn't + verb"},
+    {"type": "choice", "skill": "reading", "q": "___ you watch the match last night?", "options": ["Do", "Did", "Were", "Was"], "answer": 1, "why": "Watch — әдеттегі етістік, сондықтан өткен шақтағы сұрақ did-пен басталады. Last night өткен шақты көрсетеді.", "topic": "Did you…?"},
+    {"type": "choice", "skill": "reading", "q": "___ they tired after the trip?", "options": ["Did", "Were", "Do", "Was"], "answer": 1, "why": "Tired — сын есім, оның алдында to be керек. They + өткен шақ = were. Were-ге did қосылмайды.", "topic": "was/were vs did"},
+    {"type": "choice", "skill": "reading", "q": "How did Ali travel to Shymkent?", "options": ["By bus", "By train", "By plane", "By car"], "answer": 1, "why": "Мәтінде: «He didn't take a bus. He took a train.» Ол автобусқа емес, пойызға отырды.", "passage": "Ali went to Shymkent last weekend. He didn't take a bus. He took a train. He didn't stay in a hotel; he stayed with his cousin. He didn't have much money, but he had a great time.", "topic": "Reading: weekend trip"},
+    {"type": "fill", "skill": "writing", "before": "We ", "after": " see the museum because it was closed.", "accepted": ["didn't", "did not"], "why": "Өткен шақтағы болымсыз: didn't + see. Мұражай жабық болғандықтан көрмедік.", "topic": "didn't"},
+    {"type": "fill", "skill": "writing", "before": "Where ", "after": " you buy that jacket?", "accepted": ["did"], "why": "Арнайы сұрақ: Where + did + you + buy. Did-тен кейін buy бастапқы формада қалады.", "topic": "Wh-questions"},
+    {"type": "order", "skill": "writing", "sentence": "Did you enjoy the party", "why": "Жалпы сұрақ: Did + жақ + етістіктің бастапқы формасы + қалған сөздер.", "topic": "Question order"},
+    {"type": "listen", "skill": "listening", "text": "I didn't see him", "options": ["I didn't see him", "I didn't see them", "I don't see him", "I did see him"], "answer": 0, "why": "Didn't (өткен шақ, болымсыз) және him (ол, еркек) сөздеріне назар аудар. Don't — осы шақ, ал them — олар.", "topic": "didn't / don't"},
+    {"type": "listen", "skill": "listening", "text": "Did you go to the party", "options": ["Do you go to the party", "Did she go to the party", "Did you go to a party", "Did you go to the party"], "answer": 3, "why": "Did /dɪd/ өткен шақтағы сұрақ, do — осы шақ. Сонымен қатар you және the party деген дәл сөздерге мән бер.", "topic": "Did / do"},
+    {"type": "speak", "skill": "speaking", "text": "Did you have a good weekend?", "tr": "Демалыс күндерің жақсы өтті ме?", "topic": "Did you…?"},
+    {"type": "speak", "skill": "speaking", "text": "No, I didn't. I stayed at home.", "tr": "Жоқ. Мен үйде қалдым.", "topic": "Short answers"},
+    {"type": "write", "skill": "writing", "prompt": "Екі сөйлем жаз: 1) кеше не істемегеніңді didn't арқылы жаз; 2) досыңа демалыс күндері туралы Did you…? сұрағын қой.", "any": ["didn't", "did not", "did you"], "model": "I didn't watch TV yesterday. Did you go to the park at the weekend?", "why": "Болымсызда: didn't + бастапқы форма; сұрақта: Did + you + бастапқы форма.", "topic": "Own sentences"}
+  ]
+}

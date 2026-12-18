@@ -1,0 +1,66 @@
+{
+  "id": "a2-object-pron",
+  "title": "Object pronouns",
+  "kk": "Толықтауыш есімдіктер: me, him, her, us, them",
+  "minutes": 40,
+  "skills": ["listening", "speaking", "reading", "writing"],
+  "intro": "Бүгін етістіктен және предлогтан кейін келетін me, you, him, her, it, us, them есімдіктерін және mine, yours сияқты түрлерін үйренесің: «Маған қоңырау шал».",
+  "theory": [
+    {"type": "p", "text": "I, he, she, we, they — іс-әрекетті орындаушы (бастауыш). Ал іс-әрекет біреуге бағытталса, me, him, her, us, them қолданамыз. Қазақшада бұл жалғаулар арқылы беріледі: маған, оған, бізге, оларға. Ағылшын тілінде сөздің өзі өзгереді."},
+    {"type": "table", "head": ["Бастауыш", "Толықтауыш", "Мысал"], "rows": [["I", "me", "Call me tomorrow."], ["you", "you", "I can help you."], ["he", "him", "We know him well."], ["she", "her", "Ali is visiting her."], ["it", "it", "I like it."], ["we", "us", "Send us a message."], ["they", "them", "Ask them, please."]]},
+    {"type": "rule", "title": "Қай жерде қолданылады?", "text": "1) Етістіктен кейін: ==help me==, ==invite them==. 2) Предлогтан кейін: ==with us==, ==for him==, ==about her==. 3) give/send/show/tell-мен: ==Give it to her.== ==Show me the photo.== ==Tell him the news.=="},
+    {"type": "rule", "title": "mine, yours, his, hers, ours, theirs", "text": "Зат есімсіз «менікі, сенікі» дегенде: ==This bag is mine.== ==Is that phone yours?== ==The blue car is theirs.== my/your-дан кейін зат есім тұрады (my bag), ал mine/yours-тан кейін зат есім келмейді."},
+    {"type": "cmp", "wrong": "Please call I tomorrow.", "right": "Please call me tomorrow.", "why": "Етістіктен кейін бастауыш түрі (I) емес, толықтауыш түрі (me) тұруы керек."},
+    {"type": "cmp", "wrong": "This book is my.", "right": "This book is mine.", "why": "my-дан кейін міндетті түрде зат есім келеді. Зат есім жоқ болса, mine қолданылады."},
+    {"type": "dialog", "title": "Planning a party", "lines": [
+      {"who": "Aida", "en": "Dana's birthday is on Saturday. Let's make a party for her.", "kk": "Дананың туған күні сенбіде. Оған арнап той жасайық."},
+      {"who": "Ali", "en": "Good idea! Who are we inviting?", "kk": "Жақсы ой! Кімдерді шақырамыз?"},
+      {"who": "Aida", "en": "Sara and Tom. I'll call them tonight.", "kk": "Сара мен Томды. Оларға бүгін кешке қоңырау шаламын."},
+      {"who": "Ali", "en": "Can you send me the list of guests?", "kk": "Қонақтар тізімін маған жібере аласың ба?"},
+      {"who": "Aida", "en": "Sure. And please help me with the cake. I don't cook well.", "kk": "Әрине. Және торт жасауға көмектесші. Мен жақсы пісірмеймін."},
+      {"who": "Ali", "en": "No problem. My mother always makes a great cake. I'll ask her.", "kk": "Мәселе жоқ. Анам әрқашан тамаша торт жасайды. Мен одан сұраймын."},
+      {"who": "Aida", "en": "Perfect! Is this present for Dana yours?", "kk": "Тамаша! Дананың сыйлығы сенікі ме?"},
+      {"who": "Ali", "en": "No, it's not mine. It's Nurlan's. He wants to give it to her himself.", "kk": "Жоқ, менікі емес. Нұрлан алды. Ол оны өзі беруді қалайды."}
+    ]},
+    {"type": "tip", "text": "Қазақ тілінде «маған, оған, олармен» деген жалғаулар бар, сондықтан ағылшынша сөйлегенде I/he/they-ді жиі қалдырып кетеміз немесе дұрыс емес түрін қоямыз: ==with they==, ==help I==. Етістіктен және предлогтан кейін әрқашан ==me, him, her, us, them== қой."}
+  ],
+  "vocab": [
+    ["call", "қоңырау шалу", "/kɔːl/"],
+    ["meet", "кездесу, танысу", "/miːt/"],
+    ["invite", "шақыру", "/ɪnˈvaɪt/"],
+    ["send", "жіберу", "/send/"],
+    ["tell", "айту, хабарлау", "/tel/"],
+    ["show", "көрсету", "/ʃəʊ/"],
+    ["give", "беру", "/ɡɪv/"],
+    ["ask", "сұрау", "/ɑːsk/"],
+    ["help", "көмектесу", "/help/"],
+    ["visit", "қонаққа бару, барып көру", "/ˈvɪz.ɪt/"],
+    ["party", "той, кеш", "/ˈpɑː.ti/"],
+    ["guest", "қонақ", "/ɡest/"],
+    ["present", "сыйлық", "/ˈprez.ənt/"],
+    ["neighbour", "көрші", "/ˈneɪ.bə(r)/"],
+    ["relative", "туыс", "/ˈrel.ə.tɪv/"]
+  ],
+  "examples": [
+    ["I don't know him, but my sister knows him well.", "Мен оны танымаймын, бірақ қарындасым оны жақсы біледі."],
+    ["Can you help us with these bags?", "Осы сөмкелерге бізге көмектесе аласың ба?"],
+    ["We are going to the cinema with them.", "Біз олармен бірге киноға барамыз."],
+    ["My grandmother lives alone, so I visit her every week.", "Әжем жалғыз тұрады, сондықтан мен оған апта сайын барамын."],
+    ["Show me your photos from Astana, please.", "Астанадан түсірген суреттеріңді маған көрсетші."],
+    ["Is this umbrella yours? — No, it's hers.", "Бұл қол шатыр сенікі ме? — Жоқ, оныкі."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "Dana is my friend. I often call ___.", "options": ["her", "she", "hers", "him"], "answer": 0, "why": "Етістіктен (call) кейін толықтауыш есімдік тұрады: she — her. Dana — қыз.", "topic": "Толықтауыш"},
+    {"type": "choice", "skill": "reading", "q": "Please help ___, we don't know the way.", "options": ["we", "us", "our", "ours"], "answer": 1, "why": "help-тен кейін we емес, толықтауыш түрі us қолданылады.", "topic": "Толықтауыш"},
+    {"type": "choice", "skill": "reading", "q": "Which sentence is correct?", "options": ["Give it to he.", "Give it to him.", "Give it to his.", "Give he it."], "answer": 1, "why": "Предлогтан (to) кейін him қолданылады: he — him.", "topic": "Предлог + есімдік"},
+    {"type": "choice", "skill": "reading", "q": "Why are the writer and her sister visiting Tom?", "options": ["It is his birthday next week.", "He lives in Almaty.", "He wants to visit them.", "They need his watch."], "answer": 0, "why": "Мәтінде: next week it is his birthday, so my sister and I are visiting him.", "topic": "Оқу", "passage": "Tom lives in Astana. We call him every Sunday, and my mother always sends him some food. Next week it is his birthday, so my sister and I are visiting him. We want to give him a new watch."},
+    {"type": "fill", "skill": "writing", "before": "Aida is nice. I like ", "after": " a lot.", "accepted": ["her"], "why": "like-тан кейін толықтауыш түрі керек: she — her.", "topic": "Толықтауыш"},
+    {"type": "fill", "skill": "writing", "before": "Whose keys are these? They're ", "after": " — I left them here.", "accepted": ["mine"], "why": "Зат есімсіз «менікі» дегенде mine қолданылады.", "topic": "mine / yours"},
+    {"type": "order", "skill": "writing", "sentence": "Can you show them the photos", "why": "show + кімге (them) + нені (the photos).", "topic": "Сөйлем құру"},
+    {"type": "listen", "skill": "listening", "text": "Please send us the address", "options": ["Please send us the address", "Please send me the address", "Please send them the address", "Please sent us the address"], "answer": 0, "why": "Айтылғанда send us естіледі. Me, us және them дыбысталуы әртүрлі, мұқият тыңда.", "topic": "Тыңдау"},
+    {"type": "listen", "skill": "listening", "text": "I'll meet them at the station", "options": ["I'll meet them at the station", "I'll meet him at the station", "I'll meet her at the station", "I'll meet you at the station"], "answer": 0, "why": "Дұрыс жауап: them — олармен. him, her және you дыбыстары басқа.", "topic": "Тыңдау"},
+    {"type": "speak", "skill": "speaking", "text": "Can you help me with my homework?", "tr": "Үй тапсырмасына маған көмектесе аласың ба?", "topic": "Өтініш"},
+    {"type": "speak", "skill": "speaking", "text": "I want to invite them to the party.", "tr": "Мен оларды тойға шақырғым келеді.", "topic": "Шақыру"},
+    {"type": "write", "skill": "writing", "prompt": "Қазақша тапсырма: кімге қоңырау шалатыныңды және кімді шақыратыныңды 2 сөйлемге жаз. me, him, her, us, them сөздерінің бірін қолдан.", "any": [" him", " her", " them", " us", "me ", " you"], "model": "I'm going to call her tonight. I want to invite them to my birthday party.", "why": "Етістіктен кейін толықтауыш есімдік (him, her, them, us, me) қолданылуы керек.", "topic": "Жазу"}
+  ]
+}

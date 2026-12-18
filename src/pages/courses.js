@@ -22,6 +22,16 @@ function lessonRow(l, idx, u, nextId) {
     <span class="lr-go">${icon('right', 18)}</span></a>`;
 }
 
+function goalCard(u, s) {
+  const pr = u.profile || {};
+  const tot = LESSONS.length;
+  const done = LESSONS.filter((l) => u.progress.completed[l.id]).length;
+  const mode = pr.mode === 'intensive' ? 'Қарқынды режим' : 'Стандарт режим';
+  return html`<div class="card goal-strip"><div><b>Жол картасы: ${esc(pr.level || 'A0')} → ${esc(pr.target || 'A2')}</b>
+    <p class="muted small">${pr.months ? pr.months + ' ай' : 'Мерзімсіз'} · күніне ${pr.minutes || 20} мин · ${mode}. Өту: ${done}/${tot} сабақ. «A2» — MaxSpeak-тің ішкі бағалауы (ресми CEFR сертификаты емес); нақты A2 үшін сабақпен бірге күнделікті Practice және AI сөйлесу қажет.</p></div>
+    <a class="btn soft sm" href="#/onboarding">Мақсатты өзгерту</a></div>`;
+}
+
 export const courses = {
   name: 'courses',
   title: 'Курстар',
@@ -32,7 +42,8 @@ export const courses = {
     let n = 0;
     const levels = LEVELS.filter((lv) => ui.level === 'all' || ui.level === lv);
     const body = html`
-      ${pageHead('Курстар мен деңгейлер', 'A0–A1: нөлден базалық деңгейге дейін. Сабақты ашып, аяқталған деп белгілей аласың.')}
+      ${pageHead('Курстар мен деңгейлер', 'A0 → A1 → A2: нөлден бастапқы-орта деңгейге дейінгі толық жол.')}
+      ${goalCard(u, s)}
       <div class="toolbar">
         <div class="tabs" role="tablist">
           ${['all', ...LEVELS].map((lv) => `<button class="tab ${ui.level === lv ? 'active' : ''}" role="tab" data-act="course-level" data-v="${lv}">${lv === 'all' ? 'Барлығы' : lv}</button>`)}

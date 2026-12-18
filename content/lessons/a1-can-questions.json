@@ -1,0 +1,65 @@
+{
+  "id": "a1-can-questions",
+  "title": "Can questions and requests",
+  "kk": "Can сұрақтары және өтініш",
+  "minutes": 35,
+  "skills": ["speaking", "listening", "reading", "writing"],
+  "intro": "Бүгін ағылшынша сыпайы түрде өтініш айтуды және рұқсат сұрауды үйренесің: Can you help me? Can I open the window?",
+  "theory": [
+    {"type": "p", "text": "Can — тек қабілет туралы емес. Күнделікті өмірде can арқылы өтініш айтамыз, рұқсат сұраймыз және көмек ұсынамыз. Сұрақта can сөйлемнің басына шығады."},
+    {"type": "rule", "title": "Can you …? — өтініш", "text": "Басқа адамнан бірдеңе істеуін сұрағанда: ==Can you help me?== (Маған көмектесе аласың ба?) ==Can you repeat that, please?== (Қайталай аласыз ба?)"},
+    {"type": "rule", "title": "Can I …? — рұқсат сұрау", "text": "Өзің бірдеңе істегің келгенде: ==Can I open the window?== (Терезені ашсам бола ма?) ==Can I borrow your pen?== (Қаламыңызды алсам бола ма?)"},
+    {"type": "rule", "title": "Can I have …? — сұрау", "text": "Дүкенде, кафеде бірдеңе сұрағанда: ==Can I have some water, please?== (Су берсеңіз бола ма?)"},
+    {"type": "table", "head": ["Сұрақ", "Жауап (иә)", "Жауап (жоқ)"], "rows": [["Can you help me?", "Sure. / Of course.", "Sorry, I can't."], ["Can I sit here?", "Yes, you can.", "Sorry, you can't."], ["Can you wait a minute?", "Yes, I can.", "No, I can't."]]},
+    {"type": "cmp", "wrong": "Can you to help me?", "right": "Can you help me?", "why": "Can-нан кейін to қолданылмайды. Can + етістіктің бастапқы формасы: Can you help, Can I open."},
+    {"type": "cmp", "wrong": "You can help me?", "right": "Can you help me?", "why": "Сұрақта can сөйлемнің басына шығады. Қазақшадағыдай интонациямен ғана сұрауға болмайды."},
+    {"type": "dialog", "title": "In class and at a shop", "lines": [
+      {"who": "Aida", "en": "Excuse me, can you help me?", "kk": "Кешіріңіз, маған көмектесе аласыз ба?"},
+      {"who": "Teacher", "en": "Sure. What is the problem?", "kk": "Әрине. Не болды?"},
+      {"who": "Aida", "en": "Can you speak slowly, please?", "kk": "Баяуырақ сөйлей аласыз ба?"},
+      {"who": "Teacher", "en": "Of course. Can you hear me now?", "kk": "Әрине. Енді мені естисіз бе?"},
+      {"who": "Aida", "en": "Yes, I can. Can I borrow a pen?", "kk": "Иә, естимін. Қалам ала аламын ба?"},
+      {"who": "Teacher", "en": "Sorry, I can't. Ask Ali.", "kk": "Кешіріңіз, болмайды. Әлиден сұра."}
+    ]},
+    {"type": "tip", "text": "Өтініш айтқанда please қосуды ұмытпа: Can you wait, please? Бұл сөйлемді сыпайы етеді. Жауапта Sure, Of course, Sorry, I can't дегендер өте жиі қолданылады."}
+  ],
+  "vocab": [
+    ["open", "ашу", "/ˈəʊ.pən/"],
+    ["close", "жабу", "/kləʊz/"],
+    ["help", "көмектесу", "/help/"],
+    ["wait", "күту", "/weɪt/"],
+    ["repeat", "қайталау", "/rɪˈpiːt/"],
+    ["borrow", "уақытша алу", "/ˈbɒr.əʊ/"],
+    ["pen", "қалам", "/pen/"],
+    ["ruler", "сызғыш", "/ˈruː.lər/"],
+    ["window", "терезе", "/ˈwɪn.dəʊ/"],
+    ["door", "есік", "/dɔːr/"],
+    ["water", "су", "/ˈwɔː.tər/"],
+    ["please", "өтінемін", "/pliːz/"],
+    ["sorry", "кешіріңіз", "/ˈsɒr.i/"],
+    ["sure", "әрине", "/ʃɔːr/"],
+    ["speak slowly", "баяу сөйлеу", ""]
+  ],
+  "examples": [
+    ["Can you help me, please?", "Маған көмектесе аласыз ба?"],
+    ["Can I open the window?", "Терезені ашсам бола ма?"],
+    ["Can I borrow your ruler?", "Сызғышыңызды алсам бола ма?"],
+    ["Can you repeat that, please?", "Мұны қайталай аласыз ба?"],
+    ["Can I have some water?", "Су берсеңіз бола ма?"],
+    ["Sorry, I can't.", "Кешіріңіз, болмайды."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "___ you help me, please?", "options": ["Can", "Do", "Are", "Is"], "answer": 0, "why": "Өтініш айту үшін Can you … ? құрылымы қолданылады.", "topic": "Can you…?"},
+    {"type": "choice", "skill": "reading", "q": "Which is correct?", "options": ["Can I to open the door?", "Can I open the door?", "I can open the door?", "Can I opens the door?"], "answer": 1, "why": "Can + бастапқы формадағы етістік: Can I open. To және -s жалғауы қажет емес.", "topic": "Can I…?"},
+    {"type": "choice", "skill": "reading", "q": "You want a pen from a friend. You say:", "options": ["Can you borrow a pen?", "Can I borrow your pen?", "Can I borrows your pen?", "I can borrow pen?"], "answer": 1, "why": "Өзің алғың келгенде Can I borrow … ? деп рұқсат сұраймыз.", "topic": "Permission"},
+    {"type": "choice", "skill": "reading", "q": "What does Dana want?", "passage": "Dana is in the shop. She wants some water. She says, \"Excuse me, can I have some water, please?\" The man says, \"Sure. Here you are.\"", "options": ["She wants some water.", "She wants a pen.", "She wants to open a window.", "She wants to close a door."], "answer": 0, "why": "Мәтінде: Dana wants some water — ол су сұрап тұр.", "topic": "Reading"},
+    {"type": "fill", "skill": "writing", "before": "Can you ", "after": " that, please? I don't understand.", "accepted": ["repeat"], "why": "Can-нан кейін етістіктің бастапқы формасы келеді: repeat.", "topic": "Can you…?"},
+    {"type": "fill", "skill": "writing", "before": "Can I ", "after": " the window? It is hot.", "accepted": ["open"], "why": "Ыстық болса, терезені ашуға рұқсат сұраймыз: open. Can I open …?", "topic": "Can I…?"},
+    {"type": "order", "skill": "writing", "sentence": "Can you speak slowly please", "why": "Сұрақ Can-нан басталады: Can + you + етістік.", "topic": "Word order"},
+    {"type": "listen", "skill": "listening", "text": "Can I borrow your pen", "options": ["Can I borrow your pen", "Can you borrow your pen", "Can I borrow your pan", "I can borrow your pen"], "answer": 0, "why": "Ол өзі қалам алғысы келеді, сондықтан Can I borrow … ? деп сұрайды.", "topic": "Listening"},
+    {"type": "listen", "skill": "listening", "text": "Can you wait a minute", "options": ["Can you wait a minute", "Can I wait a minute", "Can you weigh a minute", "You can wait a minute"], "answer": 0, "why": "Дұрыс жауап: Can you wait a minute — біреуден күтуін сұрау.", "topic": "Listening"},
+    {"type": "speak", "skill": "speaking", "text": "Can you help me, please?", "tr": "Маған көмектесе аласыз ба?", "topic": "Shadowing"},
+    {"type": "speak", "skill": "speaking", "text": "Sorry, I can't. Can you repeat that?", "tr": "Кешіріңіз, болмайды. Қайталай аласыз ба?", "topic": "Shadowing"},
+    {"type": "write", "skill": "writing", "prompt": "Сабақта мұғалімнен баяу сөйлеуін өтін. Ағылшынша бір сұрақ жаз (please қос).", "any": ["can you speak slowly", "can you speak more slowly", "could you speak slowly"], "model": "Can you speak slowly, please?", "why": "Өтініш: Can you + етістік + please. Мысалы: Can you speak slowly, please?", "topic": "Requests"}
+  ]
+}

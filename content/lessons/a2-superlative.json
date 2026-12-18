@@ -1,0 +1,380 @@
+{
+  "id": "a2-superlative",
+  "title": "Superlative adjectives",
+  "kk": "Күшейтпелі шырай: the biggest, the most…",
+  "minutes": 40,
+  "skills": [
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "intro": "Бүгін «ең үлкен», «ең қызықты» деп айтуды үйренесің: the biggest, the most interesting және Қазақстан туралы мәліметтерді оқисың.",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Үштен көп затты салыстырып, біреуін ерекшелегенде «ең» деген сөз қолданамыз. Ағылшынша ==the== + сын есім-==est== немесе ==the most== + сын есім. The әрқашан керек!"
+    },
+    {
+      "type": "rule",
+      "title": "the + сын есім + -est",
+      "text": "Қысқа сөздер: ==tall — the tallest==, ==long — the longest==, ==big — the biggest== (қосарлы n), ==easy — the easiest== (y → i). Мысал: ==Khan Tengri is the highest mountain in Kazakhstan.=="
+    },
+    {
+      "type": "rule",
+      "title": "the most + ұзын сын есім",
+      "text": "Ұзын сөздер: ==the most interesting==, ==the most beautiful==, ==the most expensive==. Мысал: ==This is the most beautiful lake in the region.=="
+    },
+    {
+      "type": "table",
+      "head": [
+        "Сын есім",
+        "Салыстырмалы",
+        "Күшейтпелі"
+      ],
+      "rows": [
+        [
+          "tall",
+          "taller",
+          "the tallest"
+        ],
+        [
+          "big",
+          "bigger",
+          "the biggest"
+        ],
+        [
+          "noisy",
+          "noisier",
+          "the noisiest"
+        ],
+        [
+          "interesting",
+          "more interesting",
+          "the most interesting"
+        ],
+        [
+          "good",
+          "better",
+          "the best"
+        ],
+        [
+          "bad",
+          "worse",
+          "the worst"
+        ],
+        [
+          "far",
+          "further",
+          "the furthest"
+        ]
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "one of the + күшейтпелі + көпше зат",
+      "text": "«Ең ... біреуі» деп айтқанда зат есім көпше болады: ==Almaty is one of the biggest cities in Kazakhstan.== Орынды in арқылы көрсетеміз: ==in Kazakhstan==, ==in the world==, ==in my class==. Of емес!"
+    },
+    {
+      "type": "cmp",
+      "wrong": "Kazakhstan is the biggest country of Central Asia.",
+      "right": "Kazakhstan is the biggest country in Central Asia.",
+      "why": "Орын немесе топты көрсету үшін the biggest ... in + орын қолданылады. Of тек «of the three» сияқты санмен келеді."
+    },
+    {
+      "type": "cmp",
+      "wrong": "She is most tall girl in class.",
+      "right": "She is the tallest girl in the class.",
+      "why": "Қысқа сын есімге -est қосамыз, the міндетті. Most tall — қате."
+    },
+    {
+      "type": "dialog",
+      "title": "A geography quiz",
+      "lines": [
+        {
+          "who": "Teacher",
+          "en": "Dana, what is the longest river in Kazakhstan?",
+          "kk": "Дана, Қазақстандағы ең ұзын өзен қайсы?"
+        },
+        {
+          "who": "Dana",
+          "en": "I think it's the Irtysh. It's one of the longest rivers in Asia.",
+          "kk": "Менің ойымша, Ертіс. Ол Азиядағы ең ұзын өзендердің бірі."
+        },
+        {
+          "who": "Teacher",
+          "en": "Good. And what is the biggest city?",
+          "kk": "Жақсы. Ал ең үлкен қала қайсы?"
+        },
+        {
+          "who": "Dana",
+          "en": "Almaty is the biggest, but Astana is the capital.",
+          "kk": "Алматы ең үлкен, бірақ астана — Астана."
+        },
+        {
+          "who": "Teacher",
+          "en": "Right. Now, which lake is the most famous in the south-east?",
+          "kk": "Дұрыс. Енді оңтүстік-шығыстағы ең танымал көл қайсы?"
+        },
+        {
+          "who": "Dana",
+          "en": "Maybe Lake Balkhash. It's very large and beautiful.",
+          "kk": "Мүмкін, Балқаш көлі. Ол өте үлкен әрі әдемі."
+        },
+        {
+          "who": "Teacher",
+          "en": "Excellent! That's the best answer today.",
+          "kk": "Тамаша! Бұл бүгінгі ең жақсы жауап."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Қазақша «ең» сөзі сын есімнің алдына қойылады, ал ағылшынша the міндетті түрде керек. The-ді ұмытпаңыз: ==the biggest==, ==the best==. Сондай-ақ Kazakhstan is the ninth largest country деп те айтады, бірақ бұл жерде нақты санды келтірмей, жалпы айту қауіпсіз."
+    }
+  ],
+  "vocab": [
+    [
+      "mountain",
+      "тау",
+      "/ˈmaʊn.tɪn/"
+    ],
+    [
+      "river",
+      "өзен",
+      "/ˈrɪv.ər/"
+    ],
+    [
+      "lake",
+      "көл",
+      "/leɪk/"
+    ],
+    [
+      "city",
+      "қала",
+      "/ˈsɪt.i/"
+    ],
+    [
+      "country",
+      "ел, ел-мемлекет",
+      "/ˈkʌn.tri/"
+    ],
+    [
+      "capital",
+      "астана",
+      "/ˈkæp.ɪ.təl/"
+    ],
+    [
+      "desert",
+      "шөл",
+      "/ˈdez.ət/"
+    ],
+    [
+      "steppe",
+      "дала",
+      "/step/"
+    ],
+    [
+      "highest",
+      "ең биік",
+      "/ˈhaɪ.ɪst/"
+    ],
+    [
+      "longest",
+      "ең ұзын",
+      "/ˈlɒŋ.ɡɪst/"
+    ],
+    [
+      "famous",
+      "әйгілі",
+      "/ˈfeɪ.məs/"
+    ],
+    [
+      "beautiful",
+      "әдемі",
+      "/ˈbjuː.tɪ.fəl/"
+    ],
+    [
+      "in the world",
+      "әлемде",
+      ""
+    ],
+    [
+      "record",
+      "рекорд",
+      "/ˈrek.ɔːd/"
+    ]
+  ],
+  "examples": [
+    [
+      "Almaty is the biggest city in Kazakhstan.",
+      "Алматы — Қазақстандағы ең үлкен қала."
+    ],
+    [
+      "Astana is the capital of Kazakhstan.",
+      "Астана — Қазақстанның астанасы."
+    ],
+    [
+      "The Caspian Sea is the largest lake in the world.",
+      "Каспий теңізі — әлемдегі ең үлкен көл."
+    ],
+    [
+      "This is the most interesting book in my room.",
+      "Бұл — менің бөлмемдегі ең қызықты кітап."
+    ],
+    [
+      "Summer is the best season for a trip to the lake.",
+      "Жаз — көлге саяхат жасаудың ең жақсы маусымы."
+    ],
+    [
+      "The Altai is one of the most beautiful mountain areas in the region.",
+      "Алтай — аймақтағы ең әдемі таулы жерлердің бірі."
+    ]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Almaty is the ___ city in Kazakhstan.",
+      "options": [
+        "big",
+        "bigger",
+        "biggest",
+        "most big"
+      ],
+      "answer": 2,
+      "why": "Big — қысқа сын есім, the + biggest (қосарлы g).",
+      "topic": "the + -est"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "This is ___ film I know.",
+      "options": [
+        "the most interesting",
+        "the interestingest",
+        "more interesting",
+        "most interesting"
+      ],
+      "answer": 0,
+      "why": "Interesting — ұзын сөз, the most interesting. The міндетті.",
+      "topic": "the most"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "She is one of ___ in our group.",
+      "options": [
+        "the best student",
+        "the best students",
+        "the better students",
+        "best students"
+      ],
+      "answer": 1,
+      "why": "One of the ... + көпше зат: the best students.",
+      "topic": "One of the"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "passage": "Kazakhstan is a very large country in Central Asia. It has high mountains in the south-east, wide steppes in the centre and deserts in the west. Almaty is the biggest city, and Astana is the capital. Lake Balkhash is one of the biggest lakes in the country.",
+      "q": "What is the capital of Kazakhstan, according to the text?",
+      "options": [
+        "Almaty",
+        "Shymkent",
+        "Astana",
+        "Balkhash"
+      ],
+      "answer": 2,
+      "why": "Мәтінде: Astana is the capital. Алматы — ең үлкен қала.",
+      "topic": "Reading: Kazakhstan"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "Summer is ",
+      "after": " best season for travel.",
+      "accepted": [
+        "the"
+      ],
+      "why": "Күшейтпелі шырай алдында the әрқашан тұрады: the best.",
+      "topic": "The"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "That was the ",
+      "after": " day of my life. (bad)",
+      "accepted": [
+        "worst"
+      ],
+      "why": "Bad — ерекше сын есім: bad — worse — the worst.",
+      "topic": "Irregular"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "Astana is the capital city",
+      "why": "Астана — Астана + is + the capital city: the капиталдан бұрын.",
+      "topic": "Word order"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "It is the longest river in the country",
+      "options": [
+        "It is the longest river in the country",
+        "It is longer river in the country",
+        "It is the long river in the country",
+        "It is the longest road in the country"
+      ],
+      "answer": 0,
+      "why": "The longest — ең ұзын. Артынан river және in the country келеді.",
+      "topic": "Listening: superlatives"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "This is the most beautiful lake",
+      "options": [
+        "This is the most beautiful lake",
+        "This is a more beautiful lake",
+        "This is the beautiful lake",
+        "These are the most beautiful lakes"
+      ],
+      "answer": 0,
+      "why": "The most beautiful — ең әдемі, lake — жекеше.",
+      "topic": "Listening: the most"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Almaty is the biggest city in Kazakhstan.",
+      "tr": "Алматы — Қазақстандағы ең үлкен қала",
+      "topic": "Speaking: facts"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "It is one of the most beautiful places.",
+      "tr": "Бұл — ең әдемі жерлердің бірі",
+      "topic": "Speaking: places"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Өз елің немесе қалаң туралы 2 сөйлем жаз: the biggest / the most ... / the best қолдан.",
+      "any": [
+        "the biggest",
+        "the most",
+        "the best",
+        "the longest",
+        "the highest",
+        "est "
+      ],
+      "model": "Almaty is the biggest city in Kazakhstan. It is one of the most beautiful cities.",
+      "why": "Күшейтпелі шырай the + -est немесе the most + сын есім түрінде жасалады.",
+      "topic": "Writing: superlatives"
+    }
+  ]
+}

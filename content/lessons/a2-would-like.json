@@ -1,0 +1,362 @@
+{
+  "id": "a2-would-like",
+  "title": "Would like: restaurant and cafe",
+  "kk": "Would like: мейрамхана және кафе",
+  "minutes": 40,
+  "skills": [
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "intro": "Бүгін мейрамханада сыпайы тапсырыс беруді үйренесің: I'd like..., Would you like...? және Can I have...? сияқты тіркестерді қолданасың.",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Мейрамханада немесе кафеде «I want a coffee» деп айту тым тікелей, қатаң естіледі. Сыпайы түрі — ==I'd like a coffee, please.== («Бір кофе беріңізші»). I'd = I would."
+    },
+    {
+      "type": "rule",
+      "title": "I'd like + зат / to + етістік",
+      "text": "I would like = I'd like. Артынан зат есім немесе to + етістік келеді: ==I'd like a salad.== ==I'd like to book a table.== Барлық жақта would like өзгермейді: ==She'd like tea.=="
+    },
+    {
+      "type": "rule",
+      "title": "Сұрақ және ұсыныс: Would you like...?",
+      "text": "Біреуге ұсыныс жасағанда: ==Would you like some tea?== Жауабы: ==Yes, please.== немесе ==No, thank you.== Сұрақта would алдыға шығады, like-ке -s жалғанбайды."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Тіркес",
+        "Қашан айтамыз"
+      ],
+      "rows": [
+        [
+          "I'd like the soup, please.",
+          "Тапсырыс беру (сыпайы)"
+        ],
+        [
+          "Can I have the menu, please?",
+          "Бірдеңе сұрау (қарапайым)"
+        ],
+        [
+          "I'll have the chicken.",
+          "Тапсырыс туралы шешім айту"
+        ],
+        [
+          "Could we have the bill, please?",
+          "Есеп сұрау"
+        ],
+        [
+          "Would you like a dessert?",
+          "Даяшының ұсынысы"
+        ]
+      ]
+    },
+    {
+      "type": "cmp",
+      "wrong": "I would like to a tea.",
+      "right": "I'd like a tea. / I'd like to have a tea.",
+      "why": "Would like артынан зат есім тікелей келеді (I'd like a tea). Етістік болса, ғана to керек: I'd like to order."
+    },
+    {
+      "type": "cmp",
+      "wrong": "Would she likes a coffee?",
+      "right": "Would she like a coffee?",
+      "why": "Would көмекші етістігінен кейін негізгі етістік әрқашан бастапқы түрінде тұрады: like, likes емес."
+    },
+    {
+      "type": "dialog",
+      "title": "At a restaurant in Almaty",
+      "lines": [
+        {
+          "who": "Waiter",
+          "en": "Good evening. Table for two?",
+          "kk": "Қайырлы кеш. Екі адамға үстел ме?"
+        },
+        {
+          "who": "Aida",
+          "en": "Yes, please. We have a reservation under Aida.",
+          "kk": "Иә, өтінемін. Біздің Аида атына броньымыз бар."
+        },
+        {
+          "who": "Waiter",
+          "en": "Of course. Would you like to see the menu?",
+          "kk": "Әрине. Мәзірді көргіңіз келе ме?"
+        },
+        {
+          "who": "Aida",
+          "en": "Yes, thank you. I'd like the soup and then the chicken.",
+          "kk": "Иә, рахмет. Мен алдымен сорпа, сосын тауық етін алғым келеді."
+        },
+        {
+          "who": "Ali",
+          "en": "I'll have the pasta. I'm vegetarian.",
+          "kk": "Мен пастаны аламын. Мен вегетарианшымын."
+        },
+        {
+          "who": "Waiter",
+          "en": "Would you like something to drink?",
+          "kk": "Ішуге бірдеңе алғыңыз келе ме?"
+        },
+        {
+          "who": "Ali",
+          "en": "Two teas, please. And could we have the bill later?",
+          "kk": "Екі шай, өтінемін. Есепті кейінірек әкелсеңіз бола ма?"
+        },
+        {
+          "who": "Waiter",
+          "en": "Certainly. I'll bring it after dessert.",
+          "kk": "Әрине. Десерттен кейін әкелемін."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Қазақ тілінде «қалаймын» деген сөз сыпайы да, тікелей де естіледі, сондықтан «I want...» деп айтып қоямыз. Ағылшын тілінде тапсырыс беру кезінде әрдайым I'd like немесе Can I have деген дұрыс. Ал I'll have — «мен ... аламын» деген шешім."
+    }
+  ],
+  "vocab": [
+    [
+      "menu",
+      "мәзір",
+      "/ˈmen.juː/"
+    ],
+    [
+      "starter",
+      "алғашқы тағам (закуска)",
+      "/ˈstɑː.tər/"
+    ],
+    [
+      "main course",
+      "негізгі тағам",
+      "/ˈmeɪn kɔːs/"
+    ],
+    [
+      "dessert",
+      "десерт, тәттілік",
+      "/dɪˈzɜːt/"
+    ],
+    [
+      "vegetarian",
+      "вегетариан",
+      "/ˌvedʒ.ɪˈteə.ri.ən/"
+    ],
+    [
+      "allergic",
+      "аллергиясы бар",
+      "/əˈlɜː.dʒɪk/"
+    ],
+    [
+      "bill",
+      "есеп-шот",
+      "/bɪl/"
+    ],
+    [
+      "tip",
+      "шайлық (қосымша ақы)",
+      "/tɪp/"
+    ],
+    [
+      "reservation",
+      "алдын ала бронь",
+      "/ˌrez.əˈveɪ.ʃən/"
+    ],
+    [
+      "waiter",
+      "даяшы",
+      "/ˈweɪ.tər/"
+    ],
+    [
+      "order",
+      "тапсырыс беру",
+      "/ˈɔː.dər/"
+    ],
+    [
+      "table for two",
+      "екі адамдық үстел",
+      ""
+    ],
+    [
+      "something to drink",
+      "ішуге бірдеңе",
+      ""
+    ],
+    [
+      "sparkling water",
+      "газдалған су",
+      "/ˈspɑː.klɪŋ ˈwɔː.tər/"
+    ]
+  ],
+  "examples": [
+    [
+      "I'd like a table for two, please.",
+      "Екі адамдық үстел беріңізші."
+    ],
+    [
+      "Would you like some more tea?",
+      "Тағы шай ішесіз бе?"
+    ],
+    [
+      "Can I have the menu, please?",
+      "Мәзірді берсеңіз бола ма?"
+    ],
+    [
+      "I'll have the soup and a salad.",
+      "Мен сорпа мен салат аламын."
+    ],
+    [
+      "I'm allergic to nuts, so I'd like the fish.",
+      "Менде жаңғаққа аллергия бар, сондықтан балық алғым келеді."
+    ],
+    [
+      "Could we have the bill, please?",
+      "Есепті әкелсеңіз бола ма?"
+    ]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Waiter: Would you ___ a dessert?",
+      "options": [
+        "likes",
+        "like",
+        "to like",
+        "liking"
+      ],
+      "answer": 1,
+      "why": "Would көмекші етістігінен кейін like бастапқы түрінде тұрады.",
+      "topic": "Would you like"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Which sentence is the most polite way to order?",
+      "options": [
+        "I want a coffee.",
+        "Give me a coffee.",
+        "I'd like a coffee, please.",
+        "Coffee now."
+      ],
+      "answer": 2,
+      "why": "I'd like ..., please — тапсырыс берудің ең сыпайы түрі.",
+      "topic": "Polite ordering"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "I'd like ___ book a table for Friday.",
+      "options": [
+        "to",
+        "a",
+        "for",
+        "-ing"
+      ],
+      "answer": 0,
+      "why": "Would like артынан етістік келсе, to керек: I'd like to book.",
+      "topic": "I'd like to"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "passage": "Dana and Nurlan are at a café. Dana is vegetarian and she's allergic to nuts. She orders a vegetable soup. Nurlan would like the beef burger and a cola. After the meal, Nurlan asks for the bill.",
+      "q": "What does Dana order?",
+      "options": [
+        "A beef burger",
+        "A vegetable soup",
+        "A cola",
+        "A nut cake"
+      ],
+      "answer": 1,
+      "why": "Мәтінде: She orders a vegetable soup. Дана вегетарианшы әрі жаңғаққа аллергиясы бар.",
+      "topic": "Reading: café"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "Would you ",
+      "after": " some water?",
+      "accepted": [
+        "like"
+      ],
+      "why": "Would you like ...? — ұсыныс жасау құрылымы.",
+      "topic": "Would you like"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "I'",
+      "after": " like a table for two.",
+      "accepted": [
+        "d"
+      ],
+      "why": "I'd = I would. I'd like a table — сыпайы өтініш.",
+      "topic": "I'd like"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "Can I have the bill please",
+      "why": "Can I have ...? — бірдеңе сұрау құрылымы: Can I have the bill, please?",
+      "topic": "Word order"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "I'd like the chicken, please",
+      "options": [
+        "I'd like the chicken, please",
+        "I like the chicken, please",
+        "I'd like the kitchen, please",
+        "I'll have the chicken, please"
+      ],
+      "answer": 0,
+      "why": "I'd like (мен ... алғым келеді) мен I like (маған ұнайды) бір-бірінен өзгеше.",
+      "topic": "Listening: I'd like"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "Would you like some dessert",
+      "options": [
+        "Would you like some dessert",
+        "Do you like some dessert",
+        "Would you like some desert",
+        "Would he like some dessert"
+      ],
+      "answer": 0,
+      "why": "Dessert (десерт) және desert (шөл) сөздерін шатастырма. Даяшы Would you like деп сұрайды.",
+      "topic": "Listening: offers"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I'd like a table for two, please.",
+      "tr": "Екі адамдық үстел беріңізші",
+      "topic": "Speaking: reservation"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Could we have the bill, please?",
+      "tr": "Есепті әкелсеңіз бола ма?",
+      "topic": "Speaking: bill"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Мейрамханада даяшыға тапсырыс бер: I'd like... сөзін қолданып, 2 сөйлем жаз (мысалы, тағам мен сусын).",
+      "any": [
+        "i'd like",
+        "i would like",
+        "i'll have",
+        "can i have"
+      ],
+      "model": "I'd like the soup, please. And I'd like a green tea.",
+      "why": "Тапсырыс беру үшін I'd like, I'll have немесе Can I have қолданылады.",
+      "topic": "Writing: order"
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "id": "a0-pronouns",
+  "title": "Subject pronouns",
+  "kk": "Бастауыш есімдіктері: I, you, he, she, it, we, they",
+  "minutes": 40,
+  "skills": [
+    "reading",
+    "listening",
+    "speaking",
+    "writing"
+  ],
+  "intro": "Бүгін ағылшынша «мен, сен, ол, біз, олар» дегендерді дұрыс айтуды үйренесің. Ең басты қиындық: қазақша «ол» біреу, ал ағылшынша he, she, it — үшеу.",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Ағылшын сөйлемінде бастауыш міндетті түрде айтылады. Қазақша «Барамын» десек, «мен» дегеніміз жасырын тұр. Ағылшынша «I go» деп, I сөзін міндетті түрде қосамыз."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ағылшынша",
+        "Қазақша"
+      ],
+      "rows": [
+        [
+          "I",
+          "мен"
+        ],
+        [
+          "you",
+          "сен / сіз"
+        ],
+        [
+          "he",
+          "ол (ер адам)"
+        ],
+        [
+          "she",
+          "ол (әйел адам)"
+        ],
+        [
+          "it",
+          "ол (зат, жануар)"
+        ],
+        [
+          "we",
+          "біз"
+        ],
+        [
+          "they",
+          "олар"
+        ]
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Қазақша «ол» = he / she / it",
+      "text": "Қазақ тілінде «ол» жынысты білдірмейді. Ағылшынша таңдау керек: ер адам — ==he==, әйел адам — ==she==, зат пен жануар — ==it==. Мысалы: ==He is a doctor.== (Ол — дәрігер, ер.) ==She is a doctor.== (Ол — дәрігер, әйел.) ==It is a phone.== (Ол — телефон.)"
+    },
+    {
+      "type": "rule",
+      "title": "You — біреу де, көп те",
+      "text": "Қазақша «сен» мен «сіз» бөлек, ал ағылшынша ==you== бәріне ортақ: досыңа да, мұғалімге де, бір адамға да, бірнеше адамға да. Бұл — ағылшын тілін жеңілдететін жері."
+    },
+    {
+      "type": "rule",
+      "title": "I әрқашан бас әріппен",
+      "text": "Ағылшынша ==I== (мен) сөйлемнің ортасында да әрдайым бас әріппен жазылады: ==Today I am at home.== Басқа есімдіктер (you, he, she…) тек сөйлем басында бас әріппен жазылады."
+    },
+    {
+      "type": "cmp",
+      "wrong": "Aida is my friend. He is a teacher.",
+      "right": "Aida is my friend. She is a teacher.",
+      "why": "Айда — қыз есімі, сондықтан қазақша «ол» ағылшынша she болады. He — тек ер адамға."
+    },
+    {
+      "type": "cmp",
+      "wrong": "Is a phone. It is new.",
+      "right": "It is a phone. It is new.",
+      "why": "Ағылшын сөйлемінде бастауышты түсіріп кетуге болмайды: it is, he is, they are. Қазақша бастауыш көбіне түсіп қалады, ағылшынша — жоқ."
+    },
+    {
+      "type": "dialog",
+      "title": "Who is he?",
+      "lines": [
+        {
+          "who": "Aida",
+          "en": "Look! He is my friend.",
+          "kk": "Қара! Ол — менің досым."
+        },
+        {
+          "who": "Tom",
+          "en": "Is he a student?",
+          "kk": "Ол студент пе?"
+        },
+        {
+          "who": "Aida",
+          "en": "No, he is a driver.",
+          "kk": "Жоқ, ол — жүргізуші."
+        },
+        {
+          "who": "Tom",
+          "en": "And she?",
+          "kk": "Ал ол (қыз) ше?"
+        },
+        {
+          "who": "Aida",
+          "en": "She is a doctor. They are my friends.",
+          "kk": "Ол — дәрігер. Олар — менің достарым."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Дәрігер, мұғалім сияқты мамандықтарда жыныс көрінбесе де, he немесе she таңдау керек. Адамға it деп айтпа — it тек заттар мен жануарларға арналған. Is, am, are сөздерін әзірше дайын тіркес ретінде қабылда: He is a doctor. Оларды келесі сабақтарда жан-жақты түсіндіреміз."
+    }
+  ],
+  "vocab": [
+    [
+      "man",
+      "ер адам",
+      "/mæn/"
+    ],
+    [
+      "woman",
+      "әйел адам",
+      "/ˈwʊm.ən/"
+    ],
+    [
+      "boy",
+      "ұл бала",
+      "/bɔɪ/"
+    ],
+    [
+      "girl",
+      "қыз бала",
+      "/ɡɜːl/"
+    ],
+    [
+      "friend",
+      "дос",
+      "/frend/"
+    ],
+    [
+      "teacher",
+      "мұғалім",
+      "/ˈtiː.tʃər/"
+    ],
+    [
+      "student",
+      "студент, оқушы",
+      "/ˈstjuː.dənt/"
+    ],
+    [
+      "doctor",
+      "дәрігер",
+      "/ˈdɒk.tər/"
+    ],
+    [
+      "driver",
+      "жүргізуші",
+      "/ˈdraɪ.vər/"
+    ],
+    [
+      "mother",
+      "ана, шеше",
+      "/ˈmʌð.ər/"
+    ],
+    [
+      "father",
+      "әке",
+      "/ˈfɑː.ðər/"
+    ],
+    [
+      "child",
+      "бала",
+      "/tʃaɪld/"
+    ],
+    [
+      "people",
+      "адамдар",
+      "/ˈpiː.pəl/"
+    ],
+    [
+      "he",
+      "ол (ер адам)",
+      "/hiː/"
+    ],
+    [
+      "she",
+      "ол (әйел адам)",
+      "/ʃiː/"
+    ]
+  ],
+  "examples": [
+    [
+      "I am a student.",
+      "Мен — студентпін."
+    ],
+    [
+      "You are my friend.",
+      "Сен — менің досымсың."
+    ],
+    [
+      "He is a driver.",
+      "Ол — жүргізуші."
+    ],
+    [
+      "She is a teacher.",
+      "Ол — мұғалім."
+    ],
+    [
+      "We are friends.",
+      "Біз — достармыз."
+    ],
+    [
+      "They are doctors.",
+      "Олар — дәрігерлер."
+    ]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Ali is a boy. ___ is a student.",
+      "options": [
+        "She",
+        "It",
+        "He",
+        "They"
+      ],
+      "answer": 2,
+      "why": "Әли — ер бала, сондықтан «ол» ағылшынша he.",
+      "topic": "He / she / it"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Dana is my mother. ___ is a doctor.",
+      "options": [
+        "He",
+        "She",
+        "It",
+        "We"
+      ],
+      "answer": 1,
+      "why": "Дана — әйел адам (ана), сондықтан she.",
+      "topic": "He / she / it"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Who is a driver?",
+      "options": [
+        "Nurlan",
+        "Sara",
+        "Aida",
+        "Tom"
+      ],
+      "answer": 0,
+      "why": "Мәтінде «He is a driver» делінген, «he» — Nurlan. Сара мен Айда — қыздар, ал Том — оқушы.",
+      "topic": "Reading",
+      "passage": "This is Nurlan. He is a driver. Sara is his friend. She is a doctor. Tom is a boy. He is a student."
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "This is a phone. ___ is new.",
+      "options": [
+        "He",
+        "She",
+        "It",
+        "They"
+      ],
+      "answer": 2,
+      "why": "Телефон — зат, сондықтан it.",
+      "topic": "It"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "Ali and Dana are friends. ",
+      "after": " are students.",
+      "accepted": [
+        "they"
+      ],
+      "why": "Екі адам (Әли мен Дана) = олар = they.",
+      "topic": "They"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "Aida is my friend. ",
+      "after": " is a doctor.",
+      "accepted": [
+        "she"
+      ],
+      "why": "Айда — қыз, сондықтан «ол» = she.",
+      "topic": "He / she / it"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "She is my friend",
+      "why": "Алдымен бастауыш (she), содан кейін is, ең соңында қалған бөлік. Қазақша бастауыш бірінші, баяндауыш соңында, ал ағылшынша is ортада тұрады.",
+      "topic": "Word order"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "He is a teacher",
+      "options": [
+        "He is a teacher",
+        "She is a teacher",
+        "He is a student",
+        "We are teachers"
+      ],
+      "answer": 0,
+      "why": "He — ер адам. He мен she ұқсас естіледі, сондықтан мұқият тыңда.",
+      "topic": "He vs she"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "They are my friends",
+      "options": [
+        "We are my friends",
+        "They are my friend",
+        "They are my friends",
+        "You are my friends"
+      ],
+      "answer": 2,
+      "why": "They are my friends — «олар менің достарым». They — «олар», we — «біз».",
+      "topic": "They"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "She is a doctor.",
+      "tr": "Ол (әйел) — дәрігер.",
+      "topic": "He / she"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "We are friends.",
+      "tr": "Біз — достармыз.",
+      "topic": "We"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Досың немесе туысың туралы екі сөйлем жаз: He is… немесе She is… (мысалы, мамандығы).",
+      "any": [
+        "he is",
+        "she is",
+        "he's",
+        "she's"
+      ],
+      "model": "He is my father. He is a driver.",
+      "why": "Ер адам үшін he, әйел үшін she қолданамыз.",
+      "topic": "He / she"
+    }
+  ]
+}

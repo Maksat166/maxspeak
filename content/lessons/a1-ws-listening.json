@@ -1,0 +1,65 @@
+{
+  "id": "a1-ws-listening",
+  "title": "Listening workshop",
+  "kk": "Listening шеберханасы",
+  "minutes": 35,
+  "skills": ["listening", "speaking", "writing"],
+  "intro": "Бүгін тыңдау дағдысын жаттықтырасың: сандарды, есімдерді, уақытты естуді және түсінбесең қайталатуды үйренесің.",
+  "theory": [
+    {"type": "p", "text": "Тыңдағанда әр сөзді түсіну міндетті емес. А1 деңгейінде басты мақсат — қажетті ақпаратты ұстау: сан, есім, уақыт, орын. Алдымен сұрақты оқы, сосын тыңда."},
+    {"type": "rule", "title": "1-қадам: тыңдамас бұрын болжа", "text": "Тапсырма не туралы? Есім ме, уақыт па, сан ба? Мысалы, сұрақ ==What time is the class?== болса, сен тек уақытты күтесің."},
+    {"type": "rule", "title": "2-қадам: кілт сөздерді ұста", "text": "Сан, есім, уақыт, орын сөздеріне назар аудар: ==ten thirty==, ==room twelve==, ==Dana==, ==near the window==. Қалған сөздерді өткізіп жіберуге болады."},
+    {"type": "rule", "title": "3-қадам: екінші рет тыңда", "text": "Бірінші тыңдауда жалпы мағынаны ұс. Екіншісінде жауабыңды тексер. Түсінбесең, ==Sorry, can you repeat that, please?== деп сұра."},
+    {"type": "table", "head": ["Естілуі", "Айырмасы", "Мағынасы"], "rows": [["thirteen / thirty", "thir-TEEN: екпін соңында; THIR-ty: екпін басында", "13 / 30"], ["fourteen / forty", "four-TEEN / FOR-ty", "14 / 40"], ["fifteen / fifty", "fif-TEEN / FIF-ty", "15 / 50"]]},
+    {"type": "cmp", "wrong": "What? I don't know.", "right": "Sorry, can you repeat that, please?", "why": "Түсінбесең, сыпайы түрде қайталауды сұра. Can you repeat that, please? немесе Can you speak slowly, please? деп айт."},
+    {"type": "dialog", "title": "Name and phone number", "lines": [
+      {"who": "Ali", "en": "What is your name?", "kk": "Атың кім?"},
+      {"who": "Dana", "en": "Dana.", "kk": "Дана."},
+      {"who": "Ali", "en": "Can you spell it, please?", "kk": "Әріптеп айтып бере аласың ба?"},
+      {"who": "Dana", "en": "D, A, N, A.", "kk": "Д, А, Н, А."},
+      {"who": "Ali", "en": "And your phone number?", "kk": "Ал телефон нөмірің?"},
+      {"who": "Dana", "en": "It is five five two, three one.", "kk": "Ол — бес бес екі, үш бір."}
+    ]},
+    {"type": "tip", "text": "Сандарда -teen мен -ty жұрнақтарына мұқият бол: thirteen пен thirty өте ұқсас естіледі. Нөмірді жазып отыр, сонда ұмытпайсың."}
+  ],
+  "vocab": [
+    ["repeat", "қайталау", "/rɪˈpiːt/"],
+    ["spell", "әріптеп айту", "/spel/"],
+    ["slowly", "баяу", "/ˈsləʊ.li/"],
+    ["again", "қайта", "/əˈɡen/"],
+    ["number", "сан, нөмір", "/ˈnʌm.bər/"],
+    ["phone number", "телефон нөмірі", ""],
+    ["letter", "әріп", "/ˈlet.ər/"],
+    ["thirteen", "он үш", "/ˌθɜːˈtiːn/"],
+    ["thirty", "отыз", "/ˈθɜː.ti/"],
+    ["fifteen", "он бес", "/ˌfɪfˈtiːn/"],
+    ["fifty", "елу", "/ˈfɪf.ti/"],
+    ["half past", "жарым (уақыт)", ""],
+    ["I don't understand", "Мен түсінбеймін", ""],
+    ["Sorry?", "Кешіріңіз, не дедіңіз?", ""]
+  ],
+  "examples": [
+    ["Can you repeat that, please?", "Мұны қайталай аласыз ба?"],
+    ["Can you speak slowly, please?", "Баяуырақ сөйлей аласыз ба?"],
+    ["How do you spell your name?", "Атыңды қалай жазады?"],
+    ["My phone number is five five two.", "Менің телефон нөмірім — бес бес екі."],
+    ["The class is at ten thirty.", "Сабақ он отызда."],
+    ["Sorry, I don't understand.", "Кешіріңіз, мен түсінбедім."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "listening", "q": "13 пен 30-ды қалай ажыратасың?", "options": ["Thirteen — екпін соңында, thirty — басында", "Екеуі бірдей естіледі", "Thirty — екпін соңында", "Тек бірінші әріпке қараймын"], "answer": 0, "why": "Thir-TEEN: екпін соңында, THIR-ty: екпін басында. Осыны тыңдап ажыратамыз.", "topic": "Numbers"},
+    {"type": "choice", "skill": "listening", "q": "Түсінбей қалсаң, не айтасың?", "options": ["Sorry, can you repeat that, please?", "Yes, yes.", "Water, please.", "I can swim."], "answer": 0, "why": "Қайталауды сұрау — тыңдаудың маңызды стратегиясы: Can you repeat that, please?", "topic": "Strategy"},
+    {"type": "choice", "skill": "listening", "q": "You hear D-A-N-A. Which name is it?", "options": ["Dina", "Dana", "Dena", "Dan"], "answer": 1, "why": "Әріптерді бірінен соң бірін жазып ал: D, A, N, A = Dana.", "topic": "Spelling"},
+    {"type": "choice", "skill": "listening", "q": "What time is the class?", "passage": "Aida: What time is the class? Ali: It is at nine thirty. Aida: Where is it? Ali: In room twelve.", "options": ["At nine thirteen", "At nine thirty", "At twelve thirty", "At twelve"], "answer": 1, "why": "Ali «nine thirty» дейді. Thirty (30) мен thirteen (13) өте ұқсас, жұрнаққа назар аудар.", "topic": "Times"},
+    {"type": "listen", "skill": "listening", "text": "My name is Dana", "options": ["My name is Dana", "My name is Diana", "His name is Dana", "My name is Dan"], "answer": 0, "why": "Дұрыс жауап: My name is Dana. Есімді және my/his сөзін мұқият тыңда.", "topic": "Names"},
+    {"type": "listen", "skill": "listening", "text": "The class is at ten thirty", "options": ["The class is at ten thirteen", "The class is at ten thirty", "The class is at two thirty", "The class is at ten forty"], "answer": 1, "why": "Ten thirty — 10:30. Thirteen емес, екпін басында (THIR-ty).", "topic": "Times"},
+    {"type": "listen", "skill": "listening", "text": "There are fifteen students", "options": ["There are fifty students", "There are fourteen students", "There are fifteen students", "There are sixteen students"], "answer": 2, "why": "Fifteen (15): екпін соңында, fif-TEEN. Fifty (50) емес.", "topic": "Numbers"},
+    {"type": "listen", "skill": "listening", "text": "The pen is under the chair", "options": ["The pen is on the chair", "The pen is under the chair", "The pen is under the table", "The pen is behind the chair"], "answer": 1, "why": "Орын сөздері (under, on, behind) мен зат атауына (chair, table) назар аудар.", "topic": "Places"},
+    {"type": "fill", "skill": "writing", "before": "Can you ", "after": " that again, please?", "accepted": ["repeat", "say"], "why": "Can-нан кейін етістіктің бастапқы формасы: Can you repeat that again?", "topic": "Phrases"},
+    {"type": "fill", "skill": "writing", "before": "Sorry, I don't ", "after": ". Can you speak slowly?", "accepted": ["understand"], "why": "I don't understand — «мен түсінбеймін».", "topic": "Phrases"},
+    {"type": "order", "skill": "writing", "sentence": "How do you spell your name", "why": "Сұрақ: How + do + you + spell + your name.", "topic": "Spelling"},
+    {"type": "speak", "skill": "speaking", "text": "Can you spell your name, please?", "tr": "Атыңызды әріптеп айта аласыз ба?", "topic": "Shadowing"},
+    {"type": "speak", "skill": "speaking", "text": "Sorry, I don't understand. Can you repeat that?", "tr": "Кешіріңіз, түсінбедім. Қайталай аласыз ба?", "topic": "Shadowing"},
+    {"type": "write", "skill": "writing", "prompt": "Біреу тез сөйледі. Одан қайталауын және баяу сөйлеуін өтін. Ағылшынша бір-екі сөйлем жаз.", "any": ["repeat", "slowly", "again"], "model": "Sorry, can you repeat that? Can you speak slowly, please?", "why": "Қайталауды сұрау: Can you repeat that? Баяу сөйлеуді сұрау: Can you speak slowly?", "topic": "Strategy"}
+  ]
+}

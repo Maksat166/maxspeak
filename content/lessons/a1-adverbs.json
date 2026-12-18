@@ -1,0 +1,353 @@
+{
+ "id": "a1-adverbs",
+ "title": "Adverbs of frequency",
+ "kk": "Жиілік үстеулері: always, usually, never…",
+ "minutes": 40,
+ "skills": [
+  "reading",
+  "listening",
+  "speaking",
+  "writing"
+ ],
+ "intro": "Бүгін әдетіңді айтуды үйренесің: қаншалықты жиі? always, usually, sometimes, never.",
+ "theory": [
+  {
+   "type": "p",
+   "text": "Жиілік үстеуі іс-әрекеттің **қаншалықты жиі** болатынын көрсетеді. Қазақшада «әрқашан, әдетте, кейде, ешқашан» дегенге сәйкес келеді."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Үстеу",
+    "Мағынасы",
+    "Жиілігі"
+   ],
+   "rows": [
+    [
+     "always",
+     "әрқашан",
+     "100%"
+    ],
+    [
+     "usually",
+     "әдетте",
+     "80%"
+    ],
+    [
+     "often",
+     "жиі",
+     "60%"
+    ],
+    [
+     "sometimes",
+     "кейде",
+     "40%"
+    ],
+    [
+     "rarely",
+     "сирек",
+     "10%"
+    ],
+    [
+     "never",
+     "ешқашан",
+     "0%"
+    ]
+   ]
+  },
+  {
+   "type": "rule",
+   "title": "Орны: етістіктің алдында",
+   "text": "Негізгі етістіктің **алдына** қойылады: ==I always drink tea.== ==She never eats meat.== Ал to be етістігінен **кейін**: ==He is always late.=="
+  },
+  {
+   "type": "cmp",
+   "wrong": "I go usually to school.",
+   "right": "I usually go to school.",
+   "why": "Қазақшада үстеу етістіктің алдында тұрады, ағылшынша да солай: үстеу + етістік."
+  },
+  {
+   "type": "rule",
+   "title": "How often…? және уақыт сөздері",
+   "text": "Сұрақ: ==How often do you study?== Жауап: ==Every day.== ==Once a week.== ==Twice a month.== ==Three times a year.=="
+  },
+  {
+   "type": "dialog",
+   "title": "A weekly routine",
+   "lines": [
+    {
+     "who": "Dana",
+     "en": "How often do you go to the gym?",
+     "kk": "Спортзалға қаншалықты жиі барасың?"
+    },
+    {
+     "who": "Ali",
+     "en": "I go twice a week.",
+     "kk": "Аптасына екі рет барамын."
+    },
+    {
+     "who": "Dana",
+     "en": "Do you always go in the morning?",
+     "kk": "Әрқашан таңертең барасың ба?"
+    },
+    {
+     "who": "Ali",
+     "en": "No, I usually go in the evening.",
+     "kk": "Жоқ, әдетте кешке барамын."
+    },
+    {
+     "who": "Dana",
+     "en": "I never go. I'm always busy!",
+     "kk": "Мен ешқашан бармаймын. Мен әрқашан бос емеспін!"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "never өзі болымсыз мағына береді, сондықтан don't қосылмайды: ==I never eat fish.== (I don't never… — қате)."
+  }
+ ],
+ "vocab": [
+  [
+   "always",
+   "әрқашан",
+   "/ˈɔːl.weɪz/"
+  ],
+  [
+   "usually",
+   "әдетте",
+   "/ˈjuː.ʒu.ə.li/"
+  ],
+  [
+   "often",
+   "жиі",
+   "/ˈɒf.ən/"
+  ],
+  [
+   "sometimes",
+   "кейде",
+   "/ˈsʌm.taɪmz/"
+  ],
+  [
+   "rarely",
+   "сирек",
+   "/ˈreə.li/"
+  ],
+  [
+   "never",
+   "ешқашан",
+   "/ˈnev.ər/"
+  ],
+  [
+   "every day",
+   "күн сайын",
+   "/ˈev.ri deɪ/"
+  ],
+  [
+   "once a week",
+   "аптасына бір рет",
+   "/wʌns ə wiːk/"
+  ],
+  [
+   "twice a month",
+   "айына екі рет",
+   "/twaɪs ə mʌnθ/"
+  ],
+  [
+   "Monday",
+   "дүйсенбі",
+   "/ˈmʌn.deɪ/"
+  ],
+  [
+   "weekend",
+   "демалыс күндері",
+   "/ˌwiːkˈend/"
+  ],
+  [
+   "gym",
+   "спортзал",
+   "/dʒɪm/"
+  ],
+  [
+   "late",
+   "кеш қалған",
+   "/leɪt/"
+  ],
+  [
+   "busy",
+   "бос емес, жұмыс басы",
+   "/ˈbɪz.i/"
+  ]
+ ],
+ "examples": [
+  [
+   "I always drink tea in the morning.",
+   "Мен таңертең әрқашан шай ішемін."
+  ],
+  [
+   "She usually walks to work.",
+   "Ол әдетте жұмысқа жаяу барады."
+  ],
+  [
+   "We sometimes watch films.",
+   "Біз кейде кино көреміз."
+  ],
+  [
+   "He never eats fish.",
+   "Ол ешқашан балық жемейді."
+  ],
+  [
+   "They are often late.",
+   "Олар жиі кешігеді."
+  ],
+  [
+   "I go to the gym twice a week.",
+   "Мен аптасына екі рет спортзалға барамын."
+  ]
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Дұрыс сөйлемді таңда:",
+   "options": [
+    "I usually get up at seven.",
+    "I get usually up at seven.",
+    "Usually I am get up at seven.",
+    "I get up usually at seven."
+   ],
+   "answer": 0,
+   "why": "Үстеу негізгі етістіктің алдында тұрады.",
+   "topic": "Орны"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "She ___ late. (always)",
+   "options": [
+    "always is",
+    "is always",
+    "always be",
+    "does always"
+   ],
+   "answer": 1,
+   "why": "to be етістігінен кейін қойылады: is always.",
+   "topic": "to be + үстеу"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "«Ол ешқашан кофе ішпейді» — ағылшынша:",
+   "options": [
+    "She never drinks coffee.",
+    "She doesn't never drink coffee.",
+    "She never drink coffee.",
+    "She drinks never coffee."
+   ],
+   "answer": 0,
+   "why": "never өзі болымсыз; he/she/it-пен етістікке -s қосылады.",
+   "topic": "never"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Dana goes to the gym on Monday and Thursday every week. How often does she go?",
+   "passage": "Dana goes to the gym on Monday and Thursday every week.",
+   "options": [
+    "Once a week",
+    "Twice a week",
+    "Every day",
+    "Never"
+   ],
+   "answer": 1,
+   "why": "Аптасына екі рет = twice a week.",
+   "topic": "How often"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "I ",
+   "after": " drink tea in the evening. (әрқашан)",
+   "accepted": [
+    "always"
+   ],
+   "why": "always — әрқашан.",
+   "topic": "Үстеулер"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "How ",
+   "after": " do you play football?",
+   "accepted": [
+    "often"
+   ],
+   "why": "How often — қаншалықты жиі.",
+   "topic": "How often"
+  },
+  {
+   "type": "order",
+   "skill": "writing",
+   "sentence": "She never eats meat",
+   "why": "Үстеу негізгі етістіктің алдында.",
+   "topic": "Сөйлем құру"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "I sometimes watch films",
+   "options": [
+    "I sometimes watch films",
+    "I usually watch films",
+    "I never watch films",
+    "I sometimes watch a film"
+   ],
+   "answer": 0,
+   "why": "sometimes — кейде.",
+   "topic": "Тыңдау"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "He is always late",
+   "options": [
+    "He is always late",
+    "He is often late",
+    "She is always late",
+    "He is never late"
+   ],
+   "answer": 0,
+   "why": "always late — әрқашан кешігеді.",
+   "topic": "Тыңдау"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "I usually get up at seven.",
+   "tr": "Мен әдетте жетіде тұрамын.",
+   "topic": "Дауыстап айту"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "How often do you go to the gym?",
+   "tr": "Спортзалға қаншалықты жиі барасың?",
+   "topic": "Дауыстап айту"
+  },
+  {
+   "type": "write",
+   "skill": "writing",
+   "prompt": "Өз әдеттерің туралы 2 сөйлем жаз (always / usually / never).",
+   "any": [
+    "always",
+    "usually",
+    "never",
+    "sometimes",
+    "often"
+   ],
+   "model": "I always drink tea. I never eat fish.",
+   "why": "Үстеуді етістіктің алдына қой.",
+   "topic": "Жазу"
+  }
+ ]
+}

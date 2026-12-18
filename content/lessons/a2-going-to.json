@@ -1,0 +1,67 @@
+{
+  "id": "a2-going-to",
+  "title": "Be going to",
+  "kk": "Be going to: жоспар",
+  "minutes": 40,
+  "skills": ["listening", "speaking", "reading", "writing"],
+  "intro": "Бүгін am/is/are going to + етістік құрылымымен болашақтағы жоспарларың мен айқын болжамдарды айтуды үйренесің: «Мен келесі аптада Астанаға барамын».",
+  "theory": [
+    {"type": "p", "text": "Be going to — болашақта не істеуді жоспарлап қойғаныңды білдіреді. Қазақша «-мақшы», «-ғалы жатырмын» дегенге жақын: I'm going to visit my aunt — Мен тәтеме барамын (барғалы жатырмын)."},
+    {"type": "rule", "title": "Жасалу формуласы", "text": "Бастауыш + am/is/are + going to + етістіктің түбірі: ==I am going to study.== ==She is going to travel.== ==They are going to start.== Қысқартылған түрі: ==I'm, he's, she's, we're, they're going to==."},
+    {"type": "table", "head": ["Түрі", "Мысал", "Қысқа жауап"], "rows": [["Болымды", "He is going to call her.", "—"], ["Болымсыз", "He isn't going to call her.", "—"], ["Сұрақ", "Are you going to cook?", "Yes, I am. / No, I'm not."], ["Wh- сұрақ", "What are you going to do tonight?", "I'm going to watch a film."]]},
+    {"type": "rule", "title": "Көз алдымызда белгі бар болжам", "text": "Нақты белгіні көріп, болашақта не болатынын айтамыз: ==Look at those clouds! It's going to rain.== ==Be careful! You're going to fall.== Бұл — жоспар емес, көрген белгі негізіндегі болжам."},
+    {"type": "rule", "title": "Уақыт көрсеткіштері", "text": "==tonight, tomorrow, next week, next year, this weekend, in two years, in the summer==: ==We're going to move to Astana next year.== ==I'm going to see a doctor tomorrow.=="},
+    {"type": "cmp", "wrong": "I going to visit my aunt tomorrow.", "right": "I am going to visit my aunt tomorrow.", "why": "Қазақша «барғалы жатырмын» дегенде көмекші сөз айтылмайды, бірақ ағылшынша am/is/are түсіріп кетуге болмайды."},
+    {"type": "cmp", "wrong": "She is going to goes to Astana.", "right": "She is going to go to Astana.", "why": "to-дан кейін етістік түбір күйінде тұрады. -s жалғауы тек is/am/are-дан бұрынғы бастауышқа қарай to be-де көрінеді, негізгі етістікке қосылмайды."},
+    {"type": "dialog", "title": "What are you going to do this weekend?", "lines": [
+      {"who": "Dana", "en": "Ali, what are you going to do this weekend?", "kk": "Әли, осы демалыста не істейсің?"},
+      {"who": "Ali", "en": "I'm going to visit my grandparents in Shymkent. And you?", "kk": "Мен Шымкенттегі ата-әжеме барамын. Ал сен?"},
+      {"who": "Dana", "en": "We're going to have a picnic by the lake on Saturday.", "kk": "Біз сенбіде көл жағасында пикник жасаймыз."},
+      {"who": "Ali", "en": "Look at the sky! It's going to rain, I think.", "kk": "Аспанға қара! Менің ойымша, жаңбыр жауады."},
+      {"who": "Dana", "en": "Oh no. Then we aren't going to go out. We're going to watch films at home.", "kk": "О, жоқ. Онда далаға шықпаймыз. Үйде фильм көреміз."},
+      {"who": "Ali", "en": "Is Sara going to join you?", "kk": "Сара сендерге қосыла ма?"},
+      {"who": "Dana", "en": "Yes, she is. She's going to bring some snacks.", "kk": "Иә. Ол тіске басар әкеледі."},
+      {"who": "Ali", "en": "Nice! Have fun. I'm going to call you on Sunday.", "kk": "Керемет! Көңілді болыңдар. Мен жексенбіде қоңырау шаламын."}
+    ]},
+    {"type": "tip", "text": "Қазақшада болашақ шақ етістіктің өзінде («барамын») беріледі, сондықтан ағылшынша ==I go tomorrow== немесе ==I going to go== деп қате айтамыз. Жоспарды айтқанда әрқашан ==am/is/are going to + етістік== деп толық айт."}
+  ],
+  "vocab": [
+    ["plan", "жоспар", "/plæn/"],
+    ["trip", "сапар", "/trɪp/"],
+    ["goal", "мақсат", "/ɡəʊl/"],
+    ["tonight", "бүгін кешке", "/təˈnaɪt/"],
+    ["tomorrow", "ертең", "/təˈmɒr.əʊ/"],
+    ["next week", "келесі аптада", ""],
+    ["this weekend", "осы демалыста", ""],
+    ["in two years", "екі жылдан кейін", ""],
+    ["travel", "саяхаттау", "/ˈtræv.əl/"],
+    ["save money", "ақша жинау", ""],
+    ["relax", "демалу, тынығу", "/rɪˈlæks/"],
+    ["cloud", "бұлт", "/klaʊd/"],
+    ["learn", "үйрену", "/lɜːn/"],
+    ["start", "бастау", "/stɑːt/"],
+    ["picnic", "пикник", "/ˈpɪk.nɪk/"]
+  ],
+  "examples": [
+    ["We are going to visit my uncle in Astana next week.", "Біз келесі аптада Астанадағы нағашыма барамыз."],
+    ["I'm not going to watch TV tonight. I'm going to study.", "Бүгін кешке теледидар көрмеймін. Мен оқимын."],
+    ["Are you going to learn German this year?", "Сен биыл неміс тілін үйренесің бе?"],
+    ["She is going to save money for a new laptop.", "Ол жаңа ноутбукке ақша жинамақшы."],
+    ["Look at the cloud! It's going to snow.", "Бұлтқа қара! Қар жауады."],
+    ["In two years, I'm going to live in another city.", "Екі жылдан кейін мен басқа қалада тұрамын."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "Look at those black clouds! It ___ rain.", "options": ["is going to", "going to", "are going to", "will going to"], "answer": 0, "why": "Көріп тұрған белгіге (қара бұлт) сүйенген болжам: It is going to rain.", "topic": "Болжам"},
+    {"type": "choice", "skill": "reading", "q": "Which sentence is correct?", "options": ["She is going to buys a car.", "She going to buy a car.", "She is going to buy a car.", "She goes to buy a car."], "answer": 2, "why": "She + is going to + етістік түбірі (buy). Is-ті түсіруге болмайды және buy-ға -s қосылмайды.", "topic": "Формула"},
+    {"type": "choice", "skill": "reading", "q": "___ you going to study tonight?", "options": ["Do", "Are", "Is", "Does"], "answer": 1, "why": "you-мен to be түрі are болады, ал сұрақта are бастауыштың алдына шығады.", "topic": "Сұрақ"},
+    {"type": "choice", "skill": "reading", "q": "What is Dana going to do in September?", "options": ["Travel to Turkey", "Finish university", "Start a language course", "Look for a job"], "answer": 2, "why": "Мәтінде: In September, she is going to start a language course in Almaty.", "topic": "Оқу", "passage": "Dana is going to finish university in June. After that, she and her sister are going to travel to Turkey for two weeks. She isn't going to look for a job in the summer. In September, she is going to start a language course in Almaty."},
+    {"type": "fill", "skill": "writing", "before": "We ", "after": " going to visit our uncle tomorrow.", "accepted": ["are"], "why": "we-мен to be түрі are болады: We are going to visit.", "topic": "am/is/are"},
+    {"type": "fill", "skill": "writing", "before": "I'm ", "after": " going to eat anything before the exam. I'm too nervous.", "accepted": ["not"], "why": "Болымсыз: am/is/are + not + going to. I'm not going to eat.", "topic": "Болымсыз"},
+    {"type": "order", "skill": "writing", "sentence": "They are going to travel next week", "why": "Бастауыш + are going to + етістік + уақыт көрсеткіші.", "topic": "Сөйлем құру"},
+    {"type": "listen", "skill": "listening", "text": "He is going to start a new job", "options": ["He is going to start a new job", "He isn't going to start a new job", "She is going to start a new job", "He is going to find a new job"], "answer": 0, "why": "Дұрыс жауап: He is going to start a new job. Isn't, She және find нұсқаларын ажырат.", "topic": "Тыңдау"},
+    {"type": "listen", "skill": "listening", "text": "What are you going to do tonight", "options": ["What are you going to do tonight", "What are you doing tonight", "What are you going to do tomorrow", "Where are you going to go tonight"], "answer": 0, "why": "Сұрақтың құрылымы: What are you going to do + tonight. Tonight мен tomorrow-ты мұқият тыңда.", "topic": "Тыңдау"},
+    {"type": "speak", "skill": "speaking", "text": "I'm going to learn English every day.", "tr": "Мен күн сайын ағылшын тілін үйренемін.", "topic": "Жоспар"},
+    {"type": "speak", "skill": "speaking", "text": "What are you going to do this weekend?", "tr": "Осы демалыста не істейсің?", "topic": "Сұрақ қою"},
+    {"type": "write", "skill": "writing", "prompt": "Қазақша тапсырма: келесі аптаға арналған 2-3 жоспарыңды жаз. am/is/are going to қолдан.", "any": ["going to"], "model": "I'm going to visit my friend on Saturday. We're going to watch a film. I'm not going to cook.", "why": "Жоспар am/is/are going to + етістік түбірі арқылы айтылады.", "topic": "Жазу"}
+  ]
+}

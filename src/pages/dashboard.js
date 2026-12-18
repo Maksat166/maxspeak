@@ -82,7 +82,7 @@ export const dashboard = {
 
           <section class="card">
             <div class="card-head"><h3>Деңгейлер бойынша</h3><a class="link" href="#/progress">Толығырақ</a></div>
-            ${['A0', 'A1'].map((lv) => `<div class="lv-row"><div class="row-between"><b>${lv}</b><span class="muted small">${s.byLevel[lv].done}/${s.byLevel[lv].total} сабақ</span></div>${bar(s.byLevel[lv].pct)}</div>`)}
+            ${['A0', 'A1', 'A2'].map((lv) => `<div class="lv-row"><div class="row-between"><b>${lv}</b><span class="muted small">${s.byLevel[lv].done}/${s.byLevel[lv].total} сабақ</span></div>${bar(s.byLevel[lv].pct)}</div>`)}
           </section>
         </div>
       </div>`;

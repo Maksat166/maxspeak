@@ -1,0 +1,64 @@
+{
+  "id": "a1-prepositions",
+  "title": "Prepositions of place",
+  "kk": "Орын предлогтары: in, on, under, next to…",
+  "minutes": 20,
+  "skills": ["reading", "listening", "speaking", "writing"],
+  "intro": "Бүгін заттың қайда тұрғанын айтуды үйренесің: ==in==, ==on==, ==under==, ==next to== және басқа орын предлогтары.",
+  "theory": [
+    {"type": "p", "text": "Қазақ тілінде орынды сөзден кейін тұратын жалғау мен көмекші сөздер (үстінде, астында, жанында, артында) білдіреді. Ағылшын тілінде керісінше: предлог зат есімнің АЛДЫНДА тұрады. Мысалы: ==on the table== — «үстелдің үстінде»."},
+    {"type": "table", "head": ["Ағылшынша", "Қазақша"], "rows": [["in", "ішінде"], ["on", "үстінде"], ["under", "астында"], ["next to", "жанында (тікелей қасында)"], ["near", "маңында, жақын"], ["behind", "артында"], ["in front of", "алдында"], ["between", "арасында (екі нәрсенің)"]]},
+    {"type": "rule", "title": "Қайда? — Where is…?", "text": "Сұрақ: ==Where is the cat?== Жауап: ==It is under the bed.== Көп зат болса: ==Where are the keys? They are on the shelf.=="},
+    {"type": "rule", "title": "at home, at school, at work", "text": "Кейбір тұрақты тіркестерде ==at== қолданылады: ==at home==, ==at school==, ==at work==. Бөлме немесе ғимарат ішін айтсақ, ==in== қолданамыз: ==in the kitchen==, ==in the bank==."},
+    {"type": "cmp", "wrong": "I am in home.", "right": "I am at home.", "why": "«Үйде» дегенде ағылшын тілінде тұрақты тіркес ==at home== қолданылады. «in home» деп айтпаймыз."},
+    {"type": "cmp", "wrong": "The book is table on.", "right": "The book is on the table.", "why": "Қазақша «үстелдің үстінде» деп предлог кейін келеді, ал ағылшынша предлог зат есімнің алдында тұрады: on + the table."},
+    {"type": "dialog", "title": "Where is my phone?", "lines": [
+      {"who": "Aida", "en": "Ali, where is my phone?", "kk": "Әли, менің телефоным қайда?"},
+      {"who": "Ali", "en": "It is on the sofa.", "kk": "Ол диванның үстінде."},
+      {"who": "Aida", "en": "No, it isn't there.", "kk": "Жоқ, ол онда емес."},
+      {"who": "Ali", "en": "Look! It is under the sofa.", "kk": "Қарашы! Ол диванның астында."},
+      {"who": "Aida", "en": "Oh yes. Thank you!", "kk": "О, иә. Рахмет!"}
+    ]},
+    {"type": "tip", "text": "Бөлмені сипаттағанда ==there is / there are== мен предлогты біріктір: ==There is a lamp next to the bed.== ==There are two chairs in front of the TV.=="}
+  ],
+  "vocab": [
+    ["in", "ішінде", "/ɪn/"],
+    ["on", "үстінде", "/ɒn/"],
+    ["under", "астында", "/ˈʌn.dər/"],
+    ["next to", "жанында", "/ˈnekst tuː/"],
+    ["behind", "артында", "/bɪˈhaɪnd/"],
+    ["in front of", "алдында", "/ɪn ˈfrʌnt əv/"],
+    ["between", "арасында", "/bɪˈtwiːn/"],
+    ["near", "маңында, жақын", "/nɪər/"],
+    ["kitchen", "асүй", "/ˈkɪtʃ.ɪn/"],
+    ["bedroom", "жатын бөлме", "/ˈbed.ruːm/"],
+    ["bathroom", "жуынатын бөлме", "/ˈbɑːθ.ruːm/"],
+    ["sofa", "диван", "/ˈsoʊ.fə/"],
+    ["lamp", "шам-шырақ, шам", "/læmp/"],
+    ["shelf", "сөре", "/ʃelf/"],
+    ["fridge", "тоңазытқыш", "/frɪdʒ/"],
+    ["hospital", "аурухана", "/ˈhɒs.pɪ.təl/"]
+  ],
+  "examples": [
+    ["The milk is in the fridge.", "Сүт тоңазытқышта тұр."],
+    ["The lamp is next to the bed.", "Шам төсектің жанында."],
+    ["The cat is under the table.", "Мысық үстелдің астында."],
+    ["The bank is between the shop and the school.", "Банк дүкен мен мектептің арасында."],
+    ["The park is near my house.", "Саябақ менің үйімнің маңында."],
+    ["My father is at work.", "Әкем жұмыста."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "The milk is ___ the fridge.", "options": ["on", "in", "at", "between"], "answer": 1, "why": "Сүт тоңазытқыштың ішінде тұр, сондықтан ==in the fridge==.", "topic": "in / on / at"},
+    {"type": "choice", "skill": "reading", "q": "There is a TV ___ the bedroom.", "options": ["on", "at", "in", "under"], "answer": 2, "why": "Бөлменің ішін айтқанда ==in== қолданамыз: in the bedroom.", "topic": "in / on / at"},
+    {"type": "choice", "skill": "reading", "q": "The bank is ___ the shop and the school.", "options": ["between", "behind", "in", "at"], "answer": 0, "why": "Екі нәрсенің ортасы — ==between==.", "topic": "between"},
+    {"type": "choice", "skill": "reading", "q": "Where is the bag?", "options": ["On the bed", "Under the bed", "Behind the sofa", "Next to the window"], "answer": 1, "why": "Мәтінде: «A bag is under the bed».", "topic": "Бөлме сипаттамасы", "passage": "This is my room. There is a bed next to the window. There is a lamp on the table. A bag is under the bed. The TV is in front of the sofa."},
+    {"type": "fill", "skill": "writing", "before": "The shoes are ", "after": " the bed. (астында)", "accepted": ["under", "below"], "why": "«Астында» — ==under==.", "topic": "under"},
+    {"type": "fill", "skill": "writing", "before": "Dana is ", "after": " home now.", "accepted": ["at"], "why": "«Үйде» — тұрақты тіркес ==at home==.", "topic": "at home"},
+    {"type": "order", "skill": "writing", "sentence": "The lamp is next to the bed", "why": "Реті: зат + is + предлог + the + орын.", "topic": "next to"},
+    {"type": "listen", "skill": "listening", "text": "The cat is under the chair", "options": ["The cat is under the chair", "The cat is on the chair", "The cat is behind the chair", "The cat is in the chair"], "answer": 0, "why": "Естілген сөйлем: ==under the chair== (орындықтың астында).", "topic": "under / on"},
+    {"type": "listen", "skill": "listening", "text": "The park is near the school", "options": ["The park is near the school", "The park is in front of the school", "The park is behind the school", "The bank is near the school"], "answer": 0, "why": "Естілген сөйлем: ==The park is near the school==.", "topic": "near"},
+    {"type": "speak", "skill": "speaking", "text": "My bag is on the sofa.", "tr": "Менің сөмкем диванның үстінде", "topic": "on"},
+    {"type": "speak", "skill": "speaking", "text": "The shop is next to the bank.", "tr": "Дүкен банктің жанында", "topic": "next to"},
+    {"type": "write", "skill": "writing", "prompt": "Өз бөлмеңді сипатта: There is / There are және орын предлогын қолданып 2 сөйлем жаз.", "any": ["in the", "on the", "under", "next to", "near", "behind", "in front of", "between"], "model": "There is a bed next to the window. There is a lamp on the shelf.", "why": "There is / are + зат + предлог + the + орын.", "topic": "Бөлмені сипаттау"}
+  ]
+}

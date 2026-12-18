@@ -1,0 +1,72 @@
+{
+ "id": "a2-work-study",
+ "title": "Work and study",
+ "kk": "Жұмыс, мамандық және оқу",
+ "minutes": 40,
+ "skills": ["speaking", "reading", "listening", "writing"],
+ "intro": "Бүгін өзіңнің жұмысың мен оқуың туралы айтуды үйренесің: «I work as a nurse» және «I study at university» деп таныстыра аласың.",
+ "theory": [
+  {"type": "p", "text": "Жаңа адаммен танысқанда ең жиі қойылатын сұрақ: «Не жұмыс істейсің?» Ағылшынша: What do you do? Бұл — «Сенің мамандығың қандай?» деген сұрақ, сондықтан жауабы мамандық немесе оқу орны туралы болады."},
+  {"type": "rule", "title": "What do you do? — жауап беру", "text": "Мамандық: ==I'm a teacher.== немесе ==I work as a teacher.== Жұмыс орны: ==I work in a hospital.==, ==I work for a bank.== Оқу: ==I study at university.==, ==I'm a student at the university.== Мамандық алдында a / an қойылады: ==I'm an engineer.=="},
+  {"type": "table", "head": ["Қай жағдай?", "Ағылшынша", "Қазақша"], "rows": [
+   ["Мамандық", "She works as a nurse.", "Ол медбике болып жұмыс істейді."],
+   ["Орын (ішінде)", "He works in an office.", "Ол кеңседе жұмыс істейді."],
+   ["Оқу орны", "I study at university.", "Мен университетте оқимын."],
+   ["Пән", "My favourite subject is maths.", "Менің сүйікті пәнім — математика."],
+   ["Күн тәртібі", "I start work at nine.", "Мен жұмысты тоғызда бастаймын."]
+  ]},
+  {"type": "rule", "title": "Әр түрлі шақтарды біріктіру", "text": "Қазір: ==I work in a bank.== Бұрын: ==I worked in a shop last year.== Жоспар: ==I'm going to study English next year.== Қабілет: ==I can speak three languages.== Үшінші жақта (he/she) Present Simple-де -s: ==She works==, ==He studies== (study → studies)."},
+  {"type": "cmp", "wrong": "I am work in a hospital.", "right": "I work in a hospital.", "why": "Қазақша «жұмыс істеймін» бір сөз болғандықтан, am/is қосып жібереміз. Present Simple-де to be керек емес: I work."},
+  {"type": "cmp", "wrong": "She work as a doctor and study at university.", "right": "She works as a doctor and studies at university.", "why": "He / she / it-тен кейін етістікке -s немесе -es қосылады. Study → studies (y → ies)."},
+  {"type": "dialog", "title": "A job interview", "lines": [
+   {"who": "Manager", "en": "Good morning, Nurlan. Please sit down.", "kk": "Қайырлы таң, Нұрлан. Отырыңыз."},
+   {"who": "Nurlan", "en": "Good morning. Thank you for seeing me.", "kk": "Қайырлы таң. Мені қабылдағаныңызға рахмет."},
+   {"who": "Manager", "en": "What do you do now?", "kk": "Қазір не істейсіз?"},
+   {"who": "Nurlan", "en": "I work as a salesman, and I study at university in the evening.", "kk": "Мен сатушы болып жұмыс істеймін, кешке университетте оқимын."},
+   {"who": "Manager", "en": "What did you study at university?", "kk": "Университетте не оқыдыңыз?"},
+   {"who": "Nurlan", "en": "I studied economics. I can speak English and Russian.", "kk": "Мен экономика оқыдым. Ағылшынша және орысша сөйлей аламын."},
+   {"who": "Manager", "en": "Good. What are you going to do in five years?", "kk": "Жақсы. Бес жылдан кейін не істемексіз?"},
+   {"who": "Nurlan", "en": "I'm going to be a manager in a big company.", "kk": "Мен үлкен компанияда менеджер болғым келеді."}
+  ]},
+  {"type": "tip", "text": "Қазақша «мен — мұғаліммін» дегенде жалғау жеткілікті, ал ағылшынша I am a teacher деп am және a керек. Мамандық сөзінің алдынан a/an тастап кетпе: «He is student» емес, «He is a student»."}
+ ],
+ "vocab": [
+  ["teacher", "мұғалім", "/ˈtiːtʃə/"],
+  ["doctor", "дәрігер", "/ˈdɒktə/"],
+  ["engineer", "инженер", "/ˌendʒɪˈnɪə/"],
+  ["nurse", "медбике", "/nɜːs/"],
+  ["driver", "жүргізуші", "/ˈdraɪvə/"],
+  ["lawyer", "заңгер", "/ˈlɔːjə/"],
+  ["salesman", "сатушы", "/ˈseɪlzmən/"],
+  ["boss", "бастық", "/bɒs/"],
+  ["colleague", "әріптес", "/ˈkɒliːɡ/"],
+  ["meeting", "жиналыс", "/ˈmiːtɪŋ/"],
+  ["salary", "жалақы", "/ˈsæləri/"],
+  ["subject", "пән", "/ˈsʌbdʒɪkt/"],
+  ["exam", "емтихан", "/ɪɡˈzæm/"],
+  ["homework", "үй тапсырмасы", "/ˈhəʊmwɜːk/"],
+  ["degree", "ғылыми дәреже", "/dɪˈɡriː/"]
+ ],
+ "examples": [
+  ["I work as an engineer in Almaty.", "Мен Алматыда инженер болып жұмыс істеймін."],
+  ["She studies medicine at university.", "Ол университетте медицина оқиды."],
+  ["My boss starts the meeting at ten.", "Менің бастығым жиналысты оннан бастайды."],
+  ["I have an exam on Monday, so I can't go out.", "Дүйсенбіде емтиханым бар, сондықтан шыға алмаймын."],
+  ["He worked as a driver two years ago.", "Ол екі жыл бұрын жүргізуші болып жұмыс істеді."],
+  ["I'm going to get a degree next year.", "Мен келесі жылы дәреже аламын."]
+ ],
+ "exercises": [
+  {"type": "choice", "skill": "reading", "q": "Dana ___ as a nurse in a big hospital.", "options": ["works", "work", "is work", "working"], "answer": 0, "why": "Dana — үшінші жақ жекеше, сондықтан етістікке -s қосылады: works.", "topic": "Present Simple"},
+  {"type": "choice", "skill": "reading", "q": "\"What do you do?\" — \"___\"", "options": ["I'm a lawyer.", "I'm doing a homework.", "I do on Monday.", "I am lawyer."], "answer": 0, "why": "What do you do? — мамандықты сұрайды. Жауабында a/an керек: I'm a lawyer.", "topic": "Мамандық"},
+  {"type": "choice", "skill": "reading", "q": "Which sentence is correct?", "options": ["He study at university.", "He studys at university.", "He studies at university.", "He is study at university."], "answer": 2, "why": "Study → studies: y әрпінің алдында дауыссыз дыбыс тұрса, y → ies болады.", "topic": "Емле"},
+  {"type": "choice", "skill": "reading", "q": "What does Aida do?", "options": ["She is a teacher and a student", "She is a nurse", "She is a driver", "She is a manager"], "answer": 0, "why": "Мәтінде Аида мектепте мұғалім болып жұмыс істейді және кешке университетте оқиды.", "topic": "Оқу", "passage": "Aida works as a teacher in a school in Shymkent. She starts work at eight in the morning. In the evening she studies English at university. She wants to get a degree. She says: \"I'm going to be a better teacher next year.\""},
+  {"type": "fill", "skill": "writing", "before": "My brother ", "after": " in a bank. He is an accountant.", "accepted": ["works"], "why": "My brother — he, сондықтан works (-s жалғауы).", "topic": "Present Simple"},
+  {"type": "fill", "skill": "writing", "before": "Last year I ", "after": " in a restaurant, but now I study.", "accepted": ["worked"], "why": "Last year — өткен шақ белгісі, сондықтан work → worked.", "topic": "Past Simple"},
+  {"type": "order", "skill": "writing", "sentence": "I work as a teacher", "why": "Реті: I + work as + a teacher. Мамандықтың алдында a қойылады.", "topic": "Сөйлем құрау"},
+  {"type": "listen", "skill": "listening", "text": "She works in a hospital", "options": ["She works in a hospital", "She worked in a hospital", "She works at a hospital", "He works in a hospital"], "answer": 0, "why": "Айтылғаны — works (қазір), in a hospital. Worked болса, өткен шақ болар еді.", "topic": "Тыңдау"},
+  {"type": "listen", "skill": "listening", "text": "I have an exam on Friday", "options": ["I have an exam on Friday", "I had an exam on Friday", "I have a class on Friday", "I have an exam on Monday"], "answer": 0, "why": "Айтылғаны — жұмада емтиханым бар. Exam, Friday және have сөздерін ажырат.", "topic": "Тыңдау"},
+  {"type": "speak", "skill": "speaking", "text": "I work as an engineer in a big company.", "tr": "Мен үлкен компанияда инженер болып жұмыс істеймін.", "topic": "Жұмыс туралы"},
+  {"type": "speak", "skill": "speaking", "text": "I study at university and I like my subjects.", "tr": "Мен университетте оқимын, пәндерім ұнайды.", "topic": "Оқу туралы"},
+  {"type": "write", "skill": "writing", "prompt": "Өзің туралы жаз: жұмыс істейсің бе, әлде оқисың ба? 2-3 сөйлем жаз (I work as… / I study at… қолдан).", "any": ["i work", "i study", "i'm a", "i am a"], "model": "I study at university. I'm a student. I'm going to be a doctor.", "why": "Жұмыс үшін I work as/in, оқу үшін I study at; мамандық алдына a/an қой.", "topic": "Жазу"}
+ ]
+}

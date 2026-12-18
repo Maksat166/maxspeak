@@ -1,0 +1,399 @@
+{
+ "id": "a1-ws-writing",
+ "title": "Writing workshop",
+ "kk": "Writing шеберханасы",
+ "minutes": 35,
+ "skills": [
+  "writing",
+  "reading",
+  "listening",
+  "speaking"
+ ],
+ "intro": "Бүгін ағылшынша дұрыс жазуды үйренесің: форма толтыру, өзің туралы 5-7 сөйлем жазу, қысқа хабарлама жазу және бас әріп пен тыныс белгілерін дұрыс қою.",
+ "theory": [
+  {
+   "type": "p",
+   "text": "Жазғанда ең алдымен сөйлемнің дұрыс көрінуі маңызды: бас әріп, нүкте және дұрыс сөз тәртібі. Қысқа, жай сөйлемдер жаз: бір сөйлем — бір ой."
+  },
+  {
+   "type": "rule",
+   "title": "Бас әріп қайда керек?",
+   "text": "Сөйлемнің бірінші сөзі, есім, қала мен ел атаулары, апта күндері бас әріппен жазылады: ==My name is Aida.==, ==I live in Almaty.==, ==on Monday==. Ең бастысы, ==I== (мен) әрқашан бас әріппен жазылады."
+  },
+  {
+   "type": "rule",
+   "title": "Тыныс белгілері",
+   "text": "Жай сөйлемнің соңына нүкте (full stop) қоямыз: ==I am a student.== Сұрақтың соңына сұрақ белгісі қоямыз: ==Where do you live?== Тізімде үтір қолданылады: ==I like tea, cake and fruit.=="
+  },
+  {
+   "type": "table",
+   "head": [
+    "Форма жолы",
+    "Қалай толтырамыз?",
+    "Мысал"
+   ],
+   "rows": [
+    [
+     "First name",
+     "Аты",
+     "Aida"
+    ],
+    [
+     "Surname",
+     "Тегі",
+     "Sarsen"
+    ],
+    [
+     "Age",
+     "Жасы (сан)",
+     "22"
+    ],
+    [
+     "Country",
+     "Елі",
+     "Kazakhstan"
+    ],
+    [
+     "City",
+     "Қаласы",
+     "Almaty"
+    ],
+    [
+     "Phone",
+     "Телефон нөмірі",
+     "555 0142"
+    ],
+    [
+     "Email",
+     "Электронды пошта",
+     "aida@mail.kz"
+    ]
+   ]
+  },
+  {
+   "type": "cmp",
+   "wrong": "i am aida. i live in almaty",
+   "right": "I am Aida. I live in Almaty.",
+   "why": "Ағылшынша I, есім және қала атауы әрқашан бас әріппен жазылады. Қазақша «мен» кіші әріппен жазылады, ал ағылшынша I әрқашан бас әріп. Сөйлем соңында нүкте қойылады."
+  },
+  {
+   "type": "cmp",
+   "wrong": "I am live in Almaty.",
+   "right": "I live in Almaty.",
+   "why": "Қазақ тілінде «мен тұрамын» деген бір сөз. Ағылшынша am және live қатар келмейді: I live (мен тұрамын) немесе I am a student (мен студентпін)."
+  },
+  {
+   "type": "dialog",
+   "title": "Filling in a form",
+   "lines": [
+    {
+     "who": "Receptionist",
+     "en": "Hello. Please fill in this form.",
+     "kk": "Сәлем. Осы форманы толтырыңыз."
+    },
+    {
+     "who": "Dana",
+     "en": "OK. First name: Dana.",
+     "kk": "Жақсы. Аты: Дана."
+    },
+    {
+     "who": "Receptionist",
+     "en": "And your surname?",
+     "kk": "Тегіңіз қандай?"
+    },
+    {
+     "who": "Dana",
+     "en": "Sarsen. S, A, R, S, E, N.",
+     "kk": "Сәрсен. С, А, Р, С, Е, Н."
+    },
+    {
+     "who": "Receptionist",
+     "en": "How old are you?",
+     "kk": "Жасыңыз нешеде?"
+    },
+    {
+     "who": "Dana",
+     "en": "I am twenty-three.",
+     "kk": "Жиырма үштемін."
+    },
+    {
+     "who": "Receptionist",
+     "en": "Thank you. Please write your email here.",
+     "kk": "Рақмет. Электронды поштаңызды осы жерге жазыңыз."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Өзің туралы жазғанда 5-7 қысқа сөйлем жаз: My name is… I am… years old. I am from… I live in… I am a… I like… Әр сөйлемді I, My немесе басқа жалпы бастауышпен бастау оңай."
+  }
+ ],
+ "vocab": [
+  [
+   "first name",
+   "аты",
+   ""
+  ],
+  [
+   "surname",
+   "тегі",
+   "/ˈsɜː.neɪm/"
+  ],
+  [
+   "age",
+   "жас",
+   "/eɪdʒ/"
+  ],
+  [
+   "country",
+   "ел",
+   "/ˈkʌn.tri/"
+  ],
+  [
+   "city",
+   "қала",
+   "/ˈsɪt.i/"
+  ],
+  [
+   "address",
+   "мекенжай",
+   "/əˈdres/"
+  ],
+  [
+   "phone number",
+   "телефон нөмірі",
+   ""
+  ],
+  [
+   "email",
+   "электронды пошта",
+   "/ˈiː.meɪl/"
+  ],
+  [
+   "form",
+   "форма, сауалнама",
+   "/fɔːm/"
+  ],
+  [
+   "sentence",
+   "сөйлем",
+   "/ˈsen.təns/"
+  ],
+  [
+   "capital letter",
+   "бас әріп",
+   ""
+  ],
+  [
+   "full stop",
+   "нүкте",
+   ""
+  ],
+  [
+   "question mark",
+   "сұрақ белгісі",
+   ""
+  ],
+  [
+   "message",
+   "хабарлама",
+   "/ˈmes.ɪdʒ/"
+  ],
+  [
+   "write",
+   "жазу",
+   "/raɪt/"
+  ]
+ ],
+ "examples": [
+  [
+   "My name is Aida Sarsen.",
+   "Менің атым — Аида Сәрсен."
+  ],
+  [
+   "I am twenty-two years old.",
+   "Мен жиырма екі жастамын."
+  ],
+  [
+   "I am from Kazakhstan.",
+   "Мен Қазақстаннан келдім."
+  ],
+  [
+   "I live in Almaty with my family.",
+   "Мен Алматыда отбасыммен тұрамын."
+  ],
+  [
+   "My email is aida@mail.kz.",
+   "Менің электронды поштам — aida@mail.kz."
+  ],
+  [
+   "Thank you for your message.",
+   "Хабарламаңыз үшін рақмет."
+  ]
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "skill": "writing",
+   "q": "Which sentence is correct?",
+   "options": [
+    "My name Aida.",
+    "My name is Aida.",
+    "Is my name Aida.",
+    "my name is Aida"
+   ],
+   "answer": 1,
+   "why": "Толық сөйлемде is керек, бірінші сөз бен есім бас әріппен жазылады, соңында нүкте тұрады: My name is Aida.",
+   "topic": "Capital letters"
+  },
+  {
+   "type": "choice",
+   "skill": "writing",
+   "q": "Which question is written correctly?",
+   "options": [
+    "Where you live?",
+    "Where do you live?",
+    "Where do live you?",
+    "Where do you live"
+   ],
+   "answer": 1,
+   "why": "Сұрақта do қосымша етістігі you-дан бұрын тұрады және соңында сұрақ белгісі қойылады: Where do you live?",
+   "topic": "Punctuation"
+  },
+  {
+   "type": "choice",
+   "skill": "writing",
+   "q": "What do you write after \"Country:\" in a form?",
+   "options": [
+    "Almaty",
+    "25",
+    "Kazakhstan",
+    "aida@mail.kz"
+   ],
+   "answer": 2,
+   "why": "Country — «ел». Almaty — қала (City), 25 — жас (Age), ал aida@mail.kz — электронды пошта (Email).",
+   "topic": "Forms"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "What is the main mistake in this message?",
+   "passage": "hi tom. i am in almaty. my phone is 555 0142.",
+   "options": [
+    "It has no capital letters for Hi, Tom, I and Almaty",
+    "It has too many full stops",
+    "It is too long",
+    "It has no verbs"
+   ],
+   "answer": 0,
+   "why": "Hi, Tom, I, My және Almaty бас әріппен жазылуы керек. Дұрысы: Hi Tom. I am in Almaty. My phone is 555 0142.",
+   "topic": "Capital letters"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "My name ",
+   "after": " Dana. I am twenty-two.",
+   "accepted": [
+    "is"
+   ],
+   "why": "My name is… — «менің атым…». Name жекеше болғандықтан is қолданамыз.",
+   "topic": "To be"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "She ",
+   "after": " in Shymkent. She is a nurse.",
+   "accepted": [
+    "lives"
+   ],
+   "why": "She үшін Present Simple етістігіне -s қосамыз: She lives.",
+   "topic": "Present Simple"
+  },
+  {
+   "type": "order",
+   "skill": "writing",
+   "sentence": "I live in Almaty with my family",
+   "why": "Сөз реті: I (бастауыш) + live (етістік) + in Almaty (орын) + with my family.",
+   "topic": "Sentences"
+  },
+  {
+   "type": "order",
+   "skill": "writing",
+   "sentence": "Thank you for your message",
+   "why": "Бұл — хабарламаға жауап берудің тұрақты сөйлемі: Thank you for your message.",
+   "topic": "Messages"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "I am twenty years old",
+   "options": [
+    "I am twelve years old",
+    "I am twenty years old",
+    "I am thirty years old",
+    "He is twenty years old"
+   ],
+   "answer": 1,
+   "why": "Twenty (20) мен twelve (12) және thirty (30) ұқсас естіледі. Бастауыш та (I / He) маңызды.",
+   "topic": "Age"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "Please write your name here",
+   "options": [
+    "Please write your name here",
+    "Please write your number here",
+    "Please right your name here",
+    "Please write your name there"
+   ],
+   "answer": 0,
+   "why": "Дұрыс жауап: Please write your name here. Name мен number, here мен there сөздерін мұқият тыңда.",
+   "topic": "Forms"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "My name is Aida. I am twenty years old.",
+   "tr": "Менің атым Аида. Мен жиырма жастамын.",
+   "topic": "Shadowing"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "I live in Almaty with my family.",
+   "tr": "Мен Алматыда отбасыммен тұрамын.",
+   "topic": "Shadowing"
+  },
+  {
+   "type": "write",
+   "skill": "writing",
+   "prompt": "Өзің туралы 5 қысқа сөйлем жаз: атың, жасың, елің, қалаң және не ұнатасың.",
+   "any": [
+    "my name is",
+    "i am",
+    "i'm",
+    "i live"
+   ],
+   "model": "My name is Aida. I am twenty years old. I am from Kazakhstan. I live in Almaty. I like music.",
+   "why": "Әр сөйлемді бас әріппен бастап, соңына нүкте қой. I әрқашан бас әріппен жазылады.",
+   "topic": "About me"
+  },
+  {
+   "type": "write",
+   "skill": "writing",
+   "prompt": "Досыңа қысқа хабарлама жаз: оны сенбіде үйіңе шақыр. Ағылшынша 2 сөйлем.",
+   "any": [
+    "saturday",
+    "come",
+    "party",
+    "visit"
+   ],
+   "model": "Hi Ali! Come to my house on Saturday.",
+   "why": "Апта күні бас әріппен жазылады: Saturday. Хабарлама қысқа және түсінікті болуы керек.",
+   "topic": "Message"
+  }
+ ]
+}

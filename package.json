@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "node build.mjs",
+    "build": "node tools/build-content.mjs && node build.mjs",
     "start": "node server/index.js"
   },
   "keywords": [],

@@ -1,0 +1,66 @@
+{
+  "id": "a1-ps-third",
+  "title": "Present Simple: he / she / it",
+  "kk": "Present Simple: үшінші жақ (-s / -es)",
+  "minutes": 20,
+  "skills": ["reading", "listening", "speaking", "writing"],
+  "intro": "Бүгін басқа адамның күнделікті өмірі туралы айтуды үйренесің: he / she / it үшін етістікке -s немесе -es жалғанады.",
+  "theory": [
+    {"type": "p", "text": "I / you / we / they үшін етістік өзгермейді: ==I work==. Ал he / she / it үшін етістік соңына -s жалғанады: ==He works==. Қазақ тілінде бұлай емес (мен жұмыс істеймін, ол жұмыс істейді — жалғау басқа), сондықтан -s-ті жиі ұмытады."},
+    {"type": "rule", "title": "1) Көп етістік + -s", "text": "==work → works==, ==live → lives==, ==play → plays==, ==start → starts==. Етістіктің алдында ==y== дауысты әріптен кейін тұрса, тек -s қосамыз: ==plays==."},
+    {"type": "rule", "title": "2) -s, -sh, -ch, -x, -o соңында + -es", "text": "==watch → watches==, ==finish → finishes==, ==go → goes==, ==do → does==, ==fix → fixes==."},
+    {"type": "rule", "title": "3) Дауыссыз + y → -ies; have → has", "text": "==study → studies==, ==try → tries==. Ерекше етістік: ==have → has== (He has a car)."},
+    {"type": "table", "head": ["Соңы", "Айтылуы", "Мысал"], "rows": [["/s/ — p, t, k соңынан кейін", "s", "works, starts"], ["/z/ — дыбыстан және дауыстыдан кейін", "z", "lives, plays, goes"], ["/ɪz/ — s, sh, ch, x соңынан кейін", "ɪz", "watches, finishes"]]},
+    {"type": "cmp", "wrong": "He work in a bank.", "right": "He works in a bank.", "why": "he / she / it-тен кейін етістікке -s керек: works."},
+    {"type": "cmp", "wrong": "She have a brother.", "right": "She has a brother.", "why": "have етістігі he / she / it-пен ==has== болады, «haves» деп айтылмайды."},
+    {"type": "table", "head": ["Уақыт", "Ағылшынша"], "rows": [["7:00", "seven o'clock"], ["7:30", "half past seven"], ["7:45", "quarter to eight"]]},
+    {"type": "dialog", "title": "What does your brother do?", "lines": [
+      {"who": "Sara", "en": "What does your brother do?", "kk": "Ағаң немен айналысады (кім болып жұмыс істейді)?"},
+      {"who": "Nurlan", "en": "He is a driver. He starts work at seven.", "kk": "Ол — жүргізуші. Жұмысын жетіде бастайды."},
+      {"who": "Sara", "en": "That is early!", "kk": "Бұл өте ерте ғой!"},
+      {"who": "Nurlan", "en": "Yes. He finishes at four. Then he plays football.", "kk": "Иә. Төртте аяқтайды. Содан кейін футбол ойнайды."},
+      {"who": "Sara", "en": "And your sister?", "kk": "Ал қарындасың ше?"},
+      {"who": "Nurlan", "en": "She works in a bank. She gets up at half past seven.", "kk": "Ол банкте жұмыс істейді. Жеті жарымда тұрады."}
+    ]},
+    {"type": "tip", "text": "What does your brother do? — «Ол кім болып жұмыс істейді?» деген қалыпты сұрақ. Does-сұрақтарын келесі сабақтардың бірінде толық үйренесің, қазір тек жауаптарға назар аудар."}
+  ],
+  "vocab": [
+    ["wake up", "ояну", "/weɪk ʌp/"],
+    ["get up", "төсектен тұру", "/ɡet ʌp/"],
+    ["have breakfast", "таңғы ас ішу", "/hæv ˈbrek.fəst/"],
+    ["go to work", "жұмысқа бару", "/ɡoʊ tə wɜːk/"],
+    ["start", "бастау, басталу", "/stɑːt/"],
+    ["finish", "аяқтау", "/ˈfɪn.ɪʃ/"],
+    ["go to bed", "ұйықтауға жату", "/ɡoʊ tə bed/"],
+    ["in the morning", "таңертең", "/ɪn ðə ˈmɔː.nɪŋ/"],
+    ["in the afternoon", "түстен кейін", "/ɪn ði ˌɑːf.təˈnuːn/"],
+    ["in the evening", "кешке", "/ɪn ði ˈiːv.nɪŋ/"],
+    ["o'clock", "сағат (тұп-тура)", "/əˈklɒk/"],
+    ["half past", "жарым", "/hɑːf pɑːst/"],
+    ["quarter to", "…ға он бес минут қалды", "/ˈkwɔː.tə tuː/"],
+    ["study", "оқу, білім алу", "/ˈstʌd.i/"],
+    ["watch", "қарау", "/wɒtʃ/"]
+  ],
+  "examples": [
+    ["She works in a hospital.", "Ол ауруханада жұмыс істейді."],
+    ["My father gets up at six o'clock.", "Әкем сағат алтыда тұрады."],
+    ["Ali goes to bed at half past ten.", "Әли оныншы жарымда ұйықтайды."],
+    ["The lesson starts at nine.", "Сабақ тоғызда басталады."],
+    ["Dana has breakfast in the morning.", "Дана таңертең таңғы ас ішеді."],
+    ["My sister studies English at university.", "Қарындасым университетте ағылшын тілін оқиды."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "He ___ up at seven.", "options": ["get", "gets", "getting", "geting"], "answer": 1, "why": "he-ден кейін етістікке -s: ==gets==.", "topic": "-s жалғауы"},
+    {"type": "choice", "skill": "reading", "q": "She ___ English at school.", "options": ["study", "studys", "studies", "studyes"], "answer": 2, "why": "Дауыссыздан кейінгі y → ies: study → ==studies==.", "topic": "y → ies"},
+    {"type": "choice", "skill": "reading", "q": "My father ___ TV in the evening.", "options": ["watch", "watchs", "watching", "watches"], "answer": 3, "why": "-ch соңына -es қосылады: ==watches==.", "topic": "-es жалғауы"},
+    {"type": "choice", "skill": "reading", "q": "Dana finishes work at ___.", "options": ["four o'clock", "half past six", "seven o'clock", "ten o'clock"], "answer": 0, "why": "Мәтінде: «She finishes work at four o'clock».", "topic": "Күн тәртібі", "passage": "Dana is a nurse. She gets up at six o'clock. She has breakfast at half past six. She goes to work at seven. She finishes work at four o'clock. She goes to bed at ten."},
+    {"type": "fill", "skill": "writing", "before": "My brother ", "after": " (have) a new bike.", "accepted": ["has"], "why": "have + he/she/it → ==has==.", "topic": "has"},
+    {"type": "fill", "skill": "writing", "before": "Anna ", "after": " (go) to bed at ten.", "accepted": ["goes"], "why": "-o соңына -es: ==goes==.", "topic": "-es жалғауы"},
+    {"type": "order", "skill": "writing", "sentence": "Ali finishes work at five", "why": "Реті: Ali + finishes + work + at + five.", "topic": "Сөйлем құрау"},
+    {"type": "listen", "skill": "listening", "text": "She watches TV in the evening", "options": ["She watches TV in the evening", "She watch TV in the evening", "She watches TV in the morning", "He watches TV in the evening"], "answer": 0, "why": "Естілген сөйлем: ==She watches TV in the evening==.", "topic": "-es айтылуы"},
+    {"type": "listen", "skill": "listening", "text": "He starts work at half past eight", "options": ["He starts work at half past eight", "He starts work at quarter to eight", "He start work at half past eight", "He starts work at half past seven"], "answer": 0, "why": "Естілген сөйлем: ==half past eight== (сегіз жарым).", "topic": "Уақыт"},
+    {"type": "speak", "skill": "speaking", "text": "My sister studies English.", "tr": "Қарындасым ағылшын тілін оқиды", "topic": "-ies"},
+    {"type": "speak", "skill": "speaking", "text": "He goes to work at seven o'clock.", "tr": "Ол жұмысқа сағат жетіде барады", "topic": "Күн тәртібі"},
+    {"type": "write", "skill": "writing", "prompt": "Туысыңның немесе досыңның күні туралы 2 сөйлем жаз (He ... / She ...).", "any": ["he ", "she ", "my "], "model": "My brother gets up at six. He goes to work at seven.", "why": "he / she-ден кейін етістікке -s немесе -es қосуды ұмытпа.", "topic": "Басқа адам туралы"}
+  ]
+}

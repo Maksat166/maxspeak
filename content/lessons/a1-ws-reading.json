@@ -1,0 +1,383 @@
+{
+ "id": "a1-ws-reading",
+ "title": "Reading workshop",
+ "kk": "Reading шеберханасы",
+ "minutes": 35,
+ "skills": [
+  "reading",
+  "writing",
+  "speaking"
+ ],
+ "intro": "Бүгін қысқа мәтіндерді дұрыс оқуды үйренесің: негізгі ойды тез табу, керек фактіні іздеу және белгісіз сөздің мағынасын болжау.",
+ "theory": [
+  {
+   "type": "p",
+   "text": "Мәтінді оқығанда әр сөзді аударудың қажеті жоқ. А1 деңгейінде мақсат — мәтін не туралы екенін түсіну және сұраққа жауап беретін бір-екі фактіні табу. Үш стратегияны қолдан: skim, scan, guess."
+  },
+  {
+   "type": "rule",
+   "title": "1. Skim — жылдам шолу",
+   "text": "Мәтінді тез көз жүгіртіп шық: тақырыбын, бірінші сөйлемін, суретін қара. Мақсат — мәтін не туралы екенін түсіну: ==a person== (адам), ==a message== (хабарлама), ==a room== (бөлме), ==a menu== (мәзір)."
+  },
+  {
+   "type": "rule",
+   "title": "2. Scan — нақты ақпаратты іздеу",
+   "text": "Сұрақты алдымен оқы. Сосын мәтіннен тек керек сөзді іздеп таб: сан, уақыт, есім, орын. Мысалы, сұрақ ==What time?== болса, тек сандарды қара: ==six o'clock==, ==half past seven==."
+  },
+  {
+   "type": "rule",
+   "title": "3. Guess — белгісіз сөзді болжау",
+   "text": "Белгісіз сөз кездессе, тоқтама. Оның жанындағы сөздерге қара: ==Rex is a small dog. He is a puppy.== Мұнда puppy — «күшік», себебі алдында small dog бар."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Мәтін түрі",
+    "Не іздейсің?",
+    "Мысал"
+   ],
+   "rows": [
+    [
+     "Profile (сипаттама)",
+     "аты, жасы, қаласы, хоббиі",
+     "I am 24. I live in Almaty."
+    ],
+    [
+     "Message (хабарлама)",
+     "кім жазды, қашан, қайда",
+     "See you at six."
+    ],
+    [
+     "Daily routine (күн тәртібі)",
+     "уақыт және әрекет",
+     "She gets up at seven."
+    ],
+    [
+     "Notice / menu (хабарландыру)",
+     "бағасы, ашық-жабық күндері",
+     "Closed on Sunday."
+    ]
+   ]
+  },
+  {
+   "type": "cmp",
+   "wrong": "I read every word and translate it.",
+   "right": "I read the question first, then I scan the text.",
+   "why": "Әр сөзді аударсаң, көп уақыт кетеді және ойдан адасасың. Алдымен сұрақты оқып, жауабын мәтіннен іздеген әлдеқайда тиімді."
+  },
+  {
+   "type": "dialog",
+   "title": "Reading a message",
+   "lines": [
+    {
+     "who": "Aida",
+     "en": "Look, I have a message from Dana.",
+     "kk": "Қара, Данадан хабарлама келді."
+    },
+    {
+     "who": "Ali",
+     "en": "What does it say?",
+     "kk": "Онда не жазылған?"
+    },
+    {
+     "who": "Aida",
+     "en": "Come to my house at six.",
+     "kk": "Сағат алтыда біздің үйге кел."
+    },
+    {
+     "who": "Ali",
+     "en": "Is the party on Saturday?",
+     "kk": "Той сенбіде ме?"
+    },
+    {
+     "who": "Aida",
+     "en": "Yes, it is. Look, it says Saturday here.",
+     "kk": "Иә. Қара, мұнда Saturday деп жазылған."
+    },
+    {
+     "who": "Ali",
+     "en": "Great! I can come.",
+     "kk": "Тамаша! Мен келе аламын."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Қазақ тілінде сөйлемнің соңында етістік тұрады, ал ағылшынша етістік бастауыштан кейін келеді: He lives in Almaty. Мәтінді оқығанда алдымен «кім?» және «не істейді?» деген сөздерді тап, сонда сөйлем жылдам түсінікті болады."
+  }
+ ],
+ "vocab": [
+  [
+   "read",
+   "оқу",
+   "/riːd/"
+  ],
+  [
+   "text",
+   "мәтін",
+   "/tekst/"
+  ],
+  [
+   "message",
+   "хабарлама",
+   "/ˈmes.ɪdʒ/"
+  ],
+  [
+   "notice",
+   "хабарландыру",
+   "/ˈnəʊ.tɪs/"
+  ],
+  [
+   "menu",
+   "мәзір",
+   "/ˈmen.juː/"
+  ],
+  [
+   "open",
+   "ашық",
+   "/ˈəʊ.pən/"
+  ],
+  [
+   "closed",
+   "жабық",
+   "/kləʊzd/"
+  ],
+  [
+   "student",
+   "студент",
+   "/ˈstjuː.dənt/"
+  ],
+  [
+   "near",
+   "жақын",
+   "/nɪə(r)/"
+  ],
+  [
+   "small",
+   "кішкентай",
+   "/smɔːl/"
+  ],
+  [
+   "puppy",
+   "күшік",
+   "/ˈpʌp.i/"
+  ],
+  [
+   "o'clock",
+   "сағат (нақты уақыт)",
+   "/əˈklɒk/"
+  ],
+  [
+   "half past",
+   "жарым (уақыт)",
+   ""
+  ],
+  [
+   "by bus",
+   "автобуспен",
+   ""
+  ]
+ ],
+ "examples": [
+  [
+   "Nurlan is a student in Almaty.",
+   "Нұрлан — Алматыдағы студент."
+  ],
+  [
+   "Come to the café at six o'clock.",
+   "Сағат алтыда кафеге кел."
+  ],
+  [
+   "Sara goes to work by bus.",
+   "Сара жұмысқа автобуспен барады."
+  ],
+  [
+   "There is a lamp on the desk.",
+   "Үстелдің үстінде шам тұр."
+  ],
+  [
+   "The café is closed on Sunday.",
+   "Кафе жексенбіде жабық."
+  ],
+  [
+   "A puppy is a small dog.",
+   "Күшік — кішкентай ит."
+  ]
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Where does Nurlan live?",
+   "passage": "Hello! My name is Nurlan. I am 24 years old. I am from Shymkent, but I live in Almaty. I am a student. I like football and music.",
+   "options": [
+    "In Shymkent",
+    "In Astana",
+    "In Almaty",
+    "In a small village"
+   ],
+   "answer": 2,
+   "why": "Мәтінде «I live in Almaty» делінген. Shymkent — ол туған жері (from), тұратын жері емес.",
+   "topic": "Profile"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "What does Nurlan like?",
+   "passage": "Hello! My name is Nurlan. I am 24 years old. I am from Shymkent, but I live in Almaty. I am a student. I like football and music.",
+   "options": [
+    "Football and music",
+    "Tea and cake",
+    "Books and films",
+    "Dogs and cats"
+   ],
+   "answer": 0,
+   "why": "Соңғы сөйлемде: «I like football and music». Керекті фактіні scan арқылы таптық.",
+   "topic": "Profile"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "What time does Ali want Aida to come?",
+   "passage": "Hi Aida! I am at the café near the station. I am with Dana. Come at six o'clock. See you! Ali",
+   "options": [
+    "At five",
+    "At six",
+    "At seven",
+    "At half past six"
+   ],
+   "answer": 1,
+   "why": "Хабарламада «Come at six o'clock» деп жазылған. Уақытты сұраса, тек сандарды іздейміз.",
+   "topic": "Message"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "How does Sara go to work?",
+   "passage": "Sara gets up at seven. She has breakfast at half past seven. She goes to work by bus. She finishes work at five and then goes to the gym. She goes to bed at eleven.",
+   "options": [
+    "By car",
+    "By bus",
+    "On foot",
+    "By bike"
+   ],
+   "answer": 1,
+   "why": "«She goes to work by bus» — «автобуспен». Мәтінде басқа көлік туралы айтылмаған.",
+   "topic": "Daily routine"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Where is the lamp?",
+   "passage": "My room is small. There is a bed near the window. There is a desk and a chair next to the bed. There is a lamp on the desk. There isn't a TV.",
+   "options": [
+    "Near the window",
+    "On the bed",
+    "On the desk",
+    "Next to the chair"
+   ],
+   "answer": 2,
+   "why": "«There is a lamp on the desk» — шам үстелдің үстінде. On — «үстінде».",
+   "topic": "Room"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "When is the café closed?",
+   "passage": "Green Cup Café. Open: Monday to Saturday, 8:00 to 20:00. Closed on Sunday. Tea: 300 tenge. Coffee: 600 tenge. Cake: 900 tenge.",
+   "options": [
+    "On Saturday",
+    "On Monday",
+    "On Sunday",
+    "At 8:00"
+   ],
+   "answer": 2,
+   "why": "Хабарландыруда «Closed on Sunday» тұр. Closed — «жабық», open — «ашық».",
+   "topic": "Notice"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "The café is closed on Sunday.",
+   "tr": "Кафе жексенбіде жабық.",
+   "topic": "Reading aloud"
+  },
+  {
+   "type": "fill",
+   "skill": "reading",
+   "before": "The notice says: 'Open Monday to Saturday.' So the café is ",
+   "after": " on Sunday.",
+   "accepted": [
+    "closed"
+   ],
+   "why": "Open — ашық, ал жексенбі жұмыс күні емес, демек кафе closed (жабық).",
+   "topic": "Notice"
+  },
+  {
+   "type": "fill",
+   "skill": "reading",
+   "before": "Sara goes to work ",
+   "after": " bus.",
+   "accepted": [
+    "by"
+   ],
+   "why": "Көлікпен барғанда by қолданамыз: by bus, by car, by train.",
+   "topic": "Daily routine"
+  },
+  {
+   "type": "order",
+   "skill": "reading",
+   "sentence": "I read the question first",
+   "why": "Реті: бастауыш + етістік + толықтауыш + first. Алдымен сұрақты оқу — жақсы стратегия.",
+   "topic": "Strategy"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "The café is closed on Sunday",
+   "options": [
+    "The café is closed on Sunday",
+    "The café is open on Sunday",
+    "The café is closed on Monday",
+    "The café is close to Sunday"
+   ],
+   "answer": 0,
+   "why": "Closed on Sunday — «жексенбіде жабық». Open — керісінше «ашық».",
+   "topic": "Notice"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "She goes to work by bus",
+   "options": [
+    "She goes to work by bus",
+    "She goes to work by car",
+    "He goes to work by bus",
+    "She goes to school by bus"
+   ],
+   "answer": 0,
+   "why": "Дұрыс жауап: She goes to work by bus. She / he, work / school және bus / car сөздеріне назар аудар.",
+   "topic": "Daily routine"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "My name is Nurlan. I live in Almaty.",
+   "tr": "Менің атым Нұрлан. Мен Алматыда тұрамын.",
+   "topic": "Reading aloud"
+  },
+  {
+   "type": "write",
+   "skill": "writing",
+   "prompt": "Өз бөлмең туралы ағылшынша 2 сөйлем жаз: бөлмеңде не бар (There is… / There are…).",
+   "any": [
+    "there is",
+    "there's",
+    "there are"
+   ],
+   "model": "There is a bed in my room. There is a desk near the window.",
+   "why": "Бөлмені сипаттағанда There is + жекеше зат, There are + көпше зат құрылымын қолданамыз.",
+   "topic": "Room"
+  }
+ ]
+}

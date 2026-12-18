@@ -1,0 +1,371 @@
+{
+  "id": "a0-to-be-neg",
+  "title": "To be: negative and questions",
+  "kk": "To be: болымсыз және сұрақ",
+  "minutes": 40,
+  "skills": [
+    "reading",
+    "listening",
+    "speaking",
+    "writing"
+  ],
+  "intro": "Бүгін am/is/are етістігімен болымсыз сөйлем құрып, сұрақ қойып, қысқа жауап беруді үйренесің. Сонымен жаңа таныспен өзің туралы сөйлесе аласың.",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Қазақша «Мен студент емеспін» дегенде «емес» сөзін қосамыз. Ағылшынша am, is, are сөздерінен кейін ==not== қосылады. Қазақша сұрақта «па/пе» жұрнағы тұрады, ал ағылшынша сұрақта am/is/are сөйлемнің басына шығады."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Толық түрі",
+        "Қысқа түрі"
+      ],
+      "rows": [
+        [
+          "I am not",
+          "I'm not"
+        ],
+        [
+          "you are not",
+          "you aren't / you're not"
+        ],
+        [
+          "he is not",
+          "he isn't / he's not"
+        ],
+        [
+          "she is not",
+          "she isn't / she's not"
+        ],
+        [
+          "it is not",
+          "it isn't / it's not"
+        ],
+        [
+          "we are not",
+          "we aren't / we're not"
+        ],
+        [
+          "they are not",
+          "they aren't / they're not"
+        ]
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Болымсыз: be + not",
+      "text": "Am/is/are-дан кейін not қояды: ==I am not a teacher.== ==He is not from Almaty.== ==They aren't students.== Сөйлемде do/does қосудың қажеті жоқ."
+    },
+    {
+      "type": "rule",
+      "title": "Сұрақ: am/is/are алға шығады",
+      "text": "Am/is/are бастауыштың алдына шығады: ==You are a student.== → ==Are you a student?== ==She is a nurse.== → ==Is she a nurse?== Қысқа жауап: ==Yes, I am.== / ==No, he isn't.== (Yes, I'm. деп айтылмайды; Yes, I am.)"
+    },
+    {
+      "type": "rule",
+      "title": "Wh-сұрақтар",
+      "text": "Сұрау сөзі (who, what, where, how old) алдымен тұрады, одан кейін am/is/are: ==Who is he?== ==What is your job?== ==Where are you from?== ==How old are you?== Жауабы: ==I am 20.== немесе ==I am 20 years old.=="
+    },
+    {
+      "type": "cmp",
+      "wrong": "She not is a doctor.",
+      "right": "She is not a doctor.",
+      "why": "Not әрдайым am/is/are-дан кейін тұрады. «She is not» немесе «She isn't»."
+    },
+    {
+      "type": "cmp",
+      "wrong": "You a student?",
+      "right": "Are you a student?",
+      "why": "Қазақ тілінде сұрақ «па/пе» арқылы жасалады, ал ағылшынша сөйлем басына Are/Is/Am шығарылады. Тек интонациямен сұрақ құруға болмайды."
+    },
+    {
+      "type": "dialog",
+      "title": "Meeting someone new",
+      "lines": [
+        {
+          "who": "Dana",
+          "en": "Hi! Are you from Astana?",
+          "kk": "Сәлем! Сен Астанаданбысың?"
+        },
+        {
+          "who": "Tom",
+          "en": "No, I'm not. I'm from Canada.",
+          "kk": "Жоқ. Мен Канададанмын."
+        },
+        {
+          "who": "Dana",
+          "en": "Are you a student?",
+          "kk": "Сен студентсің бе?"
+        },
+        {
+          "who": "Tom",
+          "en": "Yes, I am. How old are you?",
+          "kk": "Иә. Сен неше жастасың?"
+        },
+        {
+          "who": "Dana",
+          "en": "I'm 19. Where is your friend from?",
+          "kk": "Мен 19-дамын. Досың қайдан?"
+        },
+        {
+          "who": "Tom",
+          "en": "He isn't from Canada. He is Turkish.",
+          "kk": "Ол Канададан емес. Ол — түрік."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Қазақша «Сен қайдансың?» дегенде «Where are you?» (сен қайдасың?) деп айтып қалмау керек. «Қайдан?» дегенді ағылшынша «Where are you from?» деп айтамыз. From сөзі соңында тұрады."
+    }
+  ],
+  "vocab": [
+    [
+      "Kazakhstan",
+      "Қазақстан",
+      "/ˌkæz.əkˈstɑːn/"
+    ],
+    [
+      "Kazakh",
+      "қазақ",
+      "/kəˈzæk/"
+    ],
+    [
+      "Russian",
+      "орыс",
+      "/ˈrʌʃ.ən/"
+    ],
+    [
+      "Turkish",
+      "түрік",
+      "/ˈtɜː.kɪʃ/"
+    ],
+    [
+      "American",
+      "америкалық",
+      "/əˈmer.ɪ.kən/"
+    ],
+    [
+      "country",
+      "ел, мемлекет",
+      "/ˈkʌn.tri/"
+    ],
+    [
+      "from",
+      "-нан, -ден (қайдан)",
+      "/frɒm/"
+    ],
+    [
+      "engineer",
+      "инженер",
+      "/ˌen.dʒɪˈnɪər/"
+    ],
+    [
+      "nurse",
+      "мейірбике",
+      "/nɜːs/"
+    ],
+    [
+      "worker",
+      "жұмысшы",
+      "/ˈwɜː.kər/"
+    ],
+    [
+      "job",
+      "жұмыс, мамандық",
+      "/dʒɒb/"
+    ],
+    [
+      "age",
+      "жас",
+      "/eɪdʒ/"
+    ],
+    [
+      "years old",
+      "жаста",
+      "/jɪəz əʊld/"
+    ],
+    [
+      "who",
+      "кім",
+      "/huː/"
+    ],
+    [
+      "where",
+      "қайда",
+      "/weər/"
+    ]
+  ],
+  "examples": [
+    [
+      "I am not a doctor.",
+      "Мен дәрігер емеспін."
+    ],
+    [
+      "He isn't from Russia.",
+      "Ол Ресейден емес."
+    ],
+    [
+      "Are you a student?",
+      "Сен студентсің бе?"
+    ],
+    [
+      "Yes, I am. / No, I'm not.",
+      "Иә. / Жоқ."
+    ],
+    [
+      "Where is she from?",
+      "Ол қайдан?"
+    ],
+    [
+      "How old are they?",
+      "Олар неше жаста?"
+    ]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "I ___ a nurse. I am an engineer.",
+      "options": [
+        "am not",
+        "is not",
+        "are not",
+        "not am"
+      ],
+      "answer": 0,
+      "why": "I-мен am қолданылады: I am not. Not әрдайым am-нан кейін тұрады.",
+      "topic": "Negative"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "He ___ from Almaty. He is from Shymkent.",
+      "options": [
+        "aren't",
+        "isn't",
+        "not is",
+        "don't"
+      ],
+      "answer": 1,
+      "why": "He-мен is қолданылады: he isn't (= he is not).",
+      "topic": "Negative"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "___ you a teacher?",
+      "options": [
+        "Is",
+        "Am",
+        "Are",
+        "Do"
+      ],
+      "answer": 2,
+      "why": "You-мен are қолданылады, сұрақта Are сөйлем басына шығады.",
+      "topic": "Questions"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Is Dana from Astana?",
+      "options": [
+        "Yes, she is.",
+        "No, she is from Astana.",
+        "Yes, he is.",
+        "No, she is not Astana."
+      ],
+      "answer": 0,
+      "why": "Мәтінде «Dana is from Astana» дейді. Сондықтан жауап: Yes, she is. Dana — қыз, сондықтан she.",
+      "topic": "Reading",
+      "passage": "Dana is from Astana. She is 19. She is a student. Her friend Tom is from Canada. He isn't Kazakh."
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "We ",
+      "after": " students. We are teachers.",
+      "accepted": [
+        "aren't",
+        "are not"
+      ],
+      "why": "We + are not = we aren't.",
+      "topic": "Negative"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "",
+      "after": " is your job? — I am a driver.",
+      "accepted": [
+        "what"
+      ],
+      "why": "Мамандық туралы сұрағанда «What is your job?» дейміз. Who — адам туралы сұрау.",
+      "topic": "Wh-questions"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "Where are you from",
+      "why": "Сұрау сөзі + are + бастауыш + from. Сұрақта are сөйлем басына жақын тұрады.",
+      "topic": "Wh-questions"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "He isn't a student",
+      "options": [
+        "He is a student",
+        "She isn't a student",
+        "He isn't a student",
+        "He isn't a teacher"
+      ],
+      "answer": 2,
+      "why": "Isn't = is not. Isn't есту қиын, сондықтан соңына дейін мұқият тыңда.",
+      "topic": "Negative"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "Are you from Kazakhstan?",
+      "options": [
+        "Are you from Kazakhstan?",
+        "Is she from Kazakhstan?",
+        "Are you from Russia?",
+        "You are from Kazakhstan."
+      ],
+      "answer": 0,
+      "why": "Сұрақта Are сөйлем басында тұрады, бұл — сұрақтың басты белгісі.",
+      "topic": "Questions"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "No, I'm not. I'm an engineer.",
+      "tr": "Жоқ, мен — инженермін.",
+      "topic": "Short answers"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "How old are you?",
+      "tr": "Сен неше жастасың?",
+      "topic": "Wh-questions"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Өзің туралы 2 сөйлем жаз: бір болымды және бір болымсыз (мысалы, мамандығың және елің).",
+      "any": [
+        "i am not",
+        "i'm not",
+        "i am",
+        "i'm"
+      ],
+      "model": "I am a student. I am not from Russia.",
+      "why": "I am … — болымды, I am not … — болымсыз. Екеуін де қолдан.",
+      "topic": "Negative"
+    }
+  ]
+}

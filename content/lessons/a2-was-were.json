@@ -1,0 +1,66 @@
+{
+  "id": "a2-was-were",
+  "title": "Was / Were",
+  "kk": "Was / Were: өткен шақтағы to be",
+  "minutes": 40,
+  "skills": ["listening", "speaking", "reading", "writing"],
+  "intro": "Бүгін өткенде қайда болғаныңды, қандай күйде болғаныңды was және were арқылы айтуды үйренесің: «Кеше мен жұмыста болдым».",
+  "theory": [
+    {"type": "p", "text": "Was және were — am/is/are етістігінің өткен шақтағы түрі. Қазақша «болдым, болды, болдық» дегенге жуық. Олар тұрған жерді, күйді және уақытты айтқанда қолданылады: I was tired yesterday — Кеше мен шаршадым."},
+    {"type": "table", "head": ["Бастауыш", "Қазір", "Өткенде"], "rows": [["I", "am", "was"], ["he / she / it", "is", "was"], ["you / we / they", "are", "were"]]},
+    {"type": "rule", "title": "Болымсыз: wasn't / weren't", "text": "was + not = ==wasn't==, were + not = ==weren't==: ==She wasn't at home.==, ==We weren't busy.== Басқа көмекші етістік керек емес."},
+    {"type": "rule", "title": "Сұрақ және қысқа жауап", "text": "Was/were сөйлемнің басына шығады: ==Was he at work?== — ==Yes, he was.== / ==No, he wasn't.== ==Were you at the party?== — ==Yes, I was.== / ==No, I wasn't.== Wh- сұрақтарда: ==Where were you yesterday?=="},
+    {"type": "table", "head": ["Уақыт сөзі", "Мағынасы", "Мысал"], "rows": [["yesterday", "кеше", "I was busy yesterday."], ["last night / week / year", "өткен түнде / аптада / жылы", "We were on holiday last week."], ["two days ago", "екі күн бұрын", "She was ill two days ago."], ["in 2020", "2020 жылы", "I was in Astana in 2020."]]},
+    {"type": "cmp", "wrong": "I am tired yesterday.", "right": "I was tired yesterday.", "why": "Yesterday, last week, ago сияқты сөздер өткен шақты көрсетеді, сондықтан am емес, was қолданамыз."},
+    {"type": "cmp", "wrong": "Were you at the cinema? — Yes, I did.", "right": "Were you at the cinema? — Yes, I was.", "why": "Қысқа жауапта сұрақтағы етістікті қайталаймыз: Were you…? — Yes, I was. Did қолданбаймыз, себебі сұрақта did жоқ."},
+    {"type": "dialog", "title": "Where were you yesterday?", "lines": [
+      {"who": "Dana", "en": "Hi, Nurlan! Where were you yesterday?", "kk": "Сәлем, Нұрлан! Кеше қайда болдың?"},
+      {"who": "Nurlan", "en": "I was at my grandmother's house. She was ill.", "kk": "Әжемнің үйінде болдым. Ол ауырып қалды."},
+      {"who": "Dana", "en": "Oh no! Was she OK?", "kk": "Қап! Ол жақсы ма еді?"},
+      {"who": "Nurlan", "en": "Yes, she was. It wasn't serious. And you?", "kk": "Иә, жақсы болды. Ауыр ештеңе емес еді. Ал сен?"},
+      {"who": "Dana", "en": "I was at a party with Sara and Aida.", "kk": "Мен Сара және Аидамен тойда болдым."},
+      {"who": "Nurlan", "en": "Were you happy there?", "kk": "Сонда көңілді болды ма?"},
+      {"who": "Dana", "en": "Yes, we were. The music was great, but I was tired at the end.", "kk": "Иә, көңілді болды. Музыка керемет еді, бірақ соңында шаршадым."},
+      {"who": "Nurlan", "en": "I was busy last week too. I'm tired now!", "kk": "Мен де өткен аптада бос емес едім. Қазір шаршадым!"}
+    ]},
+    {"type": "tip", "text": "Қазақ тілінде өткен шақ жұрнақпен жасалады («болды», «шаршадым»), ал ағылшынша тұрған орын мен күйді айтқанда міндетті түрде was/were қажет: «Мен үйде едім» = I was at home. Айту: was /wɒz/, were /wɜː/."}
+  ],
+  "vocab": [
+    ["yesterday", "кеше", "/ˈjes.tə.deɪ/"],
+    ["last night", "кеше түнде", ""],
+    ["last week", "өткен аптада", ""],
+    ["two days ago", "екі күн бұрын", ""],
+    ["in 2020", "2020 жылы", ""],
+    ["happy", "бақытты, қуанышты", "/ˈhæp.i/"],
+    ["tired", "шаршаған", "/ˈtaɪ.əd/"],
+    ["busy", "бос емес, жұмыспен", "/ˈbɪz.i/"],
+    ["ill", "ауру", "/ɪl/"],
+    ["late", "кеш қалған", "/leɪt/"],
+    ["at the party", "тойда", ""],
+    ["on holiday", "демалыста", ""],
+    ["at work", "жұмыста", ""],
+    ["ago", "бұрын", "/əˈɡəʊ/"]
+  ],
+  "examples": [
+    ["I was at home yesterday.", "Кеше мен үйде болдым."],
+    ["She wasn't at work last Monday.", "Ол өткен дүйсенбіде жұмыста болмады."],
+    ["We were on holiday two weeks ago.", "Біз екі апта бұрын демалыста болдық."],
+    ["Were they at the party?", "Олар тойда болды ма?"],
+    ["Yes, they were.", "Иә, болды."],
+    ["Where were you last night?", "Кеше түнде қайда болдың?"]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "We ___ on holiday last week.", "options": ["was", "were", "are", "be"], "answer": 1, "why": "We + were. Last week өткен шақты көрсетеді, сондықтан are емес, were.", "topic": "Was / were"},
+    {"type": "choice", "skill": "reading", "q": "They ___ at school yesterday. They were at the park.", "options": ["wasn't", "aren't", "weren't", "didn't"], "answer": 2, "why": "They үшін were, болымсыз түрі — weren't. Wasn't тек I/he/she/it үшін.", "topic": "Negative"},
+    {"type": "choice", "skill": "reading", "q": "Who wasn't tired at the end of the party?", "passage": "Last Saturday, Dana and Nurlan were at a party. The party was great. Dana was tired at the end, but Nurlan wasn't. They were at home at midnight.", "options": ["Dana", "Nurlan", "Both of them", "Nobody was at the party"], "answer": 1, "why": "Мәтінде: «Dana was tired, but Nurlan wasn't». Wasn't — болымсыз форма, демек Nurlan шаршаған жоқ.", "topic": "Reading"},
+    {"type": "choice", "skill": "reading", "q": "Were you at the cinema? — Yes, I ___.", "options": ["did", "was", "were", "am"], "answer": 1, "why": "Were you…? сұрағына I үшін қысқа жауап: Yes, I was. Did қолданылмайды.", "topic": "Short answers"},
+    {"type": "fill", "skill": "writing", "before": "My brother ", "after": " at work two days ago.", "accepted": ["was"], "why": "My brother = he, сондықтан was. Two days ago — өткен шақ.", "topic": "Was"},
+    {"type": "fill", "skill": "writing", "before": "Where ", "after": " you last night?", "accepted": ["were"], "why": "You үшін өткен шақта were қолданамыз: Where were you last night?", "topic": "Were"},
+    {"type": "order", "skill": "writing", "sentence": "Was she at the party yesterday", "why": "Сұрақта was сөйлемнің басына шығады: Was + she + at the party + yesterday?", "topic": "Questions"},
+    {"type": "listen", "skill": "listening", "text": "We were at home last night", "options": ["We were at home last night", "We weren't at home last night", "He was at home last night", "We were at work last night"], "answer": 0, "why": "Were — болымды түрі, weren't емес. Сондай-ақ we, home сөздерін мұқият тыңда.", "topic": "Were"},
+    {"type": "listen", "skill": "listening", "text": "She wasn't happy yesterday", "options": ["She was happy yesterday", "She wasn't happy yesterday", "She isn't happy today", "They weren't happy yesterday"], "answer": 1, "why": "Wasn't — болымсыз форма. Be-дің өткен шақта екені және she екені естіледі.", "topic": "Negative"},
+    {"type": "speak", "skill": "speaking", "text": "Where were you yesterday?", "tr": "Кеше қайда болдың?", "topic": "Shadowing"},
+    {"type": "speak", "skill": "speaking", "text": "I was at work, and I was very tired.", "tr": "Мен жұмыста болдым, және қатты шаршадым.", "topic": "Shadowing"},
+    {"type": "write", "skill": "writing", "prompt": "Кеше және өткен демалыс күндері қайда болғаныңды, қандай күйде болғаныңды ағылшынша 2-3 сөйлеммен жаз.", "any": ["was", "were", "wasn't", "weren't"], "model": "Yesterday I was at home. Last weekend I was in Astana with my family. We were very happy.", "why": "Өткенде болған орын мен күйді айту үшін I/he/she/it үшін was, ал you/we/they үшін were қолданылады.", "topic": "Writing"}
+  ]
+}

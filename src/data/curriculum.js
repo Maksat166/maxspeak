@@ -1,19 +1,18 @@
 // A0–A1 curriculum (demo content). Later this moves to Supabase tables:
 // levels, modules, lessons, exercises. Shape is kept flat for that reason.
 
-export const LEVELS = ['A0', 'A1'];
+import CONTENT from './content.json';
+import { SPEC, MODULES as MOD_SPEC } from '../../tools/spec.mjs';
+
+export const LEVELS = ['A0', 'A1', 'A2'];
 
 export const LEVEL_INFO = {
-  A0: { title: 'A0 — Бастау деңгейі', text: 'Алфавит, сәлемдесу, сандар және алғашқы сөйлемдер.' },
-  A1: { title: 'A1 — Базалық деңгей', text: 'Негізгі грамматика және күнделікті өмірдегі қарапайым сөйлесу.' },
+  A0: { title: 'A0 — Бастау деңгейі', text: 'Алфавит, сәлемдесу, to be, артикль, сандар, иелік: алғашқы сөйлемдер.' },
+  A1: { title: 'A1 — Базалық деңгей', text: 'Present Simple, can, there is/are, some/any; төрт дағды шеберханасы және A1 емтиханы.' },
+  A2: { title: 'A2 — Бастапқы-орта деңгей', text: 'Өткен шақ, болашақ жоспар, салыстыру, сауда, саяхат, жұмыс: күнделікті өмірде еркін қарым-қатынас.' },
 };
 
-export const MODULES = [
-  { id: 'a0-m1', level: 'A0', title: 'Бастапқы қадамдар' },
-  { id: 'a0-m2', level: 'A0', title: 'Сандар мен заттар' },
-  { id: 'a1-m1', level: 'A1', title: 'Негізгі грамматика' },
-  { id: 'a1-m2', level: 'A1', title: 'Күнделікті өмір' },
-];
+export const MODULES = MOD_SPEC.map(([id, level, title]) => ({ id, level, title }));
 
 // exercise factories
 const ch = (q, options, answer, why, o = {}) => ({ type: 'choice', skill: o.skill || 'reading', q, options, answer, why, passage: o.passage, topic: o.topic });
@@ -25,7 +24,7 @@ const write = (prompt, o) => ({ type: 'write', skill: 'writing', prompt, ...o })
 
 const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 
-export const LESSONS = [
+const BASE = [
   // ───────────── A0 · Бастапқы қадамдар ─────────────
   {
     id: 'a0-alphabet', level: 'A0', module: 'a0-m1', title: 'The Alphabet', kk: 'Ағылшын алфавиті', minutes: 12,
@@ -273,6 +272,63 @@ export const LESSONS = [
   },
 ];
 
+
+// ───────────── compose the roadmap: existing + authored + generated ─────────────
+const modLevel = Object.fromEntries(MOD_SPEC.map(([id, lv]) => [id, lv]));
+const byId = new Map([...BASE, ...CONTENT].map((l) => [l.id, l]));
+const pick = (arr, n) => arr.filter((_, i) => i % Math.max(1, Math.floor(arr.length / n)) === 0).slice(0, n);
+const REVIEWABLE = ['choice', 'fill', 'order', 'listen'];
+
+function genReview(sp, pool, perLesson, cap) {
+  const src = pool.filter(Boolean);
+  let ex = src.flatMap((l) => pick(l.exercises.filter((e) => REVIEWABLE.includes(e.type)), perLesson).map((e) => ({ ...e, topic: e.topic || l.title })));
+  ex = pick(ex, cap);
+  const sp1 = src.flatMap((l) => l.exercises.filter((e) => e.type === 'speak').slice(0, 1));
+  const wr = src.flatMap((l) => l.exercises.filter((e) => e.type === 'write').slice(0, 1));
+  ex = [...ex, ...pick(sp1, 2), ...pick(wr, 1)];
+  const vocab = src.flatMap((l) => l.vocab.slice(0, 3));
+  return {
+    id: sp.id, level: modLevel[sp.module], module: sp.module, title: sp.title, kk: sp.kk, minutes: sp.minutes, kind: sp.kind,
+    skills: ['reading', 'listening', 'speaking', 'writing'],
+    intro: sp.kind === 'exam'
+      ? (sp.final ? `${sp.final} қорытынды бағалау: Listening, Reading, Grammar, Speaking және Writing. Бұл — MaxSpeak-тің ішкі бағалауы, ресми CEFR сертификаты емес.` : 'Сынақ емтиханы: нақты емтихан форматына дайындық. Нәтиже қателерді көрсетіп, қайталау ұсынады.')
+      : 'Қайталау сабағы: алдыңғы тақырыптардан таңдалған тапсырмалар. Қате кеткен тақырыпты Қате дәптеріне түсіреді.',
+    theory: [
+      { type: 'p', text: 'Бұл сабақта жаңа ереже жоқ — **бұрынғы материалды** еске түсіресің. Қиналсаң, төмендегі сабақтарға оралып, теорияны қайта оқы.' },
+      { type: 'table', head: ['Қайталанатын сабақ', 'Тақырып'], rows: src.map((l) => [l.title, l.kk]) },
+      { type: 'tip', text: sp.kind === 'exam' ? 'Speaking тапсырмасында айтылымды жүйе бағаламайды: өзіңді үлгімен салыстыр. Нақты сөйлеу бағасы үшін мұғаліммен тексеруді ұсынамыз.' : 'Бір аптадан кейін осы тақырыптарды басқа контексте қайта тексер.' },
+    ],
+    vocab: vocab.slice(0, 40), examples: src.flatMap((l) => l.examples.slice(0, 1)).slice(0, 6), exercises: ex,
+  };
+}
+
+const lessonsOfLevel = (lv) => SPEC.filter((x) => modLevel[x.module] === lv && x.kind !== 'review' && x.kind !== 'exam').map((x) => byId.get(x.id)).filter(Boolean);
+
+export const LESSONS = [];
+const GEN = {};
+for (const sp of SPEC) {
+  let l;
+  if (sp.kind === 'exist' || sp.kind === 'author') {
+    const b = byId.get(sp.id);
+    if (!b) continue; // authored content not delivered yet
+    l = { ...b, level: modLevel[sp.module], module: sp.module, kind: sp.kind };
+  } else if (sp.kind === 'review') {
+    const srcs = sp.from.map((id) => byId.get(id)).filter(Boolean);
+    if (srcs.length < 2) continue;
+    l = genReview(sp, srcs, 2, 14);
+  } else {
+    const lv = sp.from;
+    const srcs = lessonsOfLevel(lv);
+    if (srcs.length < 6) continue;
+    l = genReview(sp, srcs, sp.final ? 2 : 1, sp.final ? 26 : 20);
+    if (sp.final) {
+      l.exercises.push({ type: 'speak', skill: 'speaking', text: lv === 'A1' ? 'My name is Aida. I am twenty. I live in Almaty.' : 'Last weekend I visited my friend. We cooked dinner and watched a film.', tr: 'Өзің туралы 5–7 сөйлем айт (үлгіні қайтала, содан кейін өз нұсқаңды)', topic: 'Speaking' });
+      l.exercises.push({ type: 'write', skill: 'writing', prompt: lv === 'A1' ? 'Өзің туралы 5–7 сөйлем жаз (атың, жасың, қала, отбасы, күн тәртібі).' : 'Өткен демалысың немесе болашақ жоспарың туралы 60–100 сөз жаз.', any: lv === 'A1' ? ['i am', "i'm", 'i live', 'my '] : ['i ', 'we '], model: lv === 'A1' ? 'I am Aida. I am twenty. I live in Almaty. I have a sister. I get up at seven.' : 'Last summer I went to Turkistan with my family. We stayed in a small hotel. I am going to visit it again next year.', why: 'Жазбаңды үлгімен және AI мұғаліммен салыстыр.', topic: 'Writing' });
+    }
+  }
+  LESSONS.push(l);
+  GEN[l.id] = true;
+}
 export const lessonById = (id) => LESSONS.find((l) => l.id === id);
 export const lessonsOfModule = (mid) => LESSONS.filter((l) => l.module === mid);
 export const lessonIndex = (id) => LESSONS.findIndex((l) => l.id === id);

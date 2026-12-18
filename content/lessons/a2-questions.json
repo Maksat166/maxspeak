@@ -1,0 +1,26 @@
+{"id":"a2-questions","title":"Question forms","kk":"Сұрақ құрастыру: who, what, where, when, why, how","minutes":40,"skills":["reading","listening","speaking","writing"],
+"intro":"Бүгін сұрақты дұрыс құруды үйренесің: сұрау сөзі + көмекші етістік + бастауыш + етістік.",
+"theory":[
+{"type":"p","text":"Ағылшынша сұрақ құрылымы: **сұрау сөзі + көмекші етістік + бастауыш + етістік**. Қазақшада сұрау сөзі көбіне ортада тұрады, ағылшынша — **басында**."},
+{"type":"table","head":["Сұрау сөзі","Мағынасы","Мысал"],"rows":[["who","кім","Who is that?"],["what","не","What do you do?"],["where","қайда","Where did you go?"],["when","қашан","When does it start?"],["why","неге","Why are you late?"],["how much / how many","қанша","How much is it?"]]},
+{"type":"rule","title":"Сөз тәртібі","text":"==Where do you live?== ==What did she buy?== ==Why is he crying?== Көмекші етістік (do/does/did/is/are/was) бастауыштың **алдына** шығады."},
+{"type":"rule","title":"Бастауыш туралы сұрақ","text":"Сұрау сөзі өзі бастауыш болса, do/does/did керек емес: ==Who lives here?== ==What happened?== (Who does live here? — қате)."},
+{"type":"cmp","wrong":"Where you live?","right":"Where do you live?","why":"Көмекші етістік (do) қажет; қазақша «сен қайда тұрасың?» құрылымын көшірме."},
+{"type":"dialog","title":"At the information desk","lines":[{"who":"Tourist","en":"Excuse me, where is the museum?","kk":"Кешіріңіз, мұражай қайда?"},{"who":"Clerk","en":"It is next to the park.","kk":"Паркке жапсарлас."},{"who":"Tourist","en":"What time does it open?","kk":"Ол сағат нешеде ашылады?"},{"who":"Clerk","en":"It opens at nine.","kk":"Тоғызда ашылады."},{"who":"Tourist","en":"How much is a ticket?","kk":"Билет қанша тұрады?"},{"who":"Clerk","en":"It's two thousand tenge.","kk":"Екі мың теңге."}]},
+{"type":"tip","text":"how long (қанша уақыт), how far (қаншалықты алыс), what kind of (қандай) сияқты тіркестерді де жиі қолданасың."}],
+"vocab":[["who","кім","/huː/"],["what","не","/wɒt/"],["where","қайда","/weər/"],["when","қашан","/wen/"],["why","неге","/waɪ/"],["which","қайсысы","/wɪtʃ/"],["whose","кімдікі","/huːz/"],["how much","қанша (сан жоқ)","/haʊ mʌtʃ/"],["how many","қанша (санау)","/haʊ ˈmen.i/"],["how long","қанша уақыт","/haʊ lɒŋ/"],["how far","қаншалықты алыс","/haʊ fɑː/"],["what time","сағат нешеде","/wɒt taɪm/"],["ticket","билет","/ˈtɪk.ɪt/"],["museum","мұражай","/mjuːˈziː.əm/"]],
+"examples":[["Where do you live?","Сен қайда тұрасың?"],["What did she buy?","Ол не сатып алды?"],["Why are you late?","Неге кешіктің?"],["Who lives here?","Мұнда кім тұрады?"],["How much is this bag?","Бұл сөмке қанша тұрады?"],["What time does the lesson start?","Сабақ сағат нешеде басталады?"]],
+"exercises":[
+{"type":"choice","skill":"reading","q":"___ do you live?","options":["Where","Who","Why","How many"],"answer":0,"why":"Тұрғын жер туралы сұрау — where.","topic":"Сұрау сөздері"},
+{"type":"choice","skill":"reading","q":"Дұрыс сұрақ:","options":["What time does the film start?","What time the film starts?","What time does the film starts?","What does time the film start?"],"answer":0,"why":"does + бастауыш + бастапқы етістік.","topic":"Сөз тәртібі"},
+{"type":"choice","skill":"reading","q":"Бастауыш туралы дұрыс сұрақ:","options":["Who lives here?","Who does live here?","Who live here?","Who is live here?"],"answer":0,"why":"Who өзі бастауыш: do/does қажет емес, he/she сияқты етістікке -s қосылады.","topic":"Бастауыш сұрағы"},
+{"type":"choice","skill":"reading","q":"How much is the ticket?","passage":"The museum opens at nine. A ticket costs two thousand tenge.","options":["Two thousand tenge","Nine tenge","Two tenge","Nine thousand tenge"],"answer":0,"why":"Мәтінде: two thousand tenge.","topic":"Оқу"},
+{"type":"fill","skill":"writing","before":"Where ","after":" she work?","accepted":["does"],"why":"she-мен does қолданылады.","topic":"does"},
+{"type":"fill","skill":"writing","before":"Why ","after":" you late yesterday?","accepted":["were"],"why":"Өткен шақ: were.","topic":"were"},
+{"type":"order","skill":"writing","sentence":"What time does it open","why":"Сұрау сөзі + does + бастауыш + етістік.","topic":"Сөйлем құру"},
+{"type":"listen","skill":"listening","text":"Where do you live","options":["Where do you live","Where did you live","Where are you live","What do you live"],"answer":0,"why":"Where do you live — қайда тұрасың?","topic":"Тыңдау"},
+{"type":"listen","skill":"listening","text":"How much is it","options":["How much is it","How many is it","How much are it","Who much is it"],"answer":0,"why":"How much is it? — қанша тұрады?","topic":"Тыңдау"},
+{"type":"speak","skill":"speaking","text":"What time does the lesson start?","tr":"Сабақ сағат нешеде басталады?","topic":"Дауыстап айту"},
+{"type":"speak","skill":"speaking","text":"Excuse me, where is the museum?","tr":"Кешіріңіз, мұражай қайда?","topic":"Дауыстап айту"},
+{"type":"write","skill":"writing","prompt":"Жаңа таныспен екі сұрақ жаз (Where… ? What… ?).","any":["where","what","how","when","why","who"],"model":"Where do you live? What do you do?","why":"Сұрау сөзі + көмекші етістік + бастауыш.","topic":"Жазу"}
+]}

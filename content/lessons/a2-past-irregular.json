@@ -1,0 +1,65 @@
+{
+  "id": "a2-past-irregular",
+  "title": "Past Simple: irregular verbs",
+  "kk": "Past Simple: ауытқулы етістіктер",
+  "minutes": 40,
+  "skills": ["reading", "writing", "listening", "speaking"],
+  "intro": "Бүгін өткен шақта -ed қосылмайтын ең көп қолданылатын 20 етістікті үйренеміз: go — went, see — saw, eat — ate. Соның көмегімен демалысың туралы әңгіме айта аласың.",
+  "theory": [
+    {"type": "p", "text": "Тұрақты етістіктерге өткен шақта -ed жалғанады (walk — walked). Ал ауытқулы етістіктердің өткен шақ формасы мүлде басқа: go — went, have — had. Бұл формаларды жаттап алу керек, бірақ ең жиі қолданылатындары небәрі 20-ға жуық. Қуанышты жаңалық: Past Simple-де форма барлық жақта бірдей — I went, he went, we went."},
+    {"type": "rule", "title": "Ауытқулы етістік: бір ғана форма", "text": "Өткен шақта етістіктің 2-ші формасын (Past Simple) қолданамыз және -s, -ed жалғаулары керек емес: ==I went to Almaty.== ==She went to Almaty.== ==They went to Almaty.=="},
+    {"type": "table", "head": ["Негізгі форма", "Past Simple", "Қазақша"], "rows": [["go", "went", "бару"], ["have", "had", "бар болу, ішу/жеу"], ["do", "did", "істеу"], ["see", "saw", "көру"], ["eat", "ate", "жеу"], ["buy", "bought", "сатып алу"], ["make", "made", "жасау"], ["take", "took", "алу, апару"], ["get", "got", "алу, жету"], ["come", "came", "келу"]]},
+    {"type": "table", "head": ["Негізгі форма", "Past Simple", "Қазақша"], "rows": [["give", "gave", "беру"], ["write", "wrote", "жазу"], ["read", "read", "оқу"], ["meet", "met", "кездесу"], ["drink", "drank", "ішу"], ["sleep", "slept", "ұйықтау"], ["leave", "left", "кету, тастап кету"], ["say", "said", "айту"], ["tell", "told", "айтып беру"], ["know", "knew", "білу"]]},
+    {"type": "cmp", "wrong": "Yesterday I goed to the cinema.", "right": "Yesterday I went to the cinema.", "why": "go етістігі ауытқулы: өткен шағы goed емес, went. Тұрақты етістіктің ережесін (-ed) ауытқулы етістікке қолдануға болмайды."},
+    {"type": "dialog", "title": "After the holiday", "lines": [
+      {"who": "Aida", "en": "Hi, Ali! You look happy. How was your holiday?", "kk": "Сәлем, Әли! Көңілді көрінесің. Демалысың қалай өтті?"},
+      {"who": "Ali", "en": "It was great! I went to Astana with my family.", "kk": "Өте жақсы! Отбасыммен Астанаға бардым."},
+      {"who": "Aida", "en": "Nice! What was the best thing?", "kk": "Тамаша! Ең жақсысы не болды?"},
+      {"who": "Ali", "en": "We saw the Baiterek and we ate in a lovely café.", "kk": "Біз Бәйтеректі көрдік және әдемі кафеде тамақтандық."},
+      {"who": "Aida", "en": "Wow! Did you take any photos? I want to see them.", "kk": "Уау! Фото түсірдің бе? Көргім келеді."},
+      {"who": "Ali", "en": "Yes, I took a lot. I bought a small gift for you too.", "kk": "Иә, көп түсірдім. Саған да шағын сыйлық сатып алдым."},
+      {"who": "Aida", "en": "Thank you! I stayed at home and slept all weekend.", "kk": "Рахмет! Мен үйде қалып, демалыс бойы ұйықтадым."},
+      {"who": "Ali", "en": "Ha-ha! That is also a good holiday.", "kk": "Ха-ха! Бұл да жақсы демалыс."}
+    ]},
+    {"type": "tip", "text": "read етістігінің жазылуы өзгермейді, бірақ айтылуы басқа: бүгін /riːd/, өткен шақта /red/ («ред»). I read a book yesterday — «ред» деп оқы. Тағы бір кеңес: қазақшада өткен шақ жалғауы жүйелі (-ды, -ді), сондықтан went, saw, ate сияқты «жүйесіз» формаларды күнде аздап қайталап жаттаған дұрыс."}
+  ],
+  "vocab": [
+    ["go – went", "бару", "/ɡəʊ – went/"],
+    ["have – had", "бар болу, жеу", "/hæv – hæd/"],
+    ["see – saw", "көру", "/siː – sɔː/"],
+    ["eat – ate", "жеу", "/iːt – eɪt/"],
+    ["buy – bought", "сатып алу", "/baɪ – bɔːt/"],
+    ["make – made", "жасау", "/meɪk – meɪd/"],
+    ["take – took", "алу, түсіру", "/teɪk – tʊk/"],
+    ["get – got", "алу, жету", "/ɡet – ɡɒt/"],
+    ["come – came", "келу", "/kʌm – keɪm/"],
+    ["give – gave", "беру", "/ɡɪv – ɡeɪv/"],
+    ["write – wrote", "жазу", "/raɪt – rəʊt/"],
+    ["meet – met", "кездесу", "/miːt – met/"],
+    ["drink – drank", "ішу", "/drɪŋk – dræŋk/"],
+    ["sleep – slept", "ұйықтау", "/sliːp – slept/"],
+    ["leave – left", "кету", "/liːv – left/"]
+  ],
+  "examples": [
+    ["Last summer we went to the mountains.", "Өткен жазда біз тауға бардық."],
+    ["I saw my old friend at the station.", "Мен станцияда ескі досымды көрдім."],
+    ["She bought a new phone and gave the old one to her sister.", "Ол жаңа телефон сатып алып, ескісін қарындасына берді."],
+    ["We ate beshbarmak and drank hot tea.", "Біз бешбармақ жеп, ыстық шай іштік."],
+    ["He wrote a long letter, but he forgot to send it.", "Ол ұзын хат жазды, бірақ жіберуді ұмытып кетті."],
+    ["They left home at six and came back at night.", "Олар үйден алтыда шығып, түнде қайтып келді."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "Yesterday I ___ to the market.", "options": ["went", "goed", "go", "gone"], "answer": 0, "why": "go — ауытқулы етістік, өткен шағы went. «goed» деген форма ағылшын тілінде жоқ.", "topic": "go — went"},
+    {"type": "choice", "skill": "reading", "q": "She ___ a new phone last week.", "options": ["buyed", "bought", "buy", "buys"], "answer": 1, "why": "buy етістігінің өткен шағы bought. last week өткен шақты көрсетеді, сондықтан buy/buys қолданылмайды.", "topic": "buy — bought"},
+    {"type": "choice", "skill": "reading", "q": "We ___ Tom at the cinema yesterday.", "options": ["meet", "meeted", "met", "meets"], "answer": 2, "why": "meet — ауытқулы етістік: meet — met. Yesterday өткен шақты білдіреді.", "topic": "meet — met"},
+    {"type": "choice", "skill": "reading", "q": "Dana's holiday was in ___.", "options": ["Astana", "Almaty", "Shymkent", "Turkistan"], "answer": 2, "why": "Мәтінде: «Last summer Dana went to Shymkent». Дана Шымкентке барған.", "passage": "Last summer Dana went to Shymkent. She stayed with her aunt. She ate a lot of fruit and drank green tea. In the evening she slept well.", "topic": "Reading: holiday"},
+    {"type": "fill", "skill": "writing", "before": "Anna ", "after": " a long email to her friend yesterday.", "accepted": ["wrote", "sent"], "why": "write — ауытқулы етістік, өткен шағы wrote. Yesterday өткен шақты көрсетіп тұр.", "topic": "write — wrote"},
+    {"type": "fill", "skill": "writing", "before": "We ", "after": " pizza for dinner last night.", "accepted": ["ate", "had"], "why": "eat — ate немесе have — had: екеуі де дұрыс. Eated деген форма жоқ.", "topic": "eat — ate"},
+    {"type": "order", "skill": "writing", "sentence": "We saw a great film yesterday", "why": "Өткен шақ: ішкі етістік saw (see-дің 2-формасы) бірден қосымшасыз тұрады; уақыт сөзі (yesterday) сөйлемнің соңына қойылады.", "topic": "Сөйлем құрау"},
+    {"type": "listen", "skill": "listening", "text": "I went to Almaty", "options": ["I went to Almaty", "I want to Almaty", "I was in Almaty", "I went to Astana"], "answer": 0, "why": "Went /went/ және want /wɒnt/ ұқсас естіледі, бірақ мағынасы басқа: went — барды, want — қалайды.", "topic": "went / want"},
+    {"type": "listen", "skill": "listening", "text": "She bought a red bag", "options": ["She brought a red bag", "She bought a red bed", "She bought a red bag", "He bought a red bag"], "answer": 2, "why": "bought /bɔːt/ — сатып алды, brought — алып келді. Дыбыстары ұқсас, бірақ мағыналары басқа; соңғы сөз bag екенін де тексер.", "topic": "bought / brought"},
+    {"type": "speak", "skill": "speaking", "text": "I met my friends and we drank tea.", "tr": "Мен достарыммен кездестім, біз шай іштік.", "topic": "met, drank"},
+    {"type": "speak", "skill": "speaking", "text": "She slept for ten hours last night.", "tr": "Ол кеше түнде он сағат ұйықтады.", "topic": "slept"},
+    {"type": "write", "skill": "writing", "prompt": "Өткен демалыс күндерің туралы 2 сөйлем жаз. Кемінде бір ауытқулы етістікті қолдан (went, had, saw, ate, bought, made, took…).", "any": ["went", "had ", "saw", "ate", "bought", "made", "took", "got", "came", "gave", "wrote", "met", "drank", "slept", "left"], "model": "Last weekend I went to the park with my sister. We ate ice cream and took many photos.", "why": "Өткен шақта went, saw, ate сияқты 2-ші форманы қолдан және -ed қоспа.", "topic": "Weekend story"}
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "id": "a2-comparative",
+  "title": "Comparative adjectives",
+  "kk": "Салыстырмалы шырай: bigger, more expensive",
+  "minutes": 40,
+  "skills": [
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "intro": "Бүгін екі затты, қаланы немесе адамды салыстыруды үйренесің: bigger than, more expensive than, as ... as.",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Қазақ тілінде салыстыру үшін «-рақ/-рек» жалғауын қосамыз: үлкен — үлкенірек. Ағылшынша да ұқсас: қысқа сын есімге ==-er== қосамыз, ұзынына ==more== қоямыз. Екінші затты «қарағанда» дегенді ==than== білдіреді."
+    },
+    {
+      "type": "rule",
+      "title": "Қысқа сын есім + -er + than",
+      "text": "Бір буынды сөздерге -er қосамыз: ==tall — taller==, ==old — older==, ==fast — faster==. Мысал: ==Ali is taller than Dana.== Е-мен аяқталса, тек -r: ==safe — safer==."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ереже",
+        "Сын есім",
+        "Салыстырмалы шырай"
+      ],
+      "rows": [
+        [
+          "+ er",
+          "cheap",
+          "cheaper"
+        ],
+        [
+          "қосарлы дауыссыз",
+          "big",
+          "bigger"
+        ],
+        [
+          "-y → -ier",
+          "noisy",
+          "noisier"
+        ],
+        [
+          "more + сын есім",
+          "expensive",
+          "more expensive"
+        ],
+        [
+          "ерекше",
+          "good",
+          "better"
+        ],
+        [
+          "ерекше",
+          "bad",
+          "worse"
+        ],
+        [
+          "ерекше",
+          "far",
+          "further / farther"
+        ]
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Ұзын сөздер: more + сын есім",
+      "text": "Екі және одан көп буынды сөздерде (-y-ден басқа) more қоямыз: ==more interesting==, ==more comfortable==, ==more dangerous==. Бірақ ==-er== мен ==more== бірге қолданылмайды."
+    },
+    {
+      "type": "rule",
+      "title": "as ... as — тең дәрежеде",
+      "text": "Екі зат бірдей болса: ==Almaty is as big as...== Бірдей емес болса: ==Astana is not as big as Almaty.== Мысал: ==This phone is as expensive as that one.=="
+    },
+    {
+      "type": "cmp",
+      "wrong": "My brother is more tall than me.",
+      "right": "My brother is taller than me.",
+      "why": "Tall — қысқа сын есім, сондықтан -er қосамыз. More tall деп айтуға болмайды."
+    },
+    {
+      "type": "cmp",
+      "wrong": "This hotel is more cheaper than that one.",
+      "right": "This hotel is cheaper than that one.",
+      "why": "Салыстырмалы шырайда екі белгі қатар қолданылмайды: more cheaper емес, тек cheaper."
+    },
+    {
+      "type": "dialog",
+      "title": "Choosing a phone",
+      "lines": [
+        {
+          "who": "Nurlan",
+          "en": "Look, Aida. This phone is cheaper than that one.",
+          "kk": "Қарашы, Аида. Мына телефон анау телефоннан арзанырақ."
+        },
+        {
+          "who": "Aida",
+          "en": "Yes, but it's bigger and heavier. I like small phones.",
+          "kk": "Иә, бірақ ол үлкенірек әрі ауырырақ. Маған кішкентай телефондар ұнайды."
+        },
+        {
+          "who": "Nurlan",
+          "en": "The other one is more expensive, but it's faster.",
+          "kk": "Екіншісі қымбаттау, бірақ жылдамырақ."
+        },
+        {
+          "who": "Aida",
+          "en": "Is the camera better on the expensive one?",
+          "kk": "Қымбат телефонның камерасы жақсырақ па?"
+        },
+        {
+          "who": "Nurlan",
+          "en": "Yes. Its photos are much better than the cheap phone's photos.",
+          "kk": "Иә. Оның суреттері арзан телефонның суреттерінен әлдеқайда жақсы."
+        },
+        {
+          "who": "Aida",
+          "en": "Then I'll buy it. It's more comfortable to use, too.",
+          "kk": "Онда мен соны аламын. Оны қолдану да ыңғайлырақ."
+        },
+        {
+          "who": "Nurlan",
+          "en": "Good choice. My phone is not as new as yours.",
+          "kk": "Жақсы таңдау. Менің телефоным сенікі сияқты жаңа емес."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Қазақша «менен үлкен» деп септік жалғауымен айтамыз, ал ағылшынша ==than== керек: ==bigger than me==. Than-ның орнына then жазбаңыз: then — «сосын», than — «қарағанда»."
+    }
+  ],
+  "vocab": [
+    [
+      "tall",
+      "биік, бойшаң",
+      "/tɔːl/"
+    ],
+    [
+      "fast",
+      "жылдам",
+      "/fɑːst/"
+    ],
+    [
+      "expensive",
+      "қымбат",
+      "/ɪkˈspen.sɪv/"
+    ],
+    [
+      "cheap",
+      "арзан",
+      "/tʃiːp/"
+    ],
+    [
+      "interesting",
+      "қызықты",
+      "/ˈɪn.trə.stɪŋ/"
+    ],
+    [
+      "boring",
+      "іш пыстыратын",
+      "/ˈbɔː.rɪŋ/"
+    ],
+    [
+      "noisy",
+      "шулы",
+      "/ˈnɔɪ.zi/"
+    ],
+    [
+      "quiet",
+      "тыныш",
+      "/ˈkwaɪ.ət/"
+    ],
+    [
+      "safe",
+      "қауіпсіз",
+      "/seɪf/"
+    ],
+    [
+      "dangerous",
+      "қауіпті",
+      "/ˈdeɪn.dʒər.əs/"
+    ],
+    [
+      "comfortable",
+      "ыңғайлы",
+      "/ˈkʌmf.tə.bəl/"
+    ],
+    [
+      "heavy",
+      "ауыр",
+      "/ˈhev.i/"
+    ],
+    [
+      "old",
+      "ескі, егде",
+      "/əʊld/"
+    ],
+    [
+      "better",
+      "жақсырақ",
+      "/ˈbet.ər/"
+    ]
+  ],
+  "examples": [
+    [
+      "Astana is colder than Almaty in winter.",
+      "Қыста Астана Алматыдан суығырақ."
+    ],
+    [
+      "This bag is more expensive than that one.",
+      "Бұл сөмке анау сөмкеден қымбатырақ."
+    ],
+    [
+      "My sister is older than me, but she is shorter.",
+      "Әпкем менен үлкен, бірақ ол мұқалау."
+    ],
+    [
+      "The train is slower than the plane.",
+      "Пойыз ұшақтан баяуырақ."
+    ],
+    [
+      "Our flat is not as big as their house.",
+      "Біздің пәтер олардың үйіндей үлкен емес."
+    ],
+    [
+      "The weather today is worse than yesterday.",
+      "Бүгінгі ауа райы кешегіден нашарырақ."
+    ]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "This bag is ___ than that bag.",
+      "options": [
+        "cheap",
+        "cheaper",
+        "more cheap",
+        "cheapest"
+      ],
+      "answer": 1,
+      "why": "Cheap — қысқа сын есім: cheap + er = cheaper, артынан than келеді.",
+      "topic": "Short adjectives"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Maths is ___ than history for me.",
+      "options": [
+        "more difficult",
+        "difficulter",
+        "more difficulter",
+        "most difficult"
+      ],
+      "answer": 0,
+      "why": "Difficult — ұзын сөз, сондықтан more difficult than.",
+      "topic": "Long adjectives"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Today the weather is ___ than yesterday.",
+      "options": [
+        "good",
+        "gooder",
+        "more good",
+        "better"
+      ],
+      "answer": 3,
+      "why": "Good — ерекше сын есім: good — better.",
+      "topic": "Irregular"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "passage": "Almaty and Astana are two big cities in Kazakhstan. Almaty is warmer in winter than Astana, and it is close to the mountains. Astana is flatter and windier. Many people say that Almaty is busier, but Astana is newer.",
+      "q": "Which city is newer?",
+      "options": [
+        "Almaty",
+        "Astana",
+        "Both are the same",
+        "The text does not say"
+      ],
+      "answer": 1,
+      "why": "Мәтінде: Astana is newer. Алматы жылырақ, ал Астана жаңарақ.",
+      "topic": "Reading: cities"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "This street is ",
+      "after": " than that one. (safe)",
+      "accepted": [
+        "safer"
+      ],
+      "why": "Safe е-мен аяқталған, сондықтан тек -r қосамыз: safer.",
+      "topic": "Spelling"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "Your phone is not as new ",
+      "after": " mine.",
+      "accepted": [
+        "as"
+      ],
+      "why": "Not as ... as — «...дай емес» дегенді білдіреді.",
+      "topic": "As ... as"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "Planes are faster than trains",
+      "why": "Заттар + to be + сын есім-er + than + екінші зат.",
+      "topic": "Word order"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "My brother is taller than me",
+      "options": [
+        "My brother is taller than me",
+        "My brother is smaller than me",
+        "My brother is taller then me",
+        "My brother is older than me"
+      ],
+      "answer": 0,
+      "why": "Tall — taller. Бұл жерде өлшем биіктік туралы, жасы туралы емес.",
+      "topic": "Listening: comparison"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "This hotel is more comfortable",
+      "options": [
+        "This hotel is more comfortable",
+        "This hotel is most comfortable",
+        "This hotel is comfortable",
+        "That hotel is more comfortable"
+      ],
+      "answer": 0,
+      "why": "More comfortable — салыстырмалы шырай. Most — күшейтпелі шырайдың белгісі.",
+      "topic": "Listening: more"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Astana is colder than Almaty in winter.",
+      "tr": "Қыста Астана Алматыдан суығырақ",
+      "topic": "Speaking: cities"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "This phone is better but more expensive.",
+      "tr": "Бұл телефон жақсырақ, бірақ қымбатырақ",
+      "topic": "Speaking: things"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Екі қаланы немесе екі адамды салыстыр: than қолданып 2 сөйлем жаз.",
+      "any": [
+        "er than",
+        "more",
+        "than",
+        "as "
+      ],
+      "model": "Almaty is bigger than Astana. Astana is windier than Almaty.",
+      "why": "Салыстыру үшін сын есім + er (немесе more + сын есім) + than қолданылады.",
+      "topic": "Writing: comparing"
+    }
+  ]
+}

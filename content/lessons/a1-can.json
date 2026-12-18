@@ -1,0 +1,25 @@
+{"id":"a1-can","title":"Can / Can't","kk":"Can / Can't: қабілет","minutes":40,"skills":["reading","listening","speaking","writing"],
+"intro":"Бүгін не істей алатыныңды айтуды үйренесің: I can swim. She can't drive.",
+"theory":[
+{"type":"p","text":"**can** — «істей алады» дегенді білдіреді. Ол барлық жаққа бірдей: I can, he can, they can. **-s қосылмайды!**"},
+{"type":"table","head":["Түрі","Үлгі","Қазақша"],"rows":[["+","I can swim.","Мен жүзе аламын."],["−","She can't drive.","Ол көлік жүргізе алмайды."],["?","Can you cook?","Сен тамақ пісіре аласың ба?"],["Жауап","Yes, I can. / No, I can't.","Иә. / Жоқ."]]},
+{"type":"rule","title":"can + етістіктің бастапқы түрі","text":"can-нан кейін **to** қойылмайды, етістік өзгермейді: ==He can swim.== (He cans swims — қате)."},
+{"type":"cmp","wrong":"She cans speak English.","right":"She can speak English.","why":"can-ға -s қосылмайды, кейінгі етістік бастапқы түрде тұрады."},
+{"type":"dialog","title":"What can you do?","lines":[{"who":"Aida","en":"Can you play the guitar?","kk":"Гитарада ойнай аласың ба?"},{"who":"Nurlan","en":"Yes, I can. Can you?","kk":"Иә, аламын. Ал сен ше?"},{"who":"Aida","en":"No, I can't. But I can sing.","kk":"Жоқ, алмаймын. Бірақ ән айта аламын."},{"who":"Nurlan","en":"Great! Can you swim too?","kk":"Керемет! Жүзе де аласың ба?"},{"who":"Aida","en":"Yes, I can swim very well.","kk":"Иә, өте жақсы жүзе аламын."}]},
+{"type":"tip","text":"Айтылуы: can жай сөйлемде әлсіз /kən/, ал жауапта (Yes, I can) күшті /kæn/. can't — /kɑːnt/, ол анық естіледі."}],
+"vocab":[["swim","жүзу","/swɪm/"],["cook","тамақ пісіру","/kʊk/"],["drive","көлік жүргізу","/draɪv/"],["sing","ән айту","/sɪŋ/"],["dance","би билеу","/dɑːns/"],["ride a bike","велосипед тебу","/raɪd ə baɪk/"],["play the guitar","гитарада ойнау","/pleɪ ðə gɪˈtɑː/"],["speak English","ағылшынша сөйлеу","/spiːk ˈɪŋ.glɪʃ/"],["run","жүгіру","/rʌn/"],["jump","секіру","/dʒʌmp/"],["draw","сурет салу","/drɔː/"],["use a computer","компьютерді пайдалану","/juːz ə kəmˈpjuː.tər/"],["well","жақсы","/wel/"],["very well","өте жақсы","/ˈver.i wel/"]],
+"examples":[["I can swim.","Мен жүзе аламын."],["She can't drive.","Ол көлік жүргізе алмайды."],["Can you cook?","Сен тамақ пісіре аласың ба?"],["He can speak English very well.","Ол ағылшынша өте жақсы сөйлей алады."],["We can't dance.","Біз би билей алмаймыз."],["Can they ride a bike?","Олар велосипед тебе ала ма?"]],
+"exercises":[
+{"type":"choice","skill":"reading","q":"He ___ swim very well.","options":["can","cans","is can","does can"],"answer":0,"why":"can барлық жақпен бірдей.","topic":"can"},
+{"type":"choice","skill":"reading","q":"Дұрыс сұрақты таңда:","options":["Can you cook?","Do you can cook?","You can cook?","Can you to cook?"],"answer":0,"why":"Сұрақта can сөйлемнің басына шығады.","topic":"Сұрақ"},
+{"type":"choice","skill":"reading","q":"«Ол көлік жүргізе алмайды»:","options":["She can't drive.","She not can drive.","She doesn't can drive.","She can't to drive."],"answer":0,"why":"Болымсыз: can't + етістік.","topic":"Болымсыз"},
+{"type":"choice","skill":"reading","q":"Can Dana play the guitar?","passage":"Dana can sing and dance, but she can't play the guitar.","options":["Yes, she can.","No, she can't.","Yes, she does.","No, she doesn't."],"answer":1,"why":"Мәтінде: she can't play the guitar.","topic":"Оқу"},
+{"type":"fill","skill":"writing","before":"I ","after":" ride a bike. (аламын)","accepted":["can"],"why":"can — істей алады.","topic":"can"},
+{"type":"fill","skill":"writing","before":"She ","after":" swim. (алмайды)","accepted":["can't","cannot"],"why":"can't = cannot.","topic":"can't"},
+{"type":"order","skill":"writing","sentence":"Can you speak English","why":"Сұрақ: Can + you + етістік.","topic":"Сөйлем құру"},
+{"type":"listen","skill":"listening","text":"She can't drive","options":["She can't drive","She can drive","He can't drive","She can't dive"],"answer":0,"why":"can't — алмайды.","topic":"Тыңдау"},
+{"type":"listen","skill":"listening","text":"Can you swim","options":["Can you swim","Can you sing","Can he swim","Do you swim"],"answer":0,"why":"swim — жүзу.","topic":"Тыңдау"},
+{"type":"speak","skill":"speaking","text":"I can swim, but I can't dance.","tr":"Мен жүзе аламын, бірақ би билей алмаймын.","topic":"Дауыстап айту"},
+{"type":"speak","skill":"speaking","text":"Can you play the guitar?","tr":"Гитарада ойнай аласың ба?","topic":"Дауыстап айту"},
+{"type":"write","skill":"writing","prompt":"Не істей алатыныңды 2 сөйлеммен жаз.","any":["i can"],"model":"I can swim. I can cook.","why":"I can + етістік.","topic":"Жазу"}
+]}

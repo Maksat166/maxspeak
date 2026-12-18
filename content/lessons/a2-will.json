@@ -1,0 +1,71 @@
+{
+ "id": "a2-will",
+ "title": "Will: predictions, promises, offers",
+ "kk": "Will: болжам, уәде, ұсыныс",
+ "minutes": 40,
+ "skills": ["reading", "speaking", "listening", "writing"],
+ "intro": "Бүгін will арқылы болжам айтуды, уәде беруді және көмек ұсынуды үйренесің: «I'll help you» және «It will rain tomorrow» деп айта аласың.",
+ "theory": [
+  {"type": "p", "text": "Will — болашақ туралы айтуға арналған көмекші етістік. Біз оны үш жағдайда қолданамыз: болжам (Ертең жаңбыр жауады деп ойлаймын), уәде (Саған қоңырау шаламын) және сол сәтте қабылданған шешім немесе көмек ұсынысы (Мен көмектесейін)."},
+  {"type": "rule", "title": "Will + етістіктің бастапқы формасы", "text": "Will барлық жақта бірдей, етістікке -s жалғамаймыз және to қоймаймыз: ==She will call you.==, ==They will come soon.== Қысқарту: ==I'll, you'll, he'll, she'll, we'll, they'll==."},
+  {"type": "table", "head": ["Форма", "Ағылшынша", "Қазақша"], "rows": [
+   ["Болымды", "It will be sunny tomorrow.", "Ертең күн ашық болады."],
+   ["Болымсыз", "I won't be late.", "Мен кешікпеймін."],
+   ["Сұрақ", "Will you help me?", "Маған көмектесесің бе?"],
+   ["Қысқа жауап", "Yes, I will. / No, I won't.", "Иә, көмектесемін. / Жоқ, көмектеспеймін."]
+  ]},
+  {"type": "rule", "title": "Will қашан қолданылады?", "text": "1) Болжам: ==I think it will rain.== 2) Уәде: ==I'll call you tonight.== 3) Сол сәттегі шешім / ұсыныс: ==It's heavy. I'll carry it for you.== Болжамда көбіне ==I think==, ==maybe==, ==probably== сөздері қосылады: ==Maybe he'll come.=="},
+  {"type": "rule", "title": "Will және going to айырмашылығы", "text": "Going to — бұрыннан жоспарланған іс: ==I'm going to visit my aunt on Sunday.== Will — сол сәтте шешілген іс: ==Oh, the phone is ringing. I'll answer it.== Won't — will not қысқартылуы, оны ==won't== деп жазамыз (wo'nt емес)."},
+  {"type": "cmp", "wrong": "I will to help you.", "right": "I will help you.", "why": "Қазақша «көмектесемін» деген бір сөз болғандықтан, to қосып жібереміз. Will — модальді етістік, одан кейін to қойылмайды."},
+  {"type": "cmp", "wrong": "She wills call you tomorrow.", "right": "She will call you tomorrow.", "why": "Will-ге -s жалғанбайды. Үшінші жақта да will өзгермейді, етістік те бастапқы қалпында қалады."},
+  {"type": "dialog", "title": "Offering help", "lines": [
+   {"who": "Aida", "en": "Oh no, my bag is very heavy.", "kk": "Әй, сөмкем өте ауыр."},
+   {"who": "Ali", "en": "Don't worry. I'll carry it for you.", "kk": "Уайымдама. Мен сені көтеріп беремін."},
+   {"who": "Aida", "en": "Thanks! Will you come to my party on Saturday?", "kk": "Рахмет! Сенбіде менің кешіме келесің бе?"},
+   {"who": "Ali", "en": "Yes, I will. I'll bring some juice.", "kk": "Иә, келемін. Шырын әкелемін."},
+   {"who": "Aida", "en": "Great! Please don't be late.", "kk": "Тамаша! Тек кешікпе."},
+   {"who": "Ali", "en": "I promise I won't be late.", "kk": "Кешікпеймін деп уәде беремін."},
+   {"who": "Aida", "en": "I think it will be hot, so wear a T-shirt.", "kk": "Күн ыстық болады деп ойлаймын, сондықтан жеңіл киім киіп кел."},
+   {"who": "Ali", "en": "OK. See you on Saturday!", "kk": "Жарайды. Сенбіде кездескенше!"}
+  ]},
+  {"type": "tip", "text": "Қазақша болашақ шақ жалғауы (-ады, -мын) әрдайым бір етістікке жалғанады, ал ағылшынша will жеке сөз болып тұрады. Сондықтан «Ол кешікпейді» дегенде «He not will be late» емес, «He won't be late» деп айт."}
+ ],
+ "vocab": [
+  ["tomorrow", "ертең", "/təˈmɒrəʊ/"],
+  ["next week", "келесі аптада", "/nekst wiːk/"],
+  ["soon", "жақында", "/suːn/"],
+  ["in the future", "болашақта", "/ɪn ðə ˈfjuːtʃə/"],
+  ["maybe", "мүмкін", "/ˈmeɪbi/"],
+  ["probably", "ықтимал", "/ˈprɒbəbli/"],
+  ["promise", "уәде беру", "/ˈprɒmɪs/"],
+  ["forecast", "болжам (ауа райы)", "/ˈfɔːkɑːst/"],
+  ["robot", "робот", "/ˈrəʊbɒt/"],
+  ["electric car", "электр көлігі", "/ɪˈlektrɪk kɑː/"],
+  ["rain", "жаңбыр жауу", "/reɪn/"],
+  ["carry", "көтеру", "/ˈkæri/"],
+  ["help", "көмектесу", "/help/"],
+  ["be late", "кешігу", "/bi leɪt/"]
+ ],
+ "examples": [
+  ["I think it will snow tomorrow.", "Ертең қар жауады деп ойлаймын."],
+  ["I'll call you tonight, I promise.", "Бүгін кешке саған қоңырау шаламын, уәде беремін."],
+  ["It's cold. I'll close the window.", "Салқын екен. Терезені жабайын."],
+  ["They won't come to the party.", "Олар кешке келмейді."],
+  ["Will people live on Mars in the future?", "Болашақта адамдар Марста тұра ма?"],
+  ["Maybe she'll be a doctor one day.", "Мүмкін, ол бір күні дәрігер болар."]
+ ],
+ "exercises": [
+  {"type": "choice", "skill": "reading", "q": "Look at the dark clouds. I think it ___ rain soon.", "options": ["will", "wills", "will to", "is will"], "answer": 0, "why": "Болжам айту үшін will + етістік қолданылады. Will-ге -s жалғанбайды, to қойылмайды.", "topic": "Will: болжам"},
+  {"type": "choice", "skill": "reading", "q": "Tom: \"I don't have a pen.\" Dana: \"Here, I ___ give you mine.\"", "options": ["will", "am going", "am will", "going to"], "answer": 0, "why": "Сол сәтте шешілген ұсыныс — will: I'll give you mine. Going to-ның алдында am/is/are керек еді.", "topic": "Will: ұсыныс"},
+  {"type": "choice", "skill": "reading", "q": "Which sentence is correct?", "options": ["I will not to be late.", "I won't be late.", "I don't will be late.", "I willn't be late."], "answer": 1, "why": "Болымсыз форма — will not, қысқасы won't. Do/don't қосылмайды және to жоқ.", "topic": "Won't"},
+  {"type": "choice", "skill": "reading", "q": "What will Nurlan do on Saturday?", "options": ["Visit his grandmother", "Play football with Ali", "Go to Astana by plane", "Stay at home all day"], "answer": 0, "why": "Мәтінде: «I'll visit my grandmother on Saturday» — ол сенбіде әжесіне барады.", "topic": "Оқу", "passage": "Nurlan is talking to his friend Ali. Ali: \"Can you play football on Saturday?\" Nurlan: \"Sorry, I can't. I'll visit my grandmother on Saturday. But I'll be free on Sunday, I promise.\""},
+  {"type": "fill", "skill": "writing", "before": "Don't worry. I ", "after": " help you with your homework.", "accepted": ["will", "'ll"], "why": "Көмек ұсыну үшін will (I'll) қолданамыз.", "topic": "Will: ұсыныс"},
+  {"type": "fill", "skill": "writing", "before": "It's late. We ", "after": " be at home before ten.", "accepted": ["won't", "will not"], "why": "Мағынасы «үйде болмаймыз» — болымсыз форма won't.", "topic": "Won't"},
+  {"type": "order", "skill": "writing", "sentence": "I think it will be sunny", "why": "Реті: I think + it will + be + sunny. Болжам I think сөздерімен басталады.", "topic": "Сөйлем құрау"},
+  {"type": "listen", "skill": "listening", "text": "I'll call you tomorrow", "options": ["I'll call you tomorrow", "I called you tomorrow", "I'll call you tonight", "She'll call you tomorrow"], "answer": 0, "why": "Айтылғаны — I'll call you tomorrow: ертең қоңырау шаламын деген уәде.", "topic": "Тыңдау"},
+  {"type": "listen", "skill": "listening", "text": "They won't come to the party", "options": ["They will come to the party", "They don't come to the party", "They won't come to the party", "We won't come to the party"], "answer": 2, "why": "Won't — болымсыз форма: олар кешке келмейді. They және won't сөздеріне назар аудар.", "topic": "Тыңдау"},
+  {"type": "speak", "skill": "speaking", "text": "Don't worry, I'll help you.", "tr": "Уайымдама, мен көмектесемін.", "topic": "Көмек ұсыну"},
+  {"type": "speak", "skill": "speaking", "text": "I promise I won't be late.", "tr": "Кешікпеймін деп уәде беремін.", "topic": "Уәде беру"},
+  {"type": "write", "skill": "writing", "prompt": "Болашақ туралы 2 болжам жаз: ертең немесе 10 жылдан кейін не болады деп ойлайсың? I think … will … қолдан.", "any": ["will", "'ll"], "model": "I think it will rain tomorrow. I think robots will help people in ten years.", "why": "Болжам үшін will + етістікті қолдан, I think қоссаң сөйлем табиғи шығады.", "topic": "Жазу"}
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "id": "a2-must-have-to",
+ "title": "Must, mustn't, have to",
+ "kk": "Must / Mustn't / Have to: міндет және тыйым",
+ "minutes": 40,
+ "skills": [
+  "reading",
+  "listening",
+  "speaking",
+  "writing"
+ ],
+ "intro": "Бүгін ережелер туралы айтуды үйренесің: не істеу міндетті, не тыйым салынған және қай жерде мұны істеудің қажеті жоқ.",
+ "theory": [
+  {
+   "type": "p",
+   "text": "Мектепте, жұмыста, жолда және әуежайда ережелер бар. Ағылшынша міндетті must не have to арқылы, ал тыйымды mustn't арқылы айтамыз. Ең маңызды тұзақ — mustn't және don't have to мағынасы мүлде басқа."
+  },
+  {
+   "type": "rule",
+   "title": "Must және mustn't",
+   "text": "==You must wear a seat belt.== — міндетті (ереже, заң). ==You mustn't smoke here.== — тыйым салынған. Must-тан кейін to жоқ, барлық жақта форма бір: ==She must wait.=="
+  },
+  {
+   "type": "rule",
+   "title": "Have to / has to",
+   "text": "Have to — сыртқы жағдай не ереже міндеттейді: ==I have to get up early.== He/she/it үшін has to: ==She has to work on Saturday.== Сұрақ пен болымсыз do/does арқылы: ==Do you have to wear a uniform?=="
+  },
+  {
+   "type": "table",
+   "head": [
+    "Мағына",
+    "Ағылшынша",
+    "Қазақша"
+   ],
+   "rows": [
+    [
+     "Міндетті",
+     "You must / have to show your passport.",
+     "Төлқұжатты көрсету керек."
+    ],
+    [
+     "Тыйым",
+     "You mustn't park here.",
+     "Мұнда көлік қоюға болмайды."
+    ],
+    [
+     "Қажеті жоқ",
+     "You don't have to queue.",
+     "Кезекте тұрудың қажеті жоқ."
+    ],
+    [
+     "Сұрақ",
+     "Does he have to wear a tie?",
+     "Ол галстук тағуы керек пе?"
+    ]
+   ]
+  },
+  {
+   "type": "rule",
+   "title": "Басты тұзақ: mustn't ≠ don't have to",
+   "text": "==You mustn't enter.== — кіруге болмайды (тыйым). ==You don't have to enter.== — кіруің міндетті емес, қаласаң кір, қаласаң кірме. Қазақша екеуі де «керек емес» болып естілуі мүмкін, бірақ мағынасы мүлде басқа!"
+  },
+  {
+   "type": "cmp",
+   "wrong": "Tomorrow is a holiday. We mustn't go to school.",
+   "right": "Tomorrow is a holiday. We don't have to go to school.",
+   "why": "Мектепке барудың қажеті жоқ (міндет жоқ) деген мағынада don't have to қолданылады. Mustn't — «барға болмайды» дегенді білдіреді."
+  },
+  {
+   "type": "dialog",
+   "title": "New at school",
+   "lines": [
+    {
+     "who": "Aida",
+     "en": "Welcome to our school, Tom! Do you know the rules?",
+     "kk": "Мектебімізге қош келдің, Том! Ережелерді білесің бе?"
+    },
+    {
+     "who": "Tom",
+     "en": "Not really. Do I have to wear a uniform?",
+     "kk": "Онша емес. Мен форма киюім керек пе?"
+    },
+    {
+     "who": "Aida",
+     "en": "Yes, you do. And you must be on time.",
+     "kk": "Иә, керек. Және уақытында келуің керек."
+    },
+    {
+     "who": "Tom",
+     "en": "Can I use my phone in class?",
+     "kk": "Сабақта телефонды қолдануға бола ма?"
+    },
+    {
+     "who": "Aida",
+     "en": "No, you mustn't. But you can use it at break.",
+     "kk": "Жоқ, болмайды. Бірақ үзілісте қолдануға болады."
+    },
+    {
+     "who": "Tom",
+     "en": "Do we have to do homework every day?",
+     "kk": "Біз үй тапсырмасын күн сайын орындауымыз керек пе?"
+    },
+    {
+     "who": "Aida",
+     "en": "Not every day. You don't have to do it on Friday.",
+     "kk": "Күн сайын емес. Жұма күні орындаудың қажеті жоқ."
+    },
+    {
+     "who": "Tom",
+     "en": "Great, thanks!",
+     "kk": "Тамаша, рақмет!"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Қазақ тілінде «-мау керек» және «қажет емес» жиі араласады. Ағылшынша өзіңе сұрақ қой: «Бұл істі істеуге болмай ма, әлде істеудің қажеті жоқ па?» Болмаса — mustn't, қажеті жоқ болса — don't have to."
+  }
+ ],
+ "vocab": [
+  [
+   "rule",
+   "ереже",
+   "/ruːl/"
+  ],
+  [
+   "ticket",
+   "билет",
+   "/ˈtɪkɪt/"
+  ],
+  [
+   "passport",
+   "төлқұжат",
+   "/ˈpɑːspɔːt/"
+  ],
+  [
+   "seat belt",
+   "қауіпсіздік белдігі",
+   "/ˈsiːt belt/"
+  ],
+  [
+   "queue",
+   "кезек",
+   "/kjuː/"
+  ],
+  [
+   "smoke",
+   "темекі тарту",
+   "/sməʊk/"
+  ],
+  [
+   "park",
+   "көлік қою",
+   "/pɑːk/"
+  ],
+  [
+   "wait",
+   "күту",
+   "/weɪt/"
+  ],
+  [
+   "wear",
+   "киіп жүру",
+   "/weə/"
+  ],
+  [
+   "uniform",
+   "форма (киім)",
+   "/ˈjuːnɪfɔːm/"
+  ],
+  [
+   "sign",
+   "белгі",
+   "/saɪn/"
+  ],
+  [
+   "allowed",
+   "рұқсат етілген",
+   "/əˈlaʊd/"
+  ],
+  [
+   "luggage",
+   "жүк",
+   "/ˈlʌɡɪdʒ/"
+  ]
+ ],
+ "examples": [
+  [
+   "You must show your passport at the gate.",
+   "Қақпада төлқұжатты көрсету керек."
+  ],
+  [
+   "You mustn't use your phone while driving.",
+   "Көлік жүргізгенде телефонды қолдануға болмайды."
+  ],
+  [
+   "She has to wear a uniform at work.",
+   "Ол жұмыста форма киюі керек."
+  ],
+  [
+   "We don't have to queue. We have online tickets.",
+   "Біз кезекте тұрудың қажеті жоқ. Бізде онлайн билет бар."
+  ],
+  [
+   "Do you have to work on Saturdays?",
+   "Сенбіде жұмыс істеуің керек пе?"
+  ],
+  [
+   "Children must sit in a car seat.",
+   "Балалар көліктің арнайы орындығында отыруы керек."
+  ]
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "The sign says: \"No smoking.\" You ___ smoke here.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "doesn't have to",
+    "haven't to"
+   ],
+   "answer": 0,
+   "why": "Тыйым салынған болса, mustn't қолданамыз.",
+   "topic": "Mustn't"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Tomorrow is Sunday. We ___ get up early.",
+   "options": [
+    "mustn't",
+    "must",
+    "have to not",
+    "don't have to"
+   ],
+   "answer": 3,
+   "why": "Жексенбі — демалыс, ерте тұрудың қажеті жоқ: don't have to. Mustn't болса, ерте тұруға болмайды деген мағына шығады.",
+   "topic": "Don't have to"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "He ___ wear a uniform at his school. It's the rule.",
+   "options": [
+    "has to",
+    "have to",
+    "must to",
+    "haves to"
+   ],
+   "answer": 0,
+   "why": "He үшін has to қолданылады. Must-тан кейін to болмайды.",
+   "topic": "Has to"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Who doesn't have to buy a ticket?",
+   "options": [
+    "Children under two",
+    "Everybody",
+    "Nobody",
+    "People with a passport"
+   ],
+   "answer": 0,
+   "why": "Мәтінде: Children under two don't have to buy a ticket.",
+   "topic": "Оқу",
+   "passage": "Rules at a small airport. You must show your passport and ticket. You have to put your bag on the belt. You mustn't take a big bottle of water. Children under two don't have to buy a ticket."
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "In a car, you ",
+   "after": " wear a seat belt.",
+   "accepted": [
+    "must"
+   ],
+   "why": "Көлікте белдік тағу — заң бойынша міндет: must.",
+   "topic": "Must"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "She ",
+   "after": " have to work on Sundays. She is free.",
+   "accepted": [
+    "doesn't",
+    "does not"
+   ],
+   "why": "Үшінші жақта болымсыз форма: doesn't have to. Does not have to те дұрыс.",
+   "topic": "Don't have to"
+  },
+  {
+   "type": "order",
+   "skill": "writing",
+   "sentence": "You mustn't park here",
+   "why": "Mustn't — тыйым. Сөз реті: you + mustn't + етістік + орын.",
+   "topic": "Сөйлем құрау"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "You mustn't take photos here",
+   "options": [
+    "You mustn't take photos here",
+    "You don't have to take photos here",
+    "You must take photos here",
+    "You mustn't take a photo there"
+   ],
+   "answer": 0,
+   "why": "Айтылғаны — mustn't: фото түсіруге тыйым салынған.",
+   "topic": "Тыңдау"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "We don't have to wait",
+   "options": [
+    "We don't have to wait",
+    "We mustn't wait",
+    "We have to wait",
+    "They don't have to wait"
+   ],
+   "answer": 0,
+   "why": "Айтылғаны — don't have to: күтудің қажеті жоқ.",
+   "topic": "Тыңдау"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "You must wear a seat belt.",
+   "tr": "Белдікті тағу керек.",
+   "topic": "Ереже"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "I don't have to get up early on Sunday.",
+   "tr": "Жексенбіде ерте тұрудың қажеті жоқ.",
+   "topic": "Қажет емес"
+  },
+  {
+   "type": "write",
+   "skill": "writing",
+   "prompt": "Мектебің не жұмысың үшін 3 ереже жаз: must / mustn't / have to / don't have to қолдан.",
+   "any": [
+    "must",
+    "have to",
+    "has to"
+   ],
+   "model": "We must be on time. We mustn't eat in class. We don't have to wear a uniform on Friday.",
+   "why": "Міндет үшін must / have to, тыйым үшін mustn't, қажет емес үшін don't have to қолдан.",
+   "topic": "Жазу"
+  }
+ ]
+}

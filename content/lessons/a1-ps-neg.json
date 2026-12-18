@@ -1,0 +1,347 @@
+{
+  "id": "a1-ps-neg",
+  "title": "Present Simple: negative",
+  "kk": "Present Simple: болымсыз сөйлем (don't, doesn't)",
+  "minutes": 20,
+  "skills": [
+    "reading",
+    "listening",
+    "speaking",
+    "writing"
+  ],
+  "intro": "Бүгін «жақсы көрмеймін», «жұмыс істемейді» деген болымсыз сөйлемдерді құрауды үйренесің: ==don't== және ==doesn't==.",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Қазақ тілінде болымсыздық етістіктің өзіне жалғанады (жақсы көр-ме-й-мін). Ағылшын тілінде етістік өзгермейді, оның алдына көмекші сөз ==don't== немесе ==doesn't== қойылады."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Жақ",
+        "Болымсыз түрі",
+        "Мысал"
+      ],
+      "rows": [
+        [
+          "I / you / we / they",
+          "don't + етістік",
+          "I don't like tea."
+        ],
+        [
+          "he / she / it",
+          "doesn't + етістік",
+          "She doesn't like tea."
+        ]
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "doesn't-тен кейін -s жоқ!",
+      "text": "==doesn't== өзі he / she / it-тің -s белгісін алып тұр, сондықтан негізгі етістік бастапқы түрінде қалады: ==He doesn't work==, ==She doesn't eat meat==."
+    },
+    {
+      "type": "cmp",
+      "wrong": "He doesn't works here.",
+      "right": "He doesn't work here.",
+      "why": "doesn't-тен кейін етістікке -s қосылмайды. -s белгісі doesn't сөзінде бар."
+    },
+    {
+      "type": "cmp",
+      "wrong": "I no like coffee.",
+      "right": "I don't like coffee.",
+      "why": "Ағылшын тілінде етістікті болымсыз ету үшін «no» емес, ==do not (don't)== қолданылады."
+    },
+    {
+      "type": "rule",
+      "title": "But — қарама-қайшылық",
+      "text": "Екі қарама-қарсы ойды ==but== («бірақ») арқылы жалғаймыз: ==I like tea but I don't like coffee.== ==He plays football but he doesn't play tennis.=="
+    },
+    {
+      "type": "dialog",
+      "title": "At the café",
+      "lines": [
+        {
+          "who": "Aida",
+          "en": "Do you want coffee, Tom?",
+          "kk": "Том, кофе ішесің бе?"
+        },
+        {
+          "who": "Tom",
+          "en": "No, thanks. I don't drink coffee.",
+          "kk": "Жоқ, рахмет. Мен кофе ішпеймін."
+        },
+        {
+          "who": "Aida",
+          "en": "I like coffee but I don't like tea.",
+          "kk": "Мен кофені жақсы көремін, бірақ шайды ұнатпаймын."
+        },
+        {
+          "who": "Tom",
+          "en": "My sister doesn't like tea too.",
+          "kk": "Менің қарындасым да шайды ұнатпайды."
+        },
+        {
+          "who": "Aida",
+          "en": "What do you want?",
+          "kk": "Сен не қалайсың?"
+        },
+        {
+          "who": "Tom",
+          "en": "Water, please.",
+          "kk": "Су беріңізші."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Қазақшада «ешқашан» сөзімен етістік болымсыз болады, ал ағылшынша ==don't== мен ==doesn't== қысқа сөздерін ұмытпа. Ал «tea» мен «coffee» сияқты тұрақты ұнату туралы айтқанда әрқашан Present Simple қолданамыз."
+    }
+  ],
+  "vocab": [
+    [
+      "like",
+      "ұнату",
+      "/laɪk/"
+    ],
+    [
+      "love",
+      "жақсы көру",
+      "/lʌv/"
+    ],
+    [
+      "hate",
+      "жек көру",
+      "/heɪt/"
+    ],
+    [
+      "want",
+      "қалау",
+      "/wɒnt/"
+    ],
+    [
+      "need",
+      "қажет ету",
+      "/niːd/"
+    ],
+    [
+      "drink",
+      "ішу",
+      "/drɪŋk/"
+    ],
+    [
+      "eat",
+      "жеу",
+      "/iːt/"
+    ],
+    [
+      "play",
+      "ойнау",
+      "/pleɪ/"
+    ],
+    [
+      "watch",
+      "қарау",
+      "/wɒtʃ/"
+    ],
+    [
+      "read",
+      "оқу",
+      "/riːd/"
+    ],
+    [
+      "listen to",
+      "тыңдау",
+      "/ˈlɪs.ən tuː/"
+    ],
+    [
+      "speak",
+      "сөйлеу",
+      "/spiːk/"
+    ],
+    [
+      "live",
+      "тұру",
+      "/lɪv/"
+    ],
+    [
+      "work",
+      "жұмыс істеу",
+      "/wɜːk/"
+    ],
+    [
+      "but",
+      "бірақ",
+      "/bʌt/"
+    ]
+  ],
+  "examples": [
+    [
+      "I like tea but I don't like coffee.",
+      "Мен шайды ұнатамын, бірақ кофені ұнатпаймын."
+    ],
+    [
+      "She doesn't eat meat.",
+      "Ол ет жемейді."
+    ],
+    [
+      "We don't have a car.",
+      "Бізде көлік жоқ."
+    ],
+    [
+      "My parents don't live in Astana.",
+      "Ата-анам Астанада тұрмайды."
+    ],
+    [
+      "He doesn't speak French.",
+      "Ол француз тілінде сөйлемейді."
+    ],
+    [
+      "They don't watch TV in the morning.",
+      "Олар таңертең теледидар көрмейді."
+    ]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "I ___ like coffee.",
+      "options": [
+        "doesn't",
+        "don't",
+        "not",
+        "no"
+      ],
+      "answer": 1,
+      "why": "I-мен ==don't== қолданылады.",
+      "topic": "don't"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "She ___ watch TV.",
+      "options": [
+        "don't",
+        "isn't",
+        "doesn't",
+        "not"
+      ],
+      "answer": 2,
+      "why": "she-мен ==doesn't== қолданылады.",
+      "topic": "doesn't"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "He doesn't ___ English.",
+      "options": [
+        "speaks",
+        "speak",
+        "speaking",
+        "to speak"
+      ],
+      "answer": 1,
+      "why": "doesn't-тен кейін етістік бастапқы түрінде тұрады: ==speak==.",
+      "topic": "doesn't + етістік"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Which sentence is true?",
+      "options": [
+        "Aida likes coffee.",
+        "Ali likes fruit.",
+        "Aida doesn't eat meat.",
+        "Ali doesn't eat meat."
+      ],
+      "answer": 2,
+      "why": "Мәтінде: «She doesn't eat meat» — Айда ет жемейді.",
+      "topic": "Мәтін түсіну",
+      "passage": "Aida likes tea but she doesn't like coffee. She doesn't eat meat. She loves fruit. Her brother Ali doesn't like fruit. He eats meat every day."
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "My parents ",
+      "after": " live in Almaty.",
+      "accepted": [
+        "don't"
+      ],
+      "why": "parents = they, сондықтан ==don't==.",
+      "topic": "don't"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "Nurlan ",
+      "after": " play tennis.",
+      "accepted": [
+        "doesn't"
+      ],
+      "why": "Nurlan = he, сондықтан ==doesn't==.",
+      "topic": "doesn't"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "She doesn't like cold tea",
+      "why": "Реті: she + doesn't + like + cold + tea.",
+      "topic": "Сөйлем құрау"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "He doesn't drink milk",
+      "options": [
+        "He doesn't drink milk",
+        "He don't drink milk",
+        "He doesn't drink tea",
+        "She doesn't drink milk"
+      ],
+      "answer": 0,
+      "why": "Естілген сөйлем: ==He doesn't drink milk==.",
+      "topic": "doesn't"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "We don't need a car",
+      "options": [
+        "We don't need a car",
+        "We don't want a car",
+        "I don't need a car",
+        "We don't need a card"
+      ],
+      "answer": 0,
+      "why": "Естілген сөйлем: ==We don't need a car==.",
+      "topic": "don't"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I like tea but I don't like coffee.",
+      "tr": "Мен шайды ұнатамын, бірақ кофені ұнатпаймын",
+      "topic": "but"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "My sister doesn't watch TV.",
+      "tr": "Қарындасым теледидар көрмейді",
+      "topic": "doesn't"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Нені ұнататыныңды және нені ұнатпайтыныңды but арқылы 1-2 сөйлемде жаз.",
+      "any": [
+        "don't",
+        "do not",
+        "doesn't"
+      ],
+      "model": "I like pizza but I don't like fish.",
+      "why": "I + don't + етістік. Мысалы: I don't like fish.",
+      "topic": "Ұнату / ұнатпау"
+    }
+  ]
+}

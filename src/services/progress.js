@@ -126,5 +126,5 @@ export function stats(u = store.user) {
 
 export function currentLevelLabel(u = store.user) {
   const s = stats(u);
-  return s.byLevel.A0.pct < 100 ? 'A0' : 'A1';
+  return s.byLevel.A0.pct < 100 ? 'A0' : s.byLevel.A1.pct < 100 ? 'A1' : 'A2';
 }

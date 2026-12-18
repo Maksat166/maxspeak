@@ -1,0 +1,360 @@
+{
+ "id": "a2-should",
+ "title": "Should / shouldn't: advice and health",
+ "kk": "Should / Shouldn't: кеңес және денсаулық",
+ "minutes": 40,
+ "skills": [
+  "reading",
+  "speaking",
+  "listening",
+  "writing"
+ ],
+ "intro": "Бүгін should және shouldn't арқылы кеңес беруді және денсаулық туралы сөйлеуді үйренесің: «Сен дәрігерге бару керек» деп айта аласың.",
+ "theory": [
+  {
+   "type": "p",
+   "text": "Біреу «Басым ауырады» десе, біз кеңес береміз: «Су іш», «Демал». Ағылшынша кеңес беру үшін should (керек, дұрыс болады) және shouldn't (керек емес) қолданамыз. Бұл — қатаң міндет емес, жай ғана жақсы кеңес."
+  },
+  {
+   "type": "rule",
+   "title": "Should + етістіктің бастапқы формасы",
+   "text": "Should-тан кейін to қоймаймыз және етістікке -s жалғамаймыз: ==You should rest.==, ==He should drink water.== Барлық жақта should бір қалыпта қалады."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Форма",
+    "Ағылшынша",
+    "Қазақша"
+   ],
+   "rows": [
+    [
+     "Болымды",
+     "You should see a doctor.",
+     "Сен дәрігерге көріну керек."
+    ],
+    [
+     "Болымсыз",
+     "You shouldn't go to work.",
+     "Жұмысқа бармауың керек."
+    ],
+    [
+     "Сұрақ",
+     "Should I take a rest?",
+     "Мен демалуым керек пе?"
+    ],
+    [
+     "Қысқа жауап",
+     "Yes, you should. / No, you shouldn't.",
+     "Иә, керек. / Жоқ, керек емес."
+    ]
+   ]
+  },
+  {
+   "type": "rule",
+   "title": "What should I do?",
+   "text": "Кеңес сұрағанда: ==What should I do?== (Мен не істеуім керек?). Жауабы: ==You should drink warm tea.== Сұрақта should сөйлем басында не wh-сөзден кейін тұрады: ==Should we call the doctor?=="
+  },
+  {
+   "type": "rule",
+   "title": "If I were you… (жұмсақ кеңес)",
+   "text": "Кеңесті сыпайырақ айту үшін: ==If I were you, I'd stay at home.== — «Сенің орныңда болсам, үйде қалар едім». Мұнда I үшін де were қолданылады. Әзірге осы тұрақты тіркесті жаттап ал."
+  },
+  {
+   "type": "cmp",
+   "wrong": "You should to see a doctor.",
+   "right": "You should see a doctor.",
+   "why": "Қазақ тіліндегі «-у керек» құрылымына қарап to қоспа. Should — модальді етістік, одан кейін to жоқ."
+  },
+  {
+   "type": "dialog",
+   "title": "At the pharmacy",
+   "lines": [
+    {
+     "who": "Pharmacist",
+     "en": "Good morning. How can I help you?",
+     "kk": "Қайырлы таң. Сізге қалай көмектесе аламын?"
+    },
+    {
+     "who": "Aida",
+     "en": "I have a sore throat and a cough.",
+     "kk": "Мені тамағым ауырады және жөтелемін."
+    },
+    {
+     "who": "Pharmacist",
+     "en": "Do you have a fever?",
+     "kk": "Қызуыңыз бар ма?"
+    },
+    {
+     "who": "Aida",
+     "en": "No, but I feel tired. What should I do?",
+     "kk": "Жоқ, бірақ шаршап тұрмын. Мен не істеуім керек?"
+    },
+    {
+     "who": "Pharmacist",
+     "en": "You should rest and drink warm water. You shouldn't talk too much.",
+     "kk": "Демалып, жылы су ішуіңіз керек. Тым көп сөйлемеуіңіз керек."
+    },
+    {
+     "who": "Aida",
+     "en": "Should I take some medicine?",
+     "kk": "Мен дәрі ішуім керек пе?"
+    },
+    {
+     "who": "Pharmacist",
+     "en": "I can give you something for a sore throat. If you feel worse, you should see a doctor.",
+     "kk": "Тамаққа арналған дәрі бере аламын. Жағдайыңыз нашарласа, дәрігерге көрінуіңіз керек."
+    },
+    {
+     "who": "Aida",
+     "en": "Thank you very much!",
+     "kk": "Көп рахмет!"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Қазақша «-у керек» көбіне should болады, бірақ «ауырған кезде көп су ішу керек» деген жалпы кеңесте де should қолдан. Ауыр жағдайда (қызу көтерілсе, күйің нашарласа) әрқашан: «You should see a doctor.»"
+  }
+ ],
+ "vocab": [
+  [
+   "headache",
+   "бас ауруы",
+   "/ˈhedeɪk/"
+  ],
+  [
+   "cold",
+   "суық тию, тұмау",
+   "/kəʊld/"
+  ],
+  [
+   "fever",
+   "қызу (дене температурасы)",
+   "/ˈfiːvə/"
+  ],
+  [
+   "sore throat",
+   "тамақтың ауруы",
+   "/sɔː θrəʊt/"
+  ],
+  [
+   "cough",
+   "жөтел",
+   "/kɒf/"
+  ],
+  [
+   "medicine",
+   "дәрі",
+   "/ˈmedsən/"
+  ],
+  [
+   "rest",
+   "демалу",
+   "/rest/"
+  ],
+  [
+   "water",
+   "су",
+   "/ˈwɔːtə/"
+  ],
+  [
+   "tired",
+   "шаршаған",
+   "/ˈtaɪəd/"
+  ],
+  [
+   "ill",
+   "ауру, науқас",
+   "/ɪl/"
+  ],
+  [
+   "healthy",
+   "салауатты, сау",
+   "/ˈhelθi/"
+  ],
+  [
+   "pharmacy",
+   "дәріхана",
+   "/ˈfɑːməsi/"
+  ],
+  [
+   "doctor",
+   "дәрігер",
+   "/ˈdɒktə/"
+  ],
+  [
+   "advice",
+   "кеңес",
+   "/ədˈvaɪs/"
+  ]
+ ],
+ "examples": [
+  [
+   "You should drink more water.",
+   "Сен көбірек су ішуің керек."
+  ],
+  [
+   "He shouldn't go to school today.",
+   "Ол бүгін мектепке бармауы керек."
+  ],
+  [
+   "What should I do for a cold?",
+   "Тұмауға қарсы не істеуім керек?"
+  ],
+  [
+   "You look ill. You should see a doctor.",
+   "Науқас көрінесің. Дәрігерге көріну керек."
+  ],
+  [
+   "We should eat healthy food.",
+   "Біз пайдалы тамақ жеуіміз керек."
+  ],
+  [
+   "If I were you, I'd rest today.",
+   "Сенің орныңда болсам, бүгін демалар едім."
+  ]
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "You have a headache. You ___ drink some water and rest.",
+   "options": [
+    "should",
+    "should to",
+    "shoulds",
+    "are should"
+   ],
+   "answer": 0,
+   "why": "Should-тан кейін to да, -s те қойылмайды: you should drink.",
+   "topic": "Should"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "He has a fever. He ___ go to school today.",
+   "options": [
+    "shouldn't",
+    "should to",
+    "doesn't should",
+    "not should"
+   ],
+   "answer": 0,
+   "why": "Болымсыз форма — shouldn't + етістік. Do/does қосылмайды.",
+   "topic": "Shouldn't"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Which sentence is correct?",
+   "options": [
+    "He should sees a doctor.",
+    "He shoulds see a doctor.",
+    "He should to see a doctor.",
+    "He should see a doctor."
+   ],
+   "answer": 3,
+   "why": "Should-тан кейін етістіктің бастапқы формасы келеді, үшінші жақта да -s жоқ.",
+   "topic": "Should форма"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "What should Dana do?",
+   "options": [
+    "Go to school",
+    "Stay at home and rest",
+    "Play football",
+    "Go shopping"
+   ],
+   "answer": 1,
+   "why": "Мәтінде анасы «You should stay at home and rest» дейді.",
+   "topic": "Оқу",
+   "passage": "Dana has a cold. She has a sore throat and she feels tired. Her mother says: \"You should stay at home and rest. You should drink warm tea. You shouldn't go out today.\""
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "You look tired. You ",
+   "after": " go to bed early.",
+   "accepted": [
+    "should"
+   ],
+   "why": "Кеңес беру үшін should қолданылады.",
+   "topic": "Should"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "He is very ill. He ",
+   "after": " go to work today.",
+   "accepted": [
+    "shouldn't",
+    "should not"
+   ],
+   "why": "Науқас адам жұмысқа бармауы керек — болымсыз кеңес: shouldn't.",
+   "topic": "Shouldn't"
+  },
+  {
+   "type": "order",
+   "skill": "writing",
+   "sentence": "You should drink more water",
+   "why": "Реті: ол + should + етістік + толықтауыш. Should-тан кейін to жоқ.",
+   "topic": "Сөйлем құрау"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "You should see a doctor",
+   "options": [
+    "You should see a doctor",
+    "You shouldn't see a doctor",
+    "You should see the doctor",
+    "We should see a doctor"
+   ],
+   "answer": 0,
+   "why": "Айтылғаны — You should see a doctor (дәрігерге көріну керек). Shouldn't болса, керісінше болар еді.",
+   "topic": "Тыңдау"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "He shouldn't go to work today",
+   "options": [
+    "He should go to work today",
+    "He shouldn't go to work today",
+    "He shouldn't go to school today",
+    "They shouldn't go to work today"
+   ],
+   "answer": 1,
+   "why": "Айтылғаны — shouldn't go to work: жұмысқа бармауы керек.",
+   "topic": "Тыңдау"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "You should rest and drink water.",
+   "tr": "Демал да, су іш.",
+   "topic": "Кеңес беру"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "I have a sore throat. What should I do?",
+   "tr": "Тамағым ауырады. Не істеуім керек?",
+   "topic": "Кеңес сұрау"
+  },
+  {
+   "type": "write",
+   "skill": "writing",
+   "prompt": "Досың «I have a headache and I'm tired» дейді. Оған should / shouldn't қолданып 2 кеңес жаз.",
+   "any": [
+    "should"
+   ],
+   "model": "You should rest. You shouldn't use your phone.",
+   "why": "Кеңес беру үшін should немесе shouldn't қолдан. Оның артынан to қоспа.",
+   "topic": "Жазу"
+  }
+ ]
+}

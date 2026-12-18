@@ -1,0 +1,64 @@
+{
+  "id": "a0-start",
+  "title": "Welcome to English",
+  "kk": "Курсқа кіріспе: ағылшынша бірінші сөздер",
+  "minutes": 40,
+  "skills": ["listening", "speaking", "reading", "writing"],
+  "intro": "Бүгін MaxSpeak курсының қалай жұмыс істейтінін білесің және ағылшын тілінде өмірге керекті алғашқы 12 сөз бен сөз тіркесін үйренесің.",
+  "theory": [
+    {"type": "p", "text": "Қош келдің! Әр сабақ бір нақты мақсатқа арналған. Сабақтың құрылымы: сөздік (vocab) → тыңдау (listen) → айту (speak) → грамматика → жаттығу (practice) → қайталау (review). Күніне 15–20 минут оқу — аптасына бір рет 2 сағат оқығаннан әлдеқайда тиімді."},
+    {"type": "rule", "title": "Күнделікті режим", "text": "Күн сайын бір сабақ: сөздерді дауыстап айт, мысалдарды тыңда, жаттығуды өзің орында. Қате жасасаң — қорықпа, түсіндірмені оқып, қайта көр. Ескі сабақтарды қайталау бөлімінде қайта айналып отыр."},
+    {"type": "table", "head": ["Ағылшынша", "Қазақша"], "rows": [["Yes / No", "Иә / Жоқ"], ["Please", "Өтінемін"], ["Thank you", "Рақмет"], ["Sorry", "Кешіріңіз"], ["Hello / Goodbye", "Сәлем / Сау бол"], ["Help!", "Көмектесіңіз!"], ["Again", "Тағы да"]]},
+    {"type": "rule", "title": "Үш қарапайым үлгі", "text": "Өзің туралы айтудың үш қысқа үлгісі: ==My name is Aida.== (Менің атым Айда.) ==I am Aida.== (Мен — Айдамын.) ==I like tea.== (Маған шай ұнайды.) Әзірше оларды дайын тіркес ретінде жатта, грамматикасын кейін үйренеміз."},
+    {"type": "p", "text": "Дыбыстар туралы: ағылшын тілінде қазақ тіліндегі ұ, ү, қ, ғ, ң, ә, ө, һ сияқты ерекше әріптер жоқ. Қазақ тіліндегідей сөз үндестігі (сингармонизм) де жоқ: дыбыстар жуан-жіңішке болып өзгермейді. Сондықтан ағылшын сөзін қазақша әріптермен жазып жаттама, ағылшынша айтылуын тыңдап үйрен."},
+    {"type": "p", "text": "Екпін туралы: ағылшын сөзінде бір буын басқасынан күштірек айтылады. Қазақ тілінде екпін көбіне соңғы буынға түседі, ал ағылшынша ол әртүрлі: ==TEA-cher==, ==hel-LO==, ==THANK you==. Сөзді тыңдап, қай буын күшті екенін байқа."},
+    {"type": "cmp", "wrong": "I am sory.", "right": "I am sorry.", "why": "Sorry сөзінде «r» екеу. Ағылшын емлесі айтылуымен әрдайым сәйкес келе бермейді, сондықтан сөзді жазып та жаттау керек."},
+    {"type": "dialog", "title": "First day", "lines": [
+      {"who": "Aida", "en": "Hello! My name is Aida.", "kk": "Сәлем! Менің атым Айда."},
+      {"who": "Tom", "en": "Hello, Aida. I am Tom.", "kk": "Сәлем, Айда. Мен — Томмын."},
+      {"who": "Aida", "en": "Sorry, again please?", "kk": "Кешіріңіз, тағы да айтыңызшы?"},
+      {"who": "Tom", "en": "I am Tom.", "kk": "Мен — Томмын."},
+      {"who": "Aida", "en": "Thank you, Tom!", "kk": "Рақмет, Том!"}
+    ]},
+    {"type": "tip", "text": "Please сөзі «өтінемін» дегенді білдіреді және өтініш сөйлемде қолданылады: «Help, please.» Қазақ тілінде «өтінемін» көбіне түсіп қалады, ал ағылшын тілінде сыпайы болу үшін please пен thank you-ді жиі айтқан дұрыс."}
+  ],
+  "vocab": [
+    ["yes", "иә", "/jes/"],
+    ["no", "жоқ", "/nəʊ/"],
+    ["please", "өтінемін", "/pliːz/"],
+    ["thank you", "рақмет", "/ˈθæŋk juː/"],
+    ["sorry", "кешіріңіз", "/ˈsɒr.i/"],
+    ["hello", "сәлем", "/həˈləʊ/"],
+    ["goodbye", "сау бол", "/ˌɡʊdˈbaɪ/"],
+    ["my name", "менің атым", "/maɪ neɪm/"],
+    ["I am", "мен — (мін/мын)", "/aɪ æm/"],
+    ["I like", "маған ұнайды", "/aɪ laɪk/"],
+    ["help", "көмек", "/help/"],
+    ["again", "тағы да", "/əˈɡen/"],
+    ["excuse me", "кешіріңіз (назар аудару)", "/ɪkˈskjuːs miː/"],
+    ["welcome", "қош келдіңіз", "/ˈwel.kəm/"],
+    ["good morning", "қайырлы таң", "/ˌɡʊd ˈmɔː.nɪŋ/"]
+  ],
+  "examples": [
+    ["Hello! My name is Dana.", "Сәлем! Менің атым Дана."],
+    ["Thank you, Ali.", "Рақмет, Әли."],
+    ["Sorry, I am late.", "Кешіріңіз, мен кешіктім."],
+    ["Help, please!", "Көмектесіңізші!"],
+    ["Yes, I like tea.", "Иә, маған шай ұнайды."],
+    ["Goodbye, see you!", "Сау бол, кездескенше!"]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "Ағылшынша «Рақмет» қалай айтылады?", "options": ["Sorry", "Thank you", "Goodbye", "Please"], "answer": 1, "why": "Thank you — «рақмет». Sorry — «кешіріңіз», goodbye — «сау бол», please — «өтінемін».", "topic": "Survival words"},
+    {"type": "choice", "skill": "reading", "q": "Ағылшынша «Менің атым Нұрлан» қалай болады?", "options": ["My name Nurlan.", "My name is Nurlan.", "Me name is Nurlan.", "I name is Nurlan."], "answer": 1, "why": "My name is … — дайын тіркес. Is сөзі түсіп қалмайды, ал me/I орнына my (менің) қолданылады.", "topic": "My name is"},
+    {"type": "choice", "skill": "reading", "q": "Біреуді итеріп алдың. Не айтасың?", "options": ["Welcome!", "Goodbye!", "Sorry!", "Yes!"], "answer": 2, "why": "Кешірім сұрағанда sorry айтылады. Welcome — қарсы алу, goodbye — қоштасу.", "topic": "Survival words"},
+    {"type": "choice", "skill": "reading", "q": "Why does Ali say “Again, please”?", "options": ["He wants to say goodbye.", "He did not hear the name.", "He likes the name.", "He wants help."], "answer": 1, "why": "Again, please — «тағы да айтыңызшы». Әли есімді естімеді, сондықтан қайталап айтуды сұрайды.", "topic": "Reading", "passage": "Ali: Hello! I am Ali.\nSara: Hello, Ali. My name is Sara.\nAli: Sorry? Again, please.\nSara: Sara. My name is Sara.\nAli: Thank you!"},
+    {"type": "fill", "skill": "writing", "before": "My ", "after": " is Dana.", "accepted": ["name"], "why": "My name is … — «менің атым …». Name — «есім, ат».", "topic": "My name is"},
+    {"type": "fill", "skill": "writing", "before": "I ", "after": " tea.", "accepted": ["like"], "why": "I like — «маған ұнайды». I like tea — «маған шай ұнайды».", "topic": "I like"},
+    {"type": "order", "skill": "writing", "sentence": "My name is Ali", "why": "Тәртібі: My name is + есім. Қазақшадағыдай сөз соңында емес, ағылшынша my name is — әрдайым басында.", "topic": "My name is"},
+    {"type": "listen", "skill": "listening", "text": "Thank you", "options": ["Thank you", "Think you", "Thank two", "Sink you"], "answer": 0, "why": "Thank you — «рақмет». th дыбысы тілдің ұшын тістің арасына қойып айтылады.", "topic": "Thank you"},
+    {"type": "listen", "skill": "listening", "text": "Help, please", "options": ["Hello, please", "Help, please", "Help, police", "Hold, please"], "answer": 1, "why": "Help — «көмек». Hello мен help ұқсас естіледі, бірақ мағынасы бөлек.", "topic": "Help"},
+    {"type": "speak", "skill": "speaking", "text": "Hello! My name is Aida.", "tr": "Сәлем! Менің атым Айда.", "topic": "Introduce yourself"},
+    {"type": "speak", "skill": "speaking", "text": "Sorry, again please.", "tr": "Кешіріңіз, тағы да айтыңызшы.", "topic": "Ask again"},
+    {"type": "write", "skill": "writing", "prompt": "Өзіңді таныстыр: ағылшынша «Сәлем! Менің атым …» деп жаз (өз атыңды қой).", "any": ["my name is", "i am", "i'm"], "model": "Hello! My name is Aida.", "why": "My name is … немесе I am … — өзіңді таныстырудың екі қарапайым жолы.", "topic": "My name is"}
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "a2-past-regular",
+  "title": "Past Simple: regular verbs",
+  "kk": "Past Simple: тұрақты етістіктер (-ed)",
+  "minutes": 40,
+  "skills": ["reading", "writing", "listening", "speaking"],
+  "intro": "Бүгін өткенде болған істерді -ed жұрнағымен айтуды үйренесің: «Кеше мен фильм көрдім, сосын үйді жинадым».",
+  "theory": [
+    {"type": "p", "text": "Past Simple — өткенде басталып, аяқталған іс туралы айтады. Тұрақты етістіктерде (regular verbs) бастауышқа қарамай, етістіктің соңына -ed қосылады: I worked, she worked, they worked. Бұл бөлімде болымды сөйлемдерді оқимыз."},
+    {"type": "rule", "title": "Негізгі ереже: + -ed", "text": "Көп етістікке -ed қосылады: ==work — worked==, ==watch — watched==, ==clean — cleaned==. Етістік -e-мен бітсе, тек -d қосылады: ==like — liked==, ==decide — decided==."},
+    {"type": "table", "head": ["Ереже", "Бастапқы форма", "Өткен шақ"], "rows": [["+ -ed", "play, visit, help", "played, visited, helped"], ["-e + -d", "like, live, decide", "liked, lived, decided"], ["консонант + y → -ied", "study, try", "studied, tried"], ["қысқа дауысты + дауыссыз → екі еселенеді", "stop, plan", "stopped, planned"]]},
+    {"type": "table", "head": ["-ed дыбысталуы", "Қашан?", "Мысал"], "rows": [["/t/", "p, k, ch, sh, s, f дыбыстарынан кейін", "worked, watched, helped"], ["/d/", "дауысты және дауысты дыбыстардан кейін", "called, cleaned, played"], ["/ɪd/", "t және d дыбыстарынан кейін", "visited, waited, decided"]]},
+    {"type": "rule", "title": "Уақыт көрсеткіштері", "text": "Өткен шақпен ==yesterday==, ==last night==, ==last weekend==, ==two days ago==, ==in 2022== сөздері жиі келеді: ==I visited my aunt last weekend.=="},
+    {"type": "cmp", "wrong": "Yesterday I watch a film.", "right": "Yesterday I watched a film.", "why": "Yesterday өткен шақты білдіреді, сондықтан етістікке -ed қосу керек. Қазақша «көрдім» дегендегі -ды жұрнағының орнына ағылшынша -ed тұрады."},
+    {"type": "cmp", "wrong": "She studyed English last year.", "right": "She studied English last year.", "why": "Етістік дауыссыз + y-мен бітсе, y түсіп, -ied қосылады: study — studied. Ал play — played (y алдында дауысты)."},
+    {"type": "dialog", "title": "A weekend story", "lines": [
+      {"who": "Dana", "en": "How was your weekend, Aida?", "kk": "Аида, демалыс күндерің қалай өтті?"},
+      {"who": "Aida", "en": "Great! On Saturday I cleaned the flat and cooked lunch.", "kk": "Керемет! Сенбіде үйді жинап, түскі ас әзірледім."},
+      {"who": "Dana", "en": "Did you stay at home all day?", "kk": "Күні бойы үйде болдың ба?"},
+      {"who": "Aida", "en": "No. In the afternoon I called my friend and we walked in the park.", "kk": "Жоқ. Түстен кейін құрбыма қоңырау шалып, саябақта серуендедік."},
+      {"who": "Dana", "en": "What about Sunday?", "kk": "Ал жексенбіде ше?"},
+      {"who": "Aida", "en": "I visited my grandmother. We talked a lot and listened to old songs.", "kk": "Әжеме бардым. Көп сөйлестік, ескі әндерді тыңдадық."},
+      {"who": "Dana", "en": "That sounds lovely. I just stayed at home and watched TV.", "kk": "Жақсы екен. Ал мен үйде отырып, теледидар көрдім."}
+    ]},
+    {"type": "tip", "text": "Қазақ тілінде өткен шақ әр етістікке қосылатын жұрнақпен жасалады: көрді, оқыды, жұмыс істеді. Ағылшынша да солай, тек жұрнақ біреу — -ed. Дұрыс айту маңызды: worked — /wɜːkt/, ал /wɜːked/ емес."}
+  ],
+  "vocab": [
+    ["visit — visited", "қонаққа бару", "/ˈvɪz.ɪt/"],
+    ["work — worked", "жұмыс істеу", "/wɜːk/"],
+    ["watch — watched", "қарау, көру", "/wɒtʃ/"],
+    ["cook — cooked", "тамақ әзірлеу", "/kʊk/"],
+    ["clean — cleaned", "тазалау, жинау", "/kliːn/"],
+    ["call — called", "қоңырау шалу", "/kɔːl/"],
+    ["help — helped", "көмектесу", "/help/"],
+    ["travel — travelled", "саяхаттау", "/ˈtræv.əl/"],
+    ["study — studied", "оқу, үйрену", "/ˈstʌd.i/"],
+    ["stay — stayed", "қалу, тұру", "/steɪ/"],
+    ["wait — waited", "күту", "/weɪt/"],
+    ["decide — decided", "шешім қабылдау", "/dɪˈsaɪd/"],
+    ["listen — listened", "тыңдау", "/ˈlɪs.ən/"],
+    ["talk — talked", "сөйлесу", "/tɔːk/"],
+    ["start — started", "бастау", "/stɑːt/"]
+  ],
+  "examples": [
+    ["I watched a film yesterday.", "Кеше мен фильм көрдім."],
+    ["She cleaned her room and cooked dinner.", "Ол бөлмесін жинап, кешкі ас әзірледі."],
+    ["We travelled to Astana last summer.", "Біз өткен жазда Астанаға саяхаттадық."],
+    ["He studied for three hours last night.", "Ол кеше түнде үш сағат оқыды."],
+    ["They waited for the bus for ten minutes.", "Олар автобусты он минут күтті."],
+    ["The film started at eight.", "Фильм сағат сегізде басталды."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "Yesterday I ___ TV for two hours.", "options": ["watch", "watched", "watching", "watches"], "answer": 1, "why": "Yesterday — өткен шақ, сондықтан watch + ed = watched.", "topic": "-ed"},
+    {"type": "choice", "skill": "reading", "q": "She ___ English at university last year.", "options": ["studyed", "studied", "studdied", "studys"], "answer": 1, "why": "Study дауыссыз + y-мен бітеді, сондықтан y түсіп, -ied қосылады: studied.", "topic": "Spelling"},
+    {"type": "choice", "skill": "reading", "q": "What did Aida do on Sunday?", "passage": "Last weekend, Aida stayed at home. On Saturday she cleaned her room and cooked lunch for her family. In the afternoon she called her grandmother and talked to her for an hour. On Sunday she visited her friend Dana, and they listened to music.", "options": ["She visited her friend Dana", "She cleaned her room", "She called her grandmother", "She cooked lunch"], "answer": 0, "why": "Жексенбі туралы сөйлем: «On Sunday she visited her friend Dana». Қалған әрекеттер сенбіде болды.", "topic": "Reading"},
+    {"type": "choice", "skill": "reading", "q": "How do we say -ed in \"decided\"?", "options": ["/t/", "/d/", "/ɪd/", "We don't say it"], "answer": 2, "why": "Етістік d дыбысымен бітсе (decide → decided), -ed /ɪd/ болып айтылады: /dɪˈsaɪ.dɪd/. Visited, waited, started да солай.", "topic": "Pronunciation"},
+    {"type": "fill", "skill": "writing", "before": "He ", "after": " the car at the red light.", "accepted": ["stopped"], "why": "Stop — қысқа дауысты + дауыссыз, сондықтан p екі еселенеді: stopped.", "topic": "Spelling"},
+    {"type": "fill", "skill": "writing", "before": "We ", "after": " in a small hotel last summer.", "accepted": ["stayed"], "why": "Stay y алдында дауысты бар, сондықтан тек -ed қосамыз: stayed.", "topic": "Spelling"},
+    {"type": "order", "skill": "writing", "sentence": "She cooked dinner for her family", "why": "Сөз реті: She (бастауыш) + cooked (етістік) + dinner (толықтауыш) + for her family.", "topic": "Word order"},
+    {"type": "listen", "skill": "listening", "text": "They watched a film yesterday", "options": ["They watched a film yesterday", "They watch a film every day", "They washed the car yesterday", "They wanted a film yesterday"], "answer": 0, "why": "Watched /wɒtʃt/ — «көрді». Washed (жуды) және wanted (қалады) сөздерімен шатастырма.", "topic": "-ed"},
+    {"type": "listen", "skill": "listening", "text": "We waited for the bus", "options": ["We wait for the bus", "We wanted the bus", "We waited for the bus", "We waited for the boss"], "answer": 2, "why": "Waited — /ˈweɪ.tɪd/, соңында /ɪd/ естіледі. Bus мен boss айырмашылығына да назар аудар.", "topic": "-ed"},
+    {"type": "speak", "skill": "speaking", "text": "Yesterday I cleaned my room and called my friend.", "tr": "Кеше мен бөлмемді жинап, құрбыма қоңырау шалдым.", "topic": "Shadowing"},
+    {"type": "speak", "skill": "speaking", "text": "Last weekend we visited my grandmother.", "tr": "Өткен демалыс күндері біз әжеме бардық.", "topic": "Shadowing"},
+    {"type": "write", "skill": "writing", "prompt": "Өткен демалыс күндері не істегеніңді 3-4 сөйлеммен жаз. Тұрақты етістіктерді қолдан (watched, cleaned, visited…).", "any": ["ed"], "model": "Last weekend I stayed at home. I cleaned my room and cooked dinner. In the evening I watched a film and called my friend.", "why": "Өткен істерді -ed жұрнағы бар етістіктермен айтамыз: stayed, cleaned, cooked, watched, called.", "topic": "Weekend story"}
+  ]
+}

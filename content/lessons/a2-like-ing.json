@@ -1,0 +1,67 @@
+{
+  "id": "a2-like-ing",
+  "title": "Like + -ing, hobbies",
+  "kk": "Like / love / hate + -ing: хобби",
+  "minutes": 40,
+  "skills": ["listening", "speaking", "reading", "writing"],
+  "intro": "Бүгін like, love, enjoy, hate, don't mind сөздерінен кейін етістікті -ing түрінде қолдануды және бос уақыттағы хоббиің туралы айтуды үйренесің: «Маған жүзу ұнайды».",
+  "theory": [
+    {"type": "p", "text": "Қазақша «Маған футбол ойнау ұнайды» дейміз. Ағылшынша бұл ойды жеткізу үшін like, love, enjoy, hate сияқты етістіктерден кейін келесі етістікті -ing түрінде қоямыз: I like playing football."},
+    {"type": "rule", "title": "Формула: like/love/enjoy/hate + етістік-ing", "text": "==I like swimming.== ==She loves painting.== ==We enjoy hiking.== ==He hates getting up early.== ==They don't mind waiting.== (don't mind — «қарсы емеспін, маған бәрібір»). Болымсыз және сұрақ do/does арқылы жасалады: ==Do you like cooking?=="},
+    {"type": "table", "head": ["Етістік", "Мағынасы", "Мысал"], "rows": [["love / enjoy", "өте ұнайды, ұнатады", "I love reading. I enjoy cooking."], ["like", "ұнайды", "She likes taking photos."], ["don't mind", "қарсы емеспін", "I don't mind walking to work."], ["don't like", "ұнатпаймын", "He doesn't like running."], ["hate", "жек көремін, тіпті ұнамайды", "I hate waiting for the bus."], ["prefer", "артық көремін", "I prefer swimming to running."]]},
+    {"type": "rule", "title": "-ing емлесі және prefer", "text": "Емле ережесі бұрынғыдай: ==make — making==, ==run — running==, ==swim — swimming==. Екі нәрсені салыстырғанда prefer ... to ... қолданылады: ==I prefer tea to coffee.== ==She prefers walking to driving.=="},
+    {"type": "rule", "title": "like және would like — бірдей емес", "text": "==I like tea.== — жалпы ұнатамын. ==I'd like some tea.== — қазір қалаймын (сыпайы тілек). Бұл туралы келесі сабақтарда толығырақ айтамыз, әзірге айырмасын есте сақта."},
+    {"type": "cmp", "wrong": "I like swim in the river.", "right": "I like swimming in the river.", "why": "Қазақ тілінде «жүзу» деген бір сөз, ал ағылшынша like-тан кейінгі етістік -ing алады. Етістікті түбір күйінде қалдыруға болмайды."},
+    {"type": "cmp", "wrong": "I am like playing chess.", "right": "I like playing chess.", "why": "like — өзі негізгі етістік, оның алдына am/is/are қоюдың қажеті жоқ. Present Continuous-пен шатастырма."},
+    {"type": "dialog", "title": "Free time", "lines": [
+      {"who": "Aida", "en": "Ali, what do you do in your free time?", "kk": "Әли, бос уақытыңда не істейсің?"},
+      {"who": "Ali", "en": "I love playing chess. I play with my father every evening.", "kk": "Мен шахмат ойнауды жақсы көремін. Күн сайын кешке әкеммен ойнаймын."},
+      {"who": "Aida", "en": "Really? I don't like sitting at home. I prefer being outside.", "kk": "Шынымен бе? Мен үйде отырғанды ұнатпаймын. Далада жүргенді артық көремін."},
+      {"who": "Ali", "en": "Do you enjoy hiking?", "kk": "Тауға шығуды ұнатасың ба?"},
+      {"who": "Aida", "en": "Yes, I do! We often go hiking near Almaty at the weekend.", "kk": "Иә! Демалыс күндері біз жиі Алматы маңындағы тауға шығамыз."},
+      {"who": "Ali", "en": "That sounds great. I don't mind walking, but I hate climbing.", "kk": "Керемет естіледі. Мен жаяу жүруге қарсы емеспін, бірақ жартасқа өрмелеуді жек көремін."},
+      {"who": "Aida", "en": "Don't worry. We only walk and take photos.", "kk": "Уайымдама. Біз тек жүреміз және сурет түсіреміз."},
+      {"who": "Ali", "en": "OK! Then I'd like to come with you next time.", "kk": "Жақсы! Онда келесі жолы сенімен бірге барғым келеді."}
+    ]},
+    {"type": "tip", "text": "Қазақ тілінде етістіктің «-у/-ғанды» түрі бар, сондықтан ағылшынша like + етістік дегенде түбір етістікті қоя саламыз: ==I like swim== деп. Әрқашан like/love/enjoy/hate-тен кейін ==-ing== қой."}
+  ],
+  "vocab": [
+    ["hobby", "хобби, әуестік", "/ˈhɒb.i/"],
+    ["free time", "бос уақыт", ""],
+    ["hiking", "тауға/серуенге шығу", "/ˈhaɪ.kɪŋ/"],
+    ["swimming", "жүзу", "/ˈswɪm.ɪŋ/"],
+    ["painting", "сурет салу, бояу", "/ˈpeɪn.tɪŋ/"],
+    ["photography", "фотография", "/fəˈtɒɡ.rə.fi/"],
+    ["gardening", "бақша өсіру", "/ˈɡɑː.dən.ɪŋ/"],
+    ["chess", "шахмат", "/tʃes/"],
+    ["gym", "спортзал", "/dʒɪm/"],
+    ["collect", "жинау (коллекция)", "/kəˈlekt/"],
+    ["cooking", "тамақ әзірлеу", "/ˈkʊk.ɪŋ/"],
+    ["enjoy", "ұнату, рахаттану", "/ɪnˈdʒɔɪ/"],
+    ["hate", "жек көру", "/heɪt/"],
+    ["prefer", "артық көру", "/prɪˈfɜː(r)/"],
+    ["don't mind", "қарсы емеспін", ""]
+  ],
+  "examples": [
+    ["My sister loves painting mountains and rivers.", "Қарындасым таулар мен өзендердің суретін салуды жақсы көреді."],
+    ["I don't like running, but I enjoy swimming.", "Мен жүгіргенді ұнатпаймын, бірақ жүзуді ұнатамын."],
+    ["Does your brother like collecting stamps?", "Ағаңа маркалар жинау ұнай ма?"],
+    ["We hate waiting for the bus in winter.", "Біз қыста автобус күтуді жек көреміз."],
+    ["I prefer reading books to watching TV.", "Мен теледидар көргеннен гөрі кітап оқығанды артық көремін."],
+    ["She doesn't mind cooking for the whole family.", "Оған бүкіл отбасына тамақ әзірлеу ауыр емес."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "Dana enjoys ___ photos of mountains.", "options": ["taking", "take", "to taking", "takes"], "answer": 0, "why": "enjoy-дан кейін етістік -ing түрінде келеді: enjoys taking.", "topic": "enjoy + -ing"},
+    {"type": "choice", "skill": "reading", "q": "I don't mind ___ early at the weekend.", "options": ["get up", "getting up", "gets up", "got up"], "answer": 1, "why": "don't mind-тан кейін де -ing қолданылады: getting up.", "topic": "don't mind + -ing"},
+    {"type": "choice", "skill": "reading", "q": "Which sentence is correct?", "options": ["I like play chess.", "I like playing chess.", "I am like playing chess.", "I like playing of chess."], "answer": 1, "why": "like + етістік-ing. Алдында am қоймаймыз және of қосылмайды.", "topic": "Қате іздеу"},
+    {"type": "choice", "skill": "reading", "q": "What does Aida hate?", "options": ["Painting", "Hiking", "Getting up early", "Reading"], "answer": 2, "why": "Мәтінде: she hates getting up early. Painting мен hiking оған ұнайды.", "topic": "Оқу", "passage": "Aida loves painting and she enjoys hiking with her friends in the mountains near Almaty. She doesn't like running, and she hates getting up early. At the weekend she prefers staying at home with a good book."},
+    {"type": "fill", "skill": "writing", "before": "My brother loves ", "after": " (cook) for the family.", "accepted": ["cooking"], "why": "love-тан кейін етістік -ing алады: cook — cooking.", "topic": "love + -ing"},
+    {"type": "fill", "skill": "writing", "before": "Nurlan hates ", "after": " (swim) in cold water.", "accepted": ["swimming"], "why": "swim — қысқа дауысты + m, сондықтан m екі еселенеді: swimming.", "topic": "Емле"},
+    {"type": "order", "skill": "writing", "sentence": "She prefers walking to driving", "why": "prefer + -ing + to + -ing: екі әрекетті салыстыру.", "topic": "prefer"},
+    {"type": "listen", "skill": "listening", "text": "I enjoy collecting old coins", "options": ["I enjoy collecting old coins", "I enjoy collecting old clothes", "I enjoyed collecting old coins", "I enjoy correcting old coins"], "answer": 0, "why": "Дұрыс жауап: collecting old coins — ескі монеталар жинау. Coins пен clothes дыбысталуы басқа, мұқият тыңда.", "topic": "Тыңдау"},
+    {"type": "listen", "skill": "listening", "text": "He doesn't like getting up early", "options": ["He doesn't like getting up early", "He doesn't like getting up late", "She doesn't like getting up early", "He doesn't mind getting up early"], "answer": 0, "why": "doesn't like — ұнатпайды, early — ерте. Басқа нұсқаларда late, She немесе mind бар.", "topic": "Тыңдау"},
+    {"type": "speak", "skill": "speaking", "text": "I love playing football with my friends.", "tr": "Мен достарыммен футбол ойнауды жақсы көремін.", "topic": "Хобби"},
+    {"type": "speak", "skill": "speaking", "text": "What do you like doing in your free time?", "tr": "Бос уақытыңда не істегенді ұнатасың?", "topic": "Сұрақ қою"},
+    {"type": "write", "skill": "writing", "prompt": "Қазақша тапсырма: өз хоббиің туралы 2-3 сөйлем жаз. like/love/enjoy/hate/prefer + -ing қолдан.", "any": ["like ", "love ", "enjoy", "hate ", "prefer", "don't mind"], "model": "I love reading and I enjoy cooking. I don't like running. I hate getting up early.", "why": "like/love/enjoy/hate/prefer-ден кейін етістік -ing түрінде келуі керек.", "topic": "Жазу"}
+  ]
+}

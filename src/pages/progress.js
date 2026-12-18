@@ -43,7 +43,7 @@ export const progress = {
         <section class="card">
           <div class="card-head"><h3>Жалпы прогресс</h3></div>
           <div class="overall">${ring(s.overallPct, { size: 140, stroke: 13, sub: 'барлық сабақ' })}
-            <div class="lv-list">${['A0', 'A1'].map((lv) => `<div class="lv-row"><div class="row-between"><b>${lv} деңгейі</b><span class="muted small">${s.byLevel[lv].done}/${s.byLevel[lv].total}</span></div>${bar(s.byLevel[lv].pct)}</div>`)}</div></div>
+            <div class="lv-list">${['A0', 'A1', 'A2'].map((lv) => `<div class="lv-row"><div class="row-between"><b>${lv} деңгейі</b><span class="muted small">${s.byLevel[lv].done}/${s.byLevel[lv].total}</span></div>${bar(s.byLevel[lv].pct)}</div>`)}</div></div>
         </section>
         <section class="card">
           <div class="card-head"><h3>Төрт тілдік дағды</h3></div>

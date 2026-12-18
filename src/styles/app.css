@@ -427,3 +427,21 @@ mark.ins { background: #bfe8d3; color: #0c6b3d; border-radius: 4px; padding: 0 3
   .ai-fab.dragging { cursor: grabbing; transform: scale(1.08); }
   .top-brand b { font-size: 16px; }
 }
+
+/* theory: correct/wrong model + dialog */
+.cmp { display: grid; gap: 6px; margin: 10px 0; }
+.cmp > div { display: flex; gap: 10px; align-items: center; padding: 10px 14px; border-radius: 12px; font-weight: 600; }
+.cmp-no { background: #fdecec; color: #a31d1d; text-decoration: line-through; text-decoration-color: #e08a8a; }
+.cmp-yes { background: #e8f7ee; color: #14683a; }
+.dlg { background: var(--surface-2, #f4f6fb); border-radius: 14px; padding: 14px 16px; margin: 10px 0; display: grid; gap: 8px; }
+.dlg h4 { margin: 0 0 2px; }
+.dlg-line { display: flex; gap: 10px; align-items: flex-start; }
+.dlg-line span.muted { display: block; }
+
+.goal-card { margin-top: 18px; padding: 14px 16px; border-radius: 14px; display: grid; gap: 6px; border: 1px solid; }
+.goal-card p { margin: 0; }
+.goal-card.green { background: #e8f7ee; border-color: #9bd8b3; }
+.goal-card.amber { background: #fff4de; border-color: #f0c978; }
+.goal-card.red { background: #fdecec; border-color: #eaa0a0; }
+.goal-strip { display: flex; gap: 14px; align-items: center; justify-content: space-between; padding: 14px 18px; margin-bottom: 16px; flex-wrap: wrap; }
+.goal-strip p { margin: 4px 0 0; max-width: 760px; }

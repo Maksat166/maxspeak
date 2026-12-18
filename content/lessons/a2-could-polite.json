@@ -1,0 +1,354 @@
+{
+ "id": "a2-could-polite",
+ "title": "Could / couldn't and polite requests",
+ "kk": "Could / Couldn't: өткен қабілет және сыпайы өтініш",
+ "minutes": 40,
+ "skills": [
+  "reading",
+  "listening",
+  "speaking",
+  "writing"
+ ],
+ "intro": "Бүгін could арқылы өткендегі қабілетті айтуды және қонақүйде, дүкенде сыпайы өтініш жасауды үйренесің.",
+ "theory": [
+  {
+   "type": "p",
+   "text": "Could-тың екі басты қызметі бар. Біріншісі — өткен шақтағы қабілет: «Бала кезімде жүзе алатынмын». Екіншісі — сыпайы өтініш: «Маған суды бере аласыз ба?». Екеуінде де could-тан кейін етістіктің бастапқы формасы келеді."
+  },
+  {
+   "type": "rule",
+   "title": "Өткендегі қабілет",
+   "text": "Can-ның өткен шағы — could, болымсызы — couldn't: ==I could swim when I was five.== ==She couldn't read at four.== Барлық жақта форма бір, -ed не did керек емес."
+  },
+  {
+   "type": "rule",
+   "title": "Could you…? / Could I…?",
+   "text": "Біреуден бірдеңе істеуін өтінсең: ==Could you open the window, please?== Өзің бірдеңе сұрасаң: ==Could I have a towel, please?== Could — can-нан сыпайырақ, қонақүйде, дүкенде және бейтаныс адамға өте жарайды."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Өтініш",
+    "Жақсы жауап",
+    "Бас тарту"
+   ],
+   "rows": [
+    [
+     "Could you help me?",
+     "Of course. / Sure. / No problem.",
+     "Sorry, I'm busy."
+    ],
+    [
+     "Could I sit here?",
+     "Yes, please do. / Certainly.",
+     "Sorry, it's taken."
+    ],
+    [
+     "Would you mind closing the door?",
+     "Not at all. / No, of course not.",
+     "Sorry, I'm afraid I can't."
+    ]
+   ]
+  },
+  {
+   "type": "rule",
+   "title": "Sorry to bother you / Would you mind…?",
+   "text": "Бейтаныс адамға: ==Excuse me, sorry to bother you…== Өте сыпайы өтініш: ==Would you mind opening the window?== — «Терезені ашсаңыз, қарсы болмас па едіңіз?». Would you mind-тан кейін етістік + -ing келеді. Жауап «Not at all» болса — «Әрине, ештеңе емес»."
+  },
+  {
+   "type": "cmp",
+   "wrong": "I can swim when I was five.",
+   "right": "I could swim when I was five.",
+   "why": "Сөйлем өткен шақта (when I was five), сондықтан can емес, could керек."
+  },
+  {
+   "type": "cmp",
+   "wrong": "Give me the key.",
+   "right": "Could I have the key, please?",
+   "why": "Ағылшын тілінде бұйрық райы өте дөрекі естіледі. Өтінішті Could I / Could you + please арқылы айт."
+  },
+  {
+   "type": "dialog",
+   "title": "At the hotel",
+   "lines": [
+    {
+     "who": "Receptionist",
+     "en": "Good evening. How can I help you?",
+     "kk": "Қайырлы кеш. Сізге қалай көмектесе аламын?"
+    },
+    {
+     "who": "Anna",
+     "en": "Hello. I have a reservation. My name is Anna Brown.",
+     "kk": "Сәлеметсіз бе. Менің брондауым бар. Менің атым Анна Браун."
+    },
+    {
+     "who": "Receptionist",
+     "en": "Yes, a single room for two nights. Here is your key. It's room 305.",
+     "kk": "Иә, екі түнге бір кісілік бөлме. Міне кілтіңіз. Бұл — 305-бөлме."
+    },
+    {
+     "who": "Anna",
+     "en": "Thank you. Could I have an extra pillow, please?",
+     "kk": "Рақмет. Қосымша жастық ала аламын ба?"
+    },
+    {
+     "who": "Receptionist",
+     "en": "Certainly. I'll send one to your room.",
+     "kk": "Әрине. Бөлмеңізге жіберемін."
+    },
+    {
+     "who": "Anna",
+     "en": "And could you give me a wake-up call at half past six?",
+     "kk": "Және мені алтыны жарымда оятып қоя аласыз ба?"
+    },
+    {
+     "who": "Receptionist",
+     "en": "No problem.",
+     "kk": "Ешқандай проблема жоқ."
+    },
+    {
+     "who": "Anna",
+     "en": "Thank you very much.",
+     "kk": "Көп рахмет."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "towel",
+   "орамал, сүлгі",
+   "/ˈtaʊəl/"
+  ],
+  [
+   "key",
+   "кілт",
+   "/kiː/"
+  ],
+  [
+   "room service",
+   "бөлмеге қызмет көрсету",
+   "/ˈruːm ˌsɜːvɪs/"
+  ],
+  [
+   "wake-up call",
+   "ояту қоңырауы",
+   "/ˈweɪk ʌp kɔːl/"
+  ],
+  [
+   "pillow",
+   "жастық",
+   "/ˈpɪləʊ/"
+  ],
+  [
+   "reception",
+   "қабылдау бөлімі",
+   "/rɪˈsepʃən/"
+  ],
+  [
+   "check in",
+   "тіркелу",
+   "/tʃek ɪn/"
+  ],
+  [
+   "borrow",
+   "қарызға алу",
+   "/ˈbɒrəʊ/"
+  ],
+  [
+   "pass",
+   "ұсыну, беру",
+   "/pɑːs/"
+  ],
+  [
+   "repeat",
+   "қайталау",
+   "/rɪˈpiːt/"
+  ],
+  [
+   "Sorry to bother you",
+   "мазаңызды алғаным үшін кешіріңіз",
+   ""
+  ],
+  [
+   "Would you mind…?",
+   "қарсы болмас па едіңіз…?",
+   ""
+  ],
+  [
+   "Of course",
+   "әрине",
+   ""
+  ]
+ ],
+ "examples": [
+  [
+   "I could ride a bike when I was six.",
+   "Алты жасымда велосипед тебе алатынмын."
+  ],
+  [
+   "He couldn't speak English last year.",
+   "Былтыр ол ағылшынша сөйлей алмайтын."
+  ],
+  [
+   "Could you repeat that, please?",
+   "Мұны қайталай аласыз ба?"
+  ],
+  [
+   "Could I borrow your pen?",
+   "Қаламыңызды қарызға алсам бола ма?"
+  ],
+  [
+   "Would you mind opening the window?",
+   "Терезені ашып жібермес пе едіңіз?"
+  ],
+  [
+   "Excuse me, could you pass the salt?",
+   "Кешіріңіз, тұзды бере аласыз ба?"
+  ]
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Last year I ___ speak English, but now I can speak it a little.",
+   "options": [
+    "couldn't",
+    "can't",
+    "don't could",
+    "couldn't to"
+   ],
+   "answer": 0,
+   "why": "Өткен жылы — өткен шақ, сондықтан couldn't. Could-тан кейін to жоқ.",
+   "topic": "Could"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "You are at a hotel. Which request is polite?",
+   "options": [
+    "Give me a towel.",
+    "Could I have a towel, please?",
+    "I want a towel.",
+    "Towel!"
+   ],
+   "answer": 1,
+   "why": "Could I have… please — сыпайы өтініш. Қалғандары бұйрық сияқты дөрекі.",
+   "topic": "Сыпайы өтініш"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "___ you mind opening the window?",
+   "options": [
+    "Would",
+    "Must",
+    "Should",
+    "Are"
+   ],
+   "answer": 0,
+   "why": "Сыпайы өтініш: Would you mind + -ing?",
+   "topic": "Would you mind"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "What couldn't Nurlan do when he was five?",
+   "options": [
+    "Swim",
+    "Ride a bike",
+    "Read",
+    "Run"
+   ],
+   "answer": 2,
+   "why": "Мәтінде: He couldn't read.",
+   "topic": "Оқу",
+   "passage": "When Nurlan was five, he could swim and ride a bike. He couldn't read. Now he is ten and he can read English books."
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "I ",
+   "after": " play the piano when I was ten. Now I can't.",
+   "accepted": [
+    "could"
+   ],
+   "why": "Ол кезде ойнай алатын болған — өткен шақ: could.",
+   "topic": "Could"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "Excuse me, ",
+   "after": " you help me, please?",
+   "accepted": [
+    "could",
+    "can",
+    "would"
+   ],
+   "why": "Сыпайы өтініш Could you…? арқылы айтылады. Can және would да жарайды, бірақ could — ең жиі.",
+   "topic": "Өтініш"
+  },
+  {
+   "type": "order",
+   "skill": "writing",
+   "sentence": "Could you open the window",
+   "why": "Сұрақта could подлежащеден бұрын тұрады: Could + you + етістік.",
+   "topic": "Сөйлем құрау"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "Could I have a towel, please?",
+   "options": [
+    "Could I have a towel, please?",
+    "Could you give a towel, please?",
+    "Could I have two towels, please?",
+    "Could he have a towel, please?"
+   ],
+   "answer": 0,
+   "why": "Айтылғаны — Could I have a towel, please?",
+   "topic": "Тыңдау"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sorry to bother you",
+   "options": [
+    "Sorry to bother you",
+    "Sorry for bother you",
+    "Sorry to brother you",
+    "Sorry, I bother you"
+   ],
+   "answer": 0,
+   "why": "Дұрыс тіркес — Sorry to bother you (мазаңызды алғаным үшін кешіріңіз).",
+   "topic": "Тыңдау"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "Could you repeat that, please?",
+   "tr": "Мұны қайталай аласыз ба?",
+   "topic": "Өтініш"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "Sorry to bother you, but could I borrow your pen?",
+   "tr": "Мазаңызды алғаным үшін кешіріңіз, қаламыңызды қарызға ала аламын ба?",
+   "topic": "Сыпайы сөйлеу"
+  },
+  {
+   "type": "write",
+   "skill": "writing",
+   "prompt": "Қонақүй қабылдау бөліміне 2 сыпайы өтініш жаз (мысалы, орамал, жастық, ояту қоңырауы).",
+   "any": [
+    "could",
+    "would you mind"
+   ],
+   "model": "Could I have a towel, please? Could you wake me up at seven?",
+   "why": "Өтінішті Could I… немесе Could you… please түрінде жаз.",
+   "topic": "Жазу"
+  }
+ ]
+}

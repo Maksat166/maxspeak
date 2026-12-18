@@ -7,7 +7,7 @@ import { LESSONS, MODULES, LEVEL_INFO, SKILLS } from '../data/curriculum.js';
 import { logoFull } from '../components/widgets.js';
 
 const FAQ = [
-  ['MaxSpeak кімдерге арналған?', 'Ағылшын тілін нөлден бастағысы келетін адамдарға. Алғашқы нұсқада A0 және A1 деңгейлері бар: алфавиттен бастап күнделікті өмірдегі қарапайым сөйлесуге дейін.'],
+  ['MaxSpeak кімдерге арналған?', 'Ағылшын тілін нөлден бастағысы келетін адамдарға. Алғашқы нұсқада A0, A1 және A2 деңгейлері бар: алфавиттен бастап күнделікті өмірдегі қарапайым сөйлесуге дейін.'],
   ['AI мұғалім не істейді?', 'Тақырыпты қазақ тілінде түсіндіреді, ағылшынша практика жасатады, жауаптағы қателерді табып, себебін айтады және қосымша жаттығу ұсынады.'],
   ['Күніне қанша уақыт қажет?', 'Күніне 10–60 минут. Бастапқы баптауда өзіңе ыңғайлы уақытты таңдайсың, AI соған сай жоспар құрады.'],
   ['Төрт дағды қалай жаттықтырылады?', 'Әр сабақта Reading, Listening, Speaking және Writing бойынша тапсырмалар бар. Жауаптар автоматты тексеріліп, қателер прогресте сақталады.'],
@@ -63,7 +63,7 @@ export const landing = {
             <p class="lead">Қазақша түсіндірме, жеке оқу жоспары және төрт тілдік дағды бойынша жаттығулар. Әр қадамыңды AI бақылап, қателеріңді талдап, келесі сабақты ұсынады.</p>
             <div class="hero-cta">${cta}</div>
             <ul class="hero-points">
-              <li>${icon('check', 16)}A0–A1 деңгейлері</li><li>${icon('check', 16)}Reading · Listening · Speaking · Writing</li><li>${icon('check', 16)}Қазақша түсіндіру</li>
+              <li>${icon('check', 16)}A0 → A1 → A2 деңгейлері</li><li>${icon('check', 16)}Reading · Listening · Speaking · Writing</li><li>${icon('check', 16)}Қазақша түсіндіру</li>
             </ul>
           </div>
           <div class="hero-visual" aria-hidden="true">
@@ -95,7 +95,7 @@ export const landing = {
 
       <section class="sec alt" id="features">
         <div class="wrap">
-          <div class="sec-head"><span class="eyebrow soft">Мүмкіндіктер</span><h2>Нөлден A1 деңгейіне дейін қажеттінің бәрі</h2></div>
+          <div class="sec-head"><span class="eyebrow soft">Мүмкіндіктер</span><h2>Нөлден A2 деңгейіне дейін қажеттінің бәрі</h2></div>
           <div class="feat-grid">${FEATURES.map((f) => `<article class="feat"><div class="feat-ic">${icon(f[0], 22)}</div><h3>${f[1]}</h3><p>${f[2]}</p></article>`)}</div>
         </div>
       </section>
@@ -128,9 +128,9 @@ export const landing = {
 
       <section class="sec" id="courses">
         <div class="wrap">
-          <div class="sec-head"><span class="eyebrow soft">Курстар</span><h2>A0 және A1 деңгейлері</h2></div>
+          <div class="sec-head"><span class="eyebrow soft">Курстар</span><h2>A0, A1 және A2 деңгейлері</h2></div>
           <div class="course-grid">
-            ${['A0', 'A1'].map((lv) => {
+            ${['A0', 'A1', 'A2'].map((lv) => {
               const ls = LESSONS.filter((l) => l.level === lv);
               return `<article class="course-card"><div class="cc-top"><span class="badge blue">${lv}</span><span class="muted small">${ls.length} сабақ · ${ls.reduce((a, l) => a + l.minutes, 0)} мин</span></div>
                 <h3>${LEVEL_INFO[lv].title}</h3><p class="muted">${LEVEL_INFO[lv].text}</p>

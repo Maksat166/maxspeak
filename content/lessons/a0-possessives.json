@@ -1,0 +1,388 @@
+{
+ "id": "a0-possessives",
+ "title": "Possessive adjectives",
+ "kk": "Иелік сын есімдер: my, your, his, her…",
+ "minutes": 20,
+ "skills": [
+  "reading",
+  "listening",
+  "speaking",
+  "writing"
+ ],
+ "intro": "Бүгін «менің, сенің, оның, біздің» дегенді ағылшынша айтуды үйренесің: my, your, his, her, our, their және Aida's bag.",
+ "theory": [
+  {
+   "type": "p",
+   "text": "Қазақ тілінде иелік жалғау арқылы беріледі: ==кітабым== (менің кітабым), ==кітабың==. Ағылшын тілінде жалғау жоқ: зат есімнің алдына бөлек сөз қойылады: ==my book==, ==your book==. Бұл сөз әрдайым зат есімнің алдында тұрады."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Есімдік",
+    "Иелік сөз",
+    "Мысал"
+   ],
+   "rows": [
+    [
+     "I",
+     "my",
+     "my bag — менің сөмкем"
+    ],
+    [
+     "you",
+     "your",
+     "your phone — сенің телефоның"
+    ],
+    [
+     "he",
+     "his",
+     "his brother — оның (ер адамның) ағасы"
+    ],
+    [
+     "she",
+     "her",
+     "her sister — оның (әйел адамның) қарындасы"
+    ],
+    [
+     "it",
+     "its",
+     "its name — оның (заттың/жануардың) аты"
+    ],
+    [
+     "we",
+     "our",
+     "our family — біздің отбасымыз"
+    ],
+    [
+     "they",
+     "their",
+     "their house — олардың үйі"
+    ]
+   ]
+  },
+  {
+   "type": "rule",
+   "title": "his пен her",
+   "text": "Қазақшада «оның» — біреу ғана (ол — ер де, әйел де). Ағылшынша иесіне қарап таңдаймыз: ер адам болса ==his==, әйел болса ==her==. Aida — әйел, сондықтан ==her bag==. Ali — ер, сондықтан ==his bag==."
+  },
+  {
+   "type": "rule",
+   "title": "Aida's bag — иесінің аты + 's",
+   "text": "Біреудің заты туралы айтқанда есімге ==’s== қосамыз: ==Aida's bag== (Айданың сөмкесі), ==Ali's phone== (Әлидің телефоны). Бұл қазақтың ілік септігіне (-ның/-нің) ұқсас."
+  },
+  {
+   "type": "rule",
+   "title": "Whose …? — кімдікі?",
+   "text": "==Whose bag is this?== — «Бұл кімнің сөмкесі?» Жауабы: ==It's Aida's bag.== немесе ==It's her bag.=="
+  },
+  {
+   "type": "cmp",
+   "wrong": "He is Ali. Her bag is red.",
+   "right": "He is Ali. His bag is red.",
+   "why": "Иесі — ер адам (Ali), сондықтан his. Қазақшада «оның» екеуіне бірдей, ал ағылшынша his / her ажыратылады."
+  },
+  {
+   "type": "cmp",
+   "wrong": "I am Aida. I love the my mother.",
+   "right": "I am Aida. I love my mother.",
+   "why": "my, your, his, her сөздерінің алдына the немесе a қойылмайды. Қазақшада артикль жоқ, бірақ бұл қате жиі кездеседі."
+  },
+  {
+   "type": "dialog",
+   "title": "A family photo",
+   "lines": [
+    {
+     "who": "Aida",
+     "en": "Look! This is my family.",
+     "kk": "Қара! Бұл менің отбасым."
+    },
+    {
+     "who": "Tom",
+     "en": "Who is this man?",
+     "kk": "Бұл кім, мына ер адам?"
+    },
+    {
+     "who": "Aida",
+     "en": "He is my father. His name is Nurlan.",
+     "kk": "Ол — менің әкем. Оның аты — Нұрлан."
+    },
+    {
+     "who": "Tom",
+     "en": "And this woman?",
+     "kk": "Ал мына әйел ше?"
+    },
+    {
+     "who": "Aida",
+     "en": "She is my mother. Her name is Dana.",
+     "kk": "Ол — менің анам. Оның аты — Дана."
+    },
+    {
+     "who": "Tom",
+     "en": "Is this your brother?",
+     "kk": "Бұл сенің ағаң ба?"
+    },
+    {
+     "who": "Aida",
+     "en": "Yes, he is. His name is Ali.",
+     "kk": "Иә. Оның аты — Әли."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "his / her таңдағанда зат иесіне қара, заттың өзіне емес. Ali's sister — ==his sister==, Aida's brother — ==her brother==. Көпше затпен де өзгермейді: ==her books==, ==his friends==."
+  }
+ ],
+ "vocab": [
+  [
+   "sister",
+   "қарындас / әпке",
+   "/ˈsɪs.tə/"
+  ],
+  [
+   "brother",
+   "аға / іні",
+   "/ˈbrʌð.ə/"
+  ],
+  [
+   "grandmother",
+   "әже",
+   "/ˈɡræn.mʌð.ə/"
+  ],
+  [
+   "grandfather",
+   "ата",
+   "/ˈɡræn.fɑː.ðə/"
+  ],
+  [
+   "uncle",
+   "нағашы / ағай",
+   "/ˈʌŋ.kəl/"
+  ],
+  [
+   "aunt",
+   "апай / тәте",
+   "/ɑːnt/"
+  ],
+  [
+   "cousin",
+   "немере ағайын",
+   "/ˈkʌz.ən/"
+  ],
+  [
+   "wife",
+   "әйел (жұбай)",
+   "/waɪf/"
+  ],
+  [
+   "husband",
+   "күйеу, ер (жұбай)",
+   "/ˈhʌz.bənd/"
+  ],
+  [
+   "son",
+   "ұл",
+   "/sʌn/"
+  ],
+  [
+   "daughter",
+   "қыз (бала)",
+   "/ˈdɔː.tə/"
+  ],
+  [
+   "wallet",
+   "әмиян",
+   "/ˈwɒl.ɪt/"
+  ],
+  [
+   "phone",
+   "телефон",
+   "/fəʊn/"
+  ],
+  [
+   "photo",
+   "сурет",
+   "/ˈfəʊ.təʊ/"
+  ],
+  [
+   "family",
+   "отбасы",
+   "/ˈfæm.əl.i/"
+  ]
+ ],
+ "examples": [
+  [
+   "My sister is a student.",
+   "Менің қарындасым — студент."
+  ],
+  [
+   "Your phone is on the table.",
+   "Сенің телефоның үстелдің үстінде."
+  ],
+  [
+   "His uncle is a doctor.",
+   "Оның ағайы — дәрігер."
+  ],
+  [
+   "Her grandmother is in Astana.",
+   "Оның әжесі Астанада."
+  ],
+  [
+   "This is our house, and that is their house.",
+   "Бұл — біздің үй, ал анау — олардың үйі."
+  ],
+  [
+   "Whose wallet is this? It's Ali's.",
+   "Бұл кімнің әмияны? Әлидікі."
+  ]
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "I am Aida. ___ name is Aida.",
+   "options": [
+    "My",
+    "Me",
+    "I",
+    "Mine"
+   ],
+   "answer": 0,
+   "why": "Зат есімнің алдында иелік сөз my тұрады. Me мен I — иелік сөз емес.",
+   "topic": "my / your"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "This is Ali. ___ brother is a driver.",
+   "options": [
+    "Her",
+    "His",
+    "Their",
+    "Our"
+   ],
+   "answer": 1,
+   "why": "Ali — ер адам, сондықтан his. Her — әйел адамға қатысты.",
+   "topic": "his / her"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Dana is a teacher. ___ students are here.",
+   "options": [
+    "His",
+    "Its",
+    "Her",
+    "She"
+   ],
+   "answer": 2,
+   "why": "Dana — әйел, сондықтан her students. She — иелік сөз емес, ол бастауыш.",
+   "topic": "his / her"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "passage": "This is Sara. Her father is Tom. Tom is a doctor. His wife is Anna. Anna is a teacher. Their daughter is Sara.",
+   "q": "Who is Sara's mother?",
+   "options": [
+    "Dana",
+    "Anna",
+    "Aida",
+    "Tom"
+   ],
+   "answer": 1,
+   "why": "Мәтінде: «His wife is Anna» — Томның әйелі Анна, ал Сараның әкесі — Том. Демек Сараның анасы — Анна.",
+   "topic": "Reading"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "We are students. ",
+   "after": " teacher is Mr Brown.",
+   "accepted": [
+    "our"
+   ],
+   "why": "We-нің иелік түрі — our (біздің мұғалім).",
+   "topic": "our / their"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "This is Aida. This is ",
+   "after": " bag.",
+   "accepted": [
+    "her",
+    "aida's"
+   ],
+   "why": "Aida — әйел, сондықтан her bag. Aida's bag деп те айтуға болады.",
+   "topic": "Aida's"
+  },
+  {
+   "type": "order",
+   "skill": "writing",
+   "sentence": "Whose bag is this",
+   "why": "Сұрақ сөзі Whose бірінші, содан кейін зат есім: Whose bag is this?",
+   "topic": "Whose"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "His name is Ali",
+   "options": [
+    "His name is Ali",
+    "Her name is Ali",
+    "His name is Alia",
+    "This name is Ali"
+   ],
+   "answer": 0,
+   "why": "Естіген сөйлемде his (ер адам) айтылды: His name is Ali.",
+   "topic": "his / her"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "Their house is big",
+   "options": [
+    "There house is big",
+    "Their house is big",
+    "Her house is big",
+    "Our house is big"
+   ],
+   "answer": 1,
+   "why": "Their (олардың) және there бірдей айтылады, бірақ иелік мағынасында their жазылады.",
+   "topic": "their"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "This is my family.",
+   "tr": "Бұл менің отбасым.",
+   "topic": "Family"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "Her name is Dana.",
+   "tr": "Оның аты — Дана.",
+   "topic": "his / her"
+  },
+  {
+   "type": "write",
+   "skill": "writing",
+   "prompt": "Отбасың туралы ағылшынша 2 сөйлем жаз. my / his / her қолдан. Мысалы: анаң туралы.",
+   "any": [
+    "my mother",
+    "my father",
+    "my sister",
+    "my brother",
+    "her name",
+    "his name",
+    "my mum",
+    "my family"
+   ],
+   "model": "My mother is a teacher. Her name is Dana.",
+   "why": "Бірінші сөйлемде my, ал басқа адамның атын айтқанда his немесе her қолданамыз.",
+   "topic": "My family"
+  }
+ ]
+}

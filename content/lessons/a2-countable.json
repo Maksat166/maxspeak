@@ -1,0 +1,66 @@
+{
+  "id": "a2-countable",
+  "title": "Countable / uncountable, much / many",
+  "kk": "Саналатын / саналмайтын, much / many / a lot of",
+  "minutes": 40,
+  "skills": ["listening", "speaking", "reading", "writing"],
+  "intro": "Бүгін саналатын және саналмайтын зат есімдерді айыруды, сондай-ақ much, many, a lot of, a few, a little сөздерін дұрыс қолдануды үйренесің.",
+  "theory": [
+    {"type": "table", "head": ["Түрі", "Мағынасы", "Мысал"], "rows": [["Countable (саналатын)", "санауға болады: a/an, -s", "an apple, two apples, a book, five books"], ["Uncountable (саналмайтын)", "санауға болмайды: -s жоқ, a/an жоқ", "water, rice, bread, milk, sugar, money, time"]]},
+    {"type": "rule", "title": "much, many, a lot of", "text": "==many== + саналатын көпше: ==many apples==. ==much== + саналмайтын: ==much milk==. Болымды сөйлемде көбіне ==a lot of== қолданамыз (екі түрімен де): ==I eat a lot of fruit.== Болымсыз және сұрақта much/many жиі: ==I don't have much time.== ==Do you eat many sweets?=="},
+    {"type": "rule", "title": "a few, a little, some, any, how much/how many", "text": "==a few== + саналатын көпше: ==a few eggs==. ==a little== + саналмайтын: ==a little sugar==. ==some== — болымды сөйлемде, ==any== — болымсыз және сұрақта: ==I have some tea. I don't have any coffee. Do we have any bread?== Сұрақ: ==How many eggs?== ==How much rice?=="},
+    {"type": "table", "head": ["Сыйымдылық / өлшем", "Мысал"], "rows": [["a bottle of", "a bottle of water, a bottle of milk"], ["a packet of", "a packet of rice, a packet of tea"], ["a kilo of", "a kilo of potatoes, a kilo of meat"], ["a slice of", "a slice of bread, a slice of cheese"], ["a glass of", "a glass of juice"], ["a loaf of", "a loaf of bread"]]},
+    {"type": "cmp", "wrong": "I don't have many money.", "right": "I don't have much money.", "why": "money — саналмайтын зат есім, сондықтан many емес, much қолданылады. Қазақша «ақша көп» дейміз, ал ағылшынша ақша санауға келмейді."},
+    {"type": "cmp", "wrong": "I drink a lot of waters every day.", "right": "I drink a lot of water every day.", "why": "water — саналмайтын зат есім, оған -s қосылмайды. Қазақшада да «су» көпше болмайды."},
+    {"type": "dialog", "title": "Planning dinner", "lines": [
+      {"who": "Aida", "en": "What are we cooking tonight? I want something healthy.", "kk": "Бүгін кешке не пісіреміз? Мен пайдалы бір нәрсе қалаймын."},
+      {"who": "Ali", "en": "How about chicken with vegetables? Do we have any carrots?", "kk": "Тауық еті мен көкөніс қалай? Сәбіз бар ма?"},
+      {"who": "Aida", "en": "We have a few carrots, but we don't have any onions.", "kk": "Бірнеше сәбіз бар, бірақ пияз жоқ."},
+      {"who": "Ali", "en": "OK. How much rice do we have?", "kk": "Жақсы. Күріш қанша бар?"},
+      {"who": "Aida", "en": "Only a little. We need a packet of rice and a kilo of potatoes.", "kk": "Аздап қана. Бір қап күріш пен бір келі картоп керек."},
+      {"who": "Ali", "en": "Let's not buy too many sweets. We eat a lot of sugar!", "kk": "Тым көп тәтті алмайық. Біз өте көп қант жейміз!"},
+      {"who": "Aida", "en": "You're right. I'll buy some fruit and a bottle of water.", "kk": "Дұрыс айтасың. Мен жеміс және бір бөтелке су аламын."},
+      {"who": "Ali", "en": "Great. I'll make the list.", "kk": "Тамаша. Тізімді мен жасаймын."}
+    ]},
+    {"type": "tip", "text": "Қазақша «нан», «су», «ақша» сөздерін санауға болмайды деп ойламаймыз, ал ағылшынша bread, water, money, information, advice — саналмайтын. Сондықтан ==two breads==, ==a money== деген дұрыс емес: ==two slices of bread==, ==some money== деп айт."}
+  ],
+  "vocab": [
+    ["countable", "саналатын", "/ˈkaʊn.tə.bəl/"],
+    ["uncountable", "саналмайтын", ""],
+    ["bottle", "бөтелке", "/ˈbɒt.əl/"],
+    ["packet", "бумалы қап, қорап", "/ˈpæk.ɪt/"],
+    ["kilo", "келі (килограмм)", "/ˈkiː.ləʊ/"],
+    ["slice", "тілім", "/slaɪs/"],
+    ["loaf", "бір нан (дөңгелек, батон)", "/ləʊf/"],
+    ["glass", "стақан", "/ɡlɑːs/"],
+    ["rice", "күріш", "/raɪs/"],
+    ["sugar", "қант", "/ˈʃʊɡ.ər/"],
+    ["vegetables", "көкөністер", "/ˈvedʒ.tə.bəlz/"],
+    ["fruit", "жеміс", "/fruːt/"],
+    ["cheese", "ірімшік, сыр", "/tʃiːz/"],
+    ["healthy", "пайдалы, сау", "/ˈhel.θi/"],
+    ["a lot of", "көп", ""]
+  ],
+  "examples": [
+    ["How many eggs do we need for the cake?", "Тортқа бізге неше жұмыртқа керек?"],
+    ["There isn't much milk in the fridge.", "Тоңазытқышта сүт көп емес."],
+    ["She drinks a lot of green tea.", "Ол көп жасыл шай ішеді."],
+    ["I'll buy a kilo of apples and a loaf of bread.", "Мен бір келі алма және бір нан аламын."],
+    ["Do you have any sugar? Just a little, please.", "Қантың бар ма? Аздап қана, өтінемін."],
+    ["We have a few tomatoes, but no cucumbers.", "Бізде бірнеше қызанақ бар, бірақ қияр жоқ."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "How ___ bread do we need?", "options": ["much", "many", "few", "a"], "answer": 0, "why": "bread — саналмайтын зат есім, сондықтан How much.", "topic": "much / many"},
+    {"type": "choice", "skill": "reading", "q": "There aren't ___ chairs in the kitchen.", "options": ["much", "many", "little", "a lot"], "answer": 1, "why": "chairs — саналатын көпше, болымсыз сөйлем: many. a lot болса, of қажет.", "topic": "much / many"},
+    {"type": "choice", "skill": "reading", "q": "Dana drinks a ___ of milk every morning.", "options": ["glass", "slice", "kilo", "piece"], "answer": 0, "why": "Сүт сұйықтық, оны стақанмен өлшейміз: a glass of milk.", "topic": "Өлшем сөздері"},
+    {"type": "choice", "skill": "reading", "q": "Which sentence is true?", "options": ["They eat a lot of meat.", "They drink a lot of coffee.", "They eat a lot of vegetables.", "They buy many kilos of bananas."], "answer": 2, "why": "Мәтінде: we eat a lot of vegetables. Ет көп жемейді, кофе көп ішпейді, банан аз.", "topic": "Оқу", "passage": "In our family we eat a lot of vegetables and we don't eat much meat. My mother buys a kilo of apples and a few bananas every week. We drink a lot of tea, but we don't drink much coffee."},
+    {"type": "fill", "skill": "writing", "before": "How ", "after": " eggs do you need for the cake?", "accepted": ["many"], "why": "eggs — саналатын көпше, сондықтан How many.", "topic": "How many"},
+    {"type": "fill", "skill": "writing", "before": "Is there ", "after": " milk in the fridge?", "accepted": ["any"], "why": "Сұрақта some емес, any қолданылады.", "topic": "some / any"},
+    {"type": "order", "skill": "writing", "sentence": "How much sugar do you want", "why": "How much + саналмайтын зат есім + do you want: сұрақ құрылымы.", "topic": "Сұрақ"},
+    {"type": "listen", "skill": "listening", "text": "We need a kilo of potatoes", "options": ["We need a kilo of potatoes", "We need a packet of potatoes", "We need a kilo of tomatoes", "We need two kilos of potatoes"], "answer": 0, "why": "a kilo of potatoes — бір келі картоп. Potatoes мен tomatoes дыбысталуы ұқсас, мұқият тыңда.", "topic": "Тыңдау"},
+    {"type": "listen", "skill": "listening", "text": "There are only a few eggs", "options": ["There are only a few eggs", "There are only a little eggs", "There aren't any eggs", "There are a lot of eggs"], "answer": 0, "why": "a few + eggs (саналатын көпше). A little eggs деп айтуға болмайды.", "topic": "Тыңдау"},
+    {"type": "speak", "skill": "speaking", "text": "How much water do you drink every day?", "tr": "Күніне қанша су ішесің?", "topic": "How much"},
+    {"type": "speak", "skill": "speaking", "text": "I eat a lot of vegetables but not much meat.", "tr": "Мен көп көкөніс жеймін, бірақ ет көп жемеймін.", "topic": "a lot of / much"},
+    {"type": "write", "skill": "writing", "prompt": "Қазақша тапсырма: тоңазытқышта не бар екенін 2-3 сөйлемге жаз. much, many, a lot of, a few, a little, some, any сөздерінің кемінде біреуін қолдан.", "any": ["a lot of", "much", "many", "a few", "a little", "some", "any"], "model": "We have a lot of vegetables. We have a few eggs, but we don't have much milk.", "why": "Саналатын зат есіммен many/a few, саналмайтынмен much/a little қолданылады.", "topic": "Жазу"}
+  ]
+}

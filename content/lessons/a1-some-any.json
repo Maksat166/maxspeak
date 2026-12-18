@@ -1,0 +1,354 @@
+{
+  "id": "a1-some-any",
+  "title": "Some / Any",
+  "kk": "Some / Any: бар-жоқтық",
+  "minutes": 35,
+  "skills": [
+    "reading",
+    "writing",
+    "listening",
+    "speaking"
+  ],
+  "intro": "Бүгін нәрсенің бар-жоғын айтуды үйренесің: There is some milk. There isn't any bread. Do you have any eggs?",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Some және any — «біраз, бірнеше» дегенді білдіреді. Нақты санын айтпағанда қолданамыз. Олар көбіне тағам, сусын, дүкен тақырыбында кездеседі."
+    },
+    {
+      "type": "rule",
+      "title": "Some — болымды сөйлемде",
+      "text": "Бірдеңе бар болса: ==There is some milk.== ==We have some eggs.== ==I want some water.=="
+    },
+    {
+      "type": "rule",
+      "title": "Any — болымсыз сөйлемде және сұрақта",
+      "text": "Болымсыз: ==There isn't any bread.== ==I don't have any eggs.== Сұрақ: ==Do you have any rice?== ==Is there any milk?=="
+    },
+    {
+      "type": "table",
+      "head": [
+        "Түрі",
+        "Мысал",
+        "Қазақша"
+      ],
+      "rows": [
+        [
+          "a / an + бірлік зат",
+          "a banana, an egg",
+          "бір банан, бір жұмыртқа"
+        ],
+        [
+          "some + көпше зат",
+          "some eggs, some apples",
+          "бірнеше жұмыртқа, алма"
+        ],
+        [
+          "some + санауға келмейтін зат",
+          "some milk, some rice",
+          "біраз сүт, күріш"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Санауға болатын зат (apple, egg) a/an алады және көпше түрде болады. Санауға келмейтін зат (milk, water, rice, bread) a/an алмайды, көпше жалғауы да болмайды: some milk, not a milk."
+    },
+    {
+      "type": "cmp",
+      "wrong": "There isn't some bread.",
+      "right": "There isn't any bread.",
+      "why": "Болымсыз сөйлемде some емес, any қолданылады."
+    },
+    {
+      "type": "cmp",
+      "wrong": "I want a milk.",
+      "right": "I want some milk.",
+      "why": "Milk — санауға келмейтін зат, сондықтан a алмайды. Some milk деп айтамыз."
+    },
+    {
+      "type": "dialog",
+      "title": "In the kitchen",
+      "lines": [
+        {
+          "who": "Ali",
+          "en": "Do we have any milk?",
+          "kk": "Бізде сүт бар ма?"
+        },
+        {
+          "who": "Aida",
+          "en": "Yes, there is some milk.",
+          "kk": "Иә, біраз сүт бар."
+        },
+        {
+          "who": "Ali",
+          "en": "Do we have any eggs?",
+          "kk": "Жұмыртқа бар ма?"
+        },
+        {
+          "who": "Aida",
+          "en": "No, we don't have any eggs.",
+          "kk": "Жоқ, жұмыртқа жоқ."
+        },
+        {
+          "who": "Ali",
+          "en": "OK. I want some rice.",
+          "kk": "Жақсы. Мен күріш алғым келеді."
+        },
+        {
+          "who": "Aida",
+          "en": "We have some rice. Look!",
+          "kk": "Күріш бар. Қара!"
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Қазақ тілінде «бар / жоқ» деп айтамыз, ал ағылшынша some/any таңдау керек. Қарапайым ереже: бар болса — some, жоқ болса немесе сұрасаң — any. Ұсыныс пен өтініште some қалады: Can I have some water?"
+    }
+  ],
+  "vocab": [
+    [
+      "milk",
+      "сүт",
+      "/mɪlk/"
+    ],
+    [
+      "water",
+      "су",
+      "/ˈwɔː.tər/"
+    ],
+    [
+      "bread",
+      "нан",
+      "/bred/"
+    ],
+    [
+      "rice",
+      "күріш",
+      "/raɪs/"
+    ],
+    [
+      "egg",
+      "жұмыртқа",
+      "/eɡ/"
+    ],
+    [
+      "apple",
+      "алма",
+      "/ˈæp.əl/"
+    ],
+    [
+      "banana",
+      "банан",
+      "/bəˈnɑː.nə/"
+    ],
+    [
+      "cheese",
+      "ірімшік",
+      "/tʃiːz/"
+    ],
+    [
+      "juice",
+      "шырын",
+      "/dʒuːs/"
+    ],
+    [
+      "tea",
+      "шай",
+      "/tiː/"
+    ],
+    [
+      "sugar",
+      "қант",
+      "/ˈʃʊɡ.ər/"
+    ],
+    [
+      "fridge",
+      "тоңазытқыш",
+      "/frɪdʒ/"
+    ],
+    [
+      "shopping list",
+      "сатып алатын тізім",
+      ""
+    ],
+    [
+      "shop",
+      "дүкен",
+      "/ʃɒp/"
+    ],
+    [
+      "kitchen",
+      "ас үй",
+      "/ˈkɪtʃ.ɪn/"
+    ]
+  ],
+  "examples": [
+    [
+      "There is some milk in the fridge.",
+      "Тоңазытқышта біраз сүт бар."
+    ],
+    [
+      "There aren't any apples.",
+      "Алма жоқ."
+    ],
+    [
+      "Do you have any bread?",
+      "Сізде нан бар ма?"
+    ],
+    [
+      "I want some tea, please.",
+      "Мен шай ішкім келеді."
+    ],
+    [
+      "We don't have any sugar.",
+      "Бізде қант жоқ."
+    ],
+    [
+      "I have an egg and some rice.",
+      "Менде бір жұмыртқа және біраз күріш бар."
+    ]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "There is ___ milk in the fridge.",
+      "options": [
+        "some",
+        "any",
+        "an",
+        "many"
+      ],
+      "answer": 0,
+      "why": "Болымды сөйлемде some қолданылады.",
+      "topic": "Some"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "We don't have ___ rice.",
+      "options": [
+        "some",
+        "a",
+        "any",
+        "an"
+      ],
+      "answer": 2,
+      "why": "Болымсыз сөйлемде any қолданылады.",
+      "topic": "Any"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Do you have ___ eggs?",
+      "options": [
+        "some",
+        "any",
+        "an",
+        "a"
+      ],
+      "answer": 1,
+      "why": "Сұрақта any қолданылады: Do you have any eggs?",
+      "topic": "Any"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Is there any bread in Sara's kitchen?",
+      "passage": "Sara is in her kitchen. There is some milk and there are some apples. There isn't any bread. She writes a shopping list: bread and eggs.",
+      "options": [
+        "Yes, there is some.",
+        "No, there isn't any.",
+        "Yes, there are some.",
+        "No, there are some."
+      ],
+      "answer": 1,
+      "why": "Мәтінде: There isn't any bread — нан жоқ.",
+      "topic": "Reading"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "There is ",
+      "after": " tea in the kitchen.",
+      "accepted": [
+        "some"
+      ],
+      "why": "Болымды сөйлем: some tea.",
+      "topic": "Some"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "There aren't ",
+      "after": " bananas in the shop.",
+      "accepted": [
+        "any"
+      ],
+      "why": "Болымсыз сөйлемде any қолданылады.",
+      "topic": "Any"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "Do you have any juice",
+      "why": "Сұрақ: Do + you + have + any + зат.",
+      "topic": "Word order"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "There isn't any bread",
+      "options": [
+        "There isn't any bread",
+        "There is some bread",
+        "There aren't any bread",
+        "There isn't an bread"
+      ],
+      "answer": 0,
+      "why": "Дұрыс жауап: There isn't any bread — нан жоқ.",
+      "topic": "Listening"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "Do you have any eggs",
+      "options": [
+        "Do you have any eggs",
+        "Do you have some eggs",
+        "Do you have an egg",
+        "Does you have any eggs"
+      ],
+      "answer": 0,
+      "why": "Сұрақта any қолданылады: Do you have any eggs?",
+      "topic": "Listening"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "There is some milk in the fridge.",
+      "tr": "Тоңазытқышта біраз сүт бар.",
+      "topic": "Shadowing"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "We don't have any eggs.",
+      "tr": "Бізде жұмыртқа жоқ.",
+      "topic": "Shadowing"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Ас үйіңде не бар екенін ағылшынша жаз. some қолданып бір сөйлем жаз.",
+      "any": [
+        "some"
+      ],
+      "model": "There is some milk and some bread.",
+      "why": "Болымды сөйлемде some қолданылады: There is some milk.",
+      "topic": "Some"
+    }
+  ]
+}

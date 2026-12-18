@@ -1,0 +1,367 @@
+{
+  "id": "a2-ps-vs-pc",
+  "title": "Present Simple vs Continuous",
+  "kk": "Present Simple және Continuous айырмашылығы",
+  "minutes": 40,
+  "skills": [
+    "reading",
+    "writing",
+    "listening",
+    "speaking"
+  ],
+  "intro": "Бүгін әдеттегі істі (Present Simple) мен дәл қазір болып жатқан істі (Present Continuous) ажыратуды үйренесің.",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Қазақ тілінде «Ол кофе ішеді» және «Ол кофе ішіп жатыр» деп ажыратамыз. Ағылшынша да солай: біріншісі — әдет, екіншісі — қазір болып жатқан іс."
+    },
+    {
+      "type": "rule",
+      "title": "Present Simple — әдет пен тұрақты жағдай",
+      "text": "Үнемі қайталанатын іс немесе тұрақты факт: ==I usually drink tea in the morning.== ==She lives in Almaty.== Белгі сөздер: ==always, usually, often, sometimes, never, every day, on Mondays==."
+    },
+    {
+      "type": "rule",
+      "title": "Present Continuous — қазір және уақытша",
+      "text": "Қазір болып жатқан немесе уақытша іс: ==I'm drinking coffee now.== ==He's staying with us this week.== Белгі сөздер: ==now, at the moment, today, this week, these days==."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Present Simple",
+        "Present Continuous"
+      ],
+      "rows": [
+        [
+          "I wear a uniform at work.",
+          "I'm wearing jeans today."
+        ],
+        [
+          "It often rains in spring.",
+          "It's raining now."
+        ],
+        [
+          "They play chess every Sunday.",
+          "They're playing chess at the moment."
+        ],
+        [
+          "Aida works in a bank.",
+          "Aida is working from home this week."
+        ]
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Күй етістіктері (state verbs)",
+      "text": "like, love, know, want, need, understand, have (иелену) сөздері көбіне -ing түрінде қолданылмайды: ==I know the answer.== ==She wants some water.== ==We need a new phone.=="
+    },
+    {
+      "type": "cmp",
+      "wrong": "I am wanting a cup of tea.",
+      "right": "I want a cup of tea.",
+      "why": "want — күй етістігі. Қазақша «қазір қалап жатырмын» деп айтпаймыз, ағылшынша да want, know, like сөздеріне -ing жалғанбайды."
+    },
+    {
+      "type": "cmp",
+      "wrong": "Look! It rains.",
+      "right": "Look! It is raining.",
+      "why": "Look! — дәл қазір көріп тұрған іс, сондықтан Present Continuous керек. Қазақшада екі жағдайда да «жауады» деп айтуға болатындықтан, қателесу оңай."
+    },
+    {
+      "type": "dialog",
+      "title": "At the park",
+      "lines": [
+        {
+          "who": "Tom",
+          "en": "Hi, Anna! Do you often come here?",
+          "kk": "Сәлем, Анна! Сен бұл жерге жиі келесің бе?"
+        },
+        {
+          "who": "Anna",
+          "en": "Yes, I run here every morning before work.",
+          "kk": "Иә, мен жұмыстан бұрын осында күнде таңертең жүгіремін."
+        },
+        {
+          "who": "Tom",
+          "en": "But you aren't wearing sports clothes today.",
+          "kk": "Бірақ бүгін сенің үстіңде спорт киімі жоқ."
+        },
+        {
+          "who": "Anna",
+          "en": "I know. I'm only walking today. My leg hurts.",
+          "kk": "Білемін. Бүгін жай ғана серуендеп жүрмін. Аяғым ауырып тұр."
+        },
+        {
+          "who": "Tom",
+          "en": "I'm sorry. What are you doing this weekend?",
+          "kk": "Қынжылдым. Осы демалыста не істейсің?"
+        },
+        {
+          "who": "Anna",
+          "en": "I'm visiting my parents in Shymkent. They live there.",
+          "kk": "Шымкентте ата-анама барамын. Олар сонда тұрады."
+        },
+        {
+          "who": "Tom",
+          "en": "Nice! Do you like the city?",
+          "kk": "Тамаша! Қала ұнай ма?"
+        },
+        {
+          "who": "Anna",
+          "en": "I love it. The weather is always warm there.",
+          "kk": "Өте ұнайды. Онда ауа райы әрдайым жылы."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Сұрақ қойғанда екі шақтың көмекші сөзі әртүрлі: ==Do you work?== (жалпы) және ==Are you working?== (қазір). Қай сөз белгісі тұрғанын (usually немесе now) алдымен тексер."
+    }
+  ],
+  "vocab": [
+    [
+      "wear",
+      "киіп жүру",
+      "/weə(r)/"
+    ],
+    [
+      "jacket",
+      "күртеше",
+      "/ˈdʒæk.ɪt/"
+    ],
+    [
+      "umbrella",
+      "қолшатыр",
+      "/ʌmˈbrel.ə/"
+    ],
+    [
+      "sunny",
+      "күн ашық",
+      "/ˈsʌn.i/"
+    ],
+    [
+      "cloudy",
+      "бұлтты",
+      "/ˈklaʊ.di/"
+    ],
+    [
+      "windy",
+      "желді",
+      "/ˈwɪn.di/"
+    ],
+    [
+      "hobby",
+      "хобби",
+      "/ˈhɒb.i/"
+    ],
+    [
+      "usually",
+      "әдетте",
+      "/ˈjuː.ʒu.ə.li/"
+    ],
+    [
+      "temporary",
+      "уақытша",
+      "/ˈtem.pər.ər.i/"
+    ],
+    [
+      "permanent",
+      "тұрақты",
+      "/ˈpɜː.mə.nənt/"
+    ],
+    [
+      "this week",
+      "осы аптада",
+      ""
+    ],
+    [
+      "these days",
+      "қазір, осы күндері",
+      ""
+    ],
+    [
+      "every day",
+      "күн сайын",
+      ""
+    ],
+    [
+      "at the moment",
+      "қазіргі сәтте",
+      ""
+    ]
+  ],
+  "examples": [
+    [
+      "I usually wear a suit, but today I'm wearing jeans.",
+      "Мен әдетте костюм киемін, бірақ бүгін джинсы киіп жүрмін."
+    ],
+    [
+      "It never snows here, but it's snowing in Astana today.",
+      "Бұл жерде қар жаумайды, бірақ бүгін Астанада қар жауып тұр."
+    ],
+    [
+      "He plays tennis on Saturdays.",
+      "Ол сенбі сайын теннис ойнайды."
+    ],
+    [
+      "We're staying at a hotel this week.",
+      "Біз осы аптада қонақүйде тұрып жатырмыз."
+    ],
+    [
+      "Do you know her name?",
+      "Оның атын білесің бе?"
+    ],
+    [
+      "She doesn't like coffee, so she's drinking tea.",
+      "Оған кофе ұнамайды, сондықтан ол шай ішіп отыр."
+    ]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "passage": "Ali usually wears a light jacket, but today he is wearing a warm coat. It is very cold in Astana this week.",
+      "q": "Why is Ali wearing a coat today?",
+      "options": [
+        "Because he always wears a coat.",
+        "Because it is very cold today.",
+        "Because he lives in Almaty.",
+        "Because he works in a shop."
+      ],
+      "answer": 1,
+      "why": "Мәтінде: «It is very cold in Astana this week» — бүгін қатты суық. Әдетте ол жеңіл күртке киеді, ал бүгін жылы пальто киіп жүр.",
+      "topic": "Оқу"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Listen! Someone ___ at the door.",
+      "options": [
+        "knocks",
+        "knock",
+        "is knocking",
+        "are knocking"
+      ],
+      "answer": 2,
+      "why": "Listen! дәл қазір болып жатқан істі көрсетеді, сондықтан is knocking.",
+      "topic": "Present Continuous"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Which sentence is correct?",
+      "options": [
+        "I am knowing him very well.",
+        "I know him very well.",
+        "I'm know him very well.",
+        "I knowing him very well."
+      ],
+      "answer": 1,
+      "why": "know — күй етістігі, ол -ing түрінде қолданылмайды.",
+      "topic": "State verbs"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "She usually ___ coffee, but today she ___ tea.",
+      "options": [
+        "drinks / drinks",
+        "is drinking / drinks",
+        "drinks / is drinking",
+        "drink / is drinking"
+      ],
+      "answer": 2,
+      "why": "usually — әдет (drinks), today — уақытша өзгеріс (is drinking).",
+      "topic": "Салыстыру"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "Be quiet! The children ",
+      "after": " (sleep).",
+      "accepted": [
+        "are sleeping"
+      ],
+      "why": "Қазір болып жатқан іс.",
+      "topic": "Present Continuous"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "I ",
+      "after": " a new laptop. The old one is slow. (need)",
+      "accepted": [
+        "need"
+      ],
+      "why": "need — күй етістігі, Present Simple қолданылады.",
+      "topic": "State verbs"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "He doesn't usually wear a tie",
+      "why": "Present Simple болымсыз: doesn't + етістік. usually doesn't пен wear арасында келеді.",
+      "topic": "Сөз тәртібі"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "It is raining at the moment",
+      "options": [
+        "It is raining at the moment",
+        "It rains at the moment",
+        "It is raining in the morning",
+        "It was raining at the moment"
+      ],
+      "answer": 0,
+      "why": "at the moment — Present Continuous белгісі: is raining.",
+      "topic": "Тыңдау"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "She works in a bank",
+      "options": [
+        "She is working in a bank",
+        "She works in a bank",
+        "She worked in a bank",
+        "She walks to the bank"
+      ],
+      "answer": 1,
+      "why": "Дұрыс жауапта works — Present Simple, 3-жақтағы -s естіледі.",
+      "topic": "Тыңдау"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I usually walk to work, but today I'm taking a taxi.",
+      "tr": "Мен әдетте жұмысқа жаяу барамын, бірақ бүгін такси алып барамын.",
+      "topic": "Әдет және қазір"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ali works in a shop, but he isn't working today.",
+      "tr": "Әли дүкенде жұмыс істейді, бірақ бүгін жұмыс істемей отыр.",
+      "topic": "Әдет және қазір"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Қазақша тапсырма: әдетте не істейтініңді және бүгін немесе осы аптада не істеп жүргеніңді 2 сөйлемен жаз.",
+      "any": [
+        "usually",
+        "always",
+        "every",
+        "often",
+        "i'm ",
+        "i am ",
+        "today",
+        "this week"
+      ],
+      "model": "I usually get up at seven, but today I'm staying in bed.",
+      "why": "Бір сөйлемде Present Simple (usually), екіншісінде Present Continuous (today) тұруы керек.",
+      "topic": "Жазу"
+    }
+  ]
+}

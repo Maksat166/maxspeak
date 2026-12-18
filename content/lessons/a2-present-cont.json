@@ -1,0 +1,373 @@
+{
+  "id": "a2-present-cont",
+  "title": "Present Continuous",
+  "kk": "Present Continuous: қазір болып жатқан іс",
+  "minutes": 40,
+  "skills": [
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "intro": "Бүгін қазір, дәл осы сәтте болып жатқан істі am/is/are + -ing арқылы айтуды үйренесің: «Мен қазір кітап оқып отырмын».",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Present Continuous — сөйлеп тұрған сәтте болып жатқан іс-әрекетті білдіреді. Қазақша «-ып отыр, -ып жатыр, -ып тұр» деген құрылымдарға сәйкес келеді: She is cooking — Ол ас әзірлеп жатыр."
+    },
+    {
+      "type": "rule",
+      "title": "Жасалу формуласы",
+      "text": "Бастауыш + am/is/are + етістік-ing: ==I am working==, ==He is reading==, ==They are playing==. Қысқартылған түрі: I'm, he's, she's, we're, they're."
+    },
+    {
+      "type": "rule",
+      "title": "-ing жалғауының емлесі",
+      "text": "Көбіне жай ғана -ing қосылады: ==play — playing==. Қосымша ереже: -e түсіп қалады: ==make — making, write — writing==. Қысқа дауысты + дауыссызбен біткен сөзде дауыссыз екі еселенеді: ==run — running, sit — sitting, swim — swimming==."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Түрі",
+        "Мысал",
+        "Қысқа жауап"
+      ],
+      "rows": [
+        [
+          "Болымды",
+          "She is sleeping.",
+          "—"
+        ],
+        [
+          "Болымсыз",
+          "She isn't sleeping.",
+          "—"
+        ],
+        [
+          "Сұрақ",
+          "Is she sleeping?",
+          "Yes, she is. / No, she isn't."
+        ],
+        [
+          "Wh- сұрақ",
+          "What are you doing?",
+          "I'm cooking."
+        ]
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Уақыт көрсеткіштері",
+      "text": "==now, right now, at the moment, today, these days== сөздері Present Continuous-пен жиі келеді. Мысалы: ==I'm studying English at the moment.=="
+    },
+    {
+      "type": "cmp",
+      "wrong": "She cooking dinner now.",
+      "right": "She is cooking dinner now.",
+      "why": "Қазақ тілінде «жатыр» көмекші етістігі бар, ал ағылшынша am/is/are тастап кетуге болмайды: -ing-тің алдында міндетті түрде to be тұруы керек."
+    },
+    {
+      "type": "cmp",
+      "wrong": "He is runing in the park.",
+      "right": "He is running in the park.",
+      "why": "run сөзі қысқа дауысты + дауыссызбен бітеді, сондықтан соңғы n екі еселенеді: running."
+    },
+    {
+      "type": "dialog",
+      "title": "A phone call",
+      "lines": [
+        {
+          "who": "Aida",
+          "en": "Hi, Ali! What are you doing?",
+          "kk": "Сәлем, Әли! Не істеп жатырсың?"
+        },
+        {
+          "who": "Ali",
+          "en": "I'm watching a film at home. What about you?",
+          "kk": "Үйде фильм көріп жатырмын. Ал сен?"
+        },
+        {
+          "who": "Aida",
+          "en": "I'm walking to the shop with Dana.",
+          "kk": "Дана екеуміз дүкенге бара жатырмыз."
+        },
+        {
+          "who": "Ali",
+          "en": "Is it raining there?",
+          "kk": "Онда жаңбыр жауып тұр ма?"
+        },
+        {
+          "who": "Aida",
+          "en": "No, it isn't. The sun is shining.",
+          "kk": "Жоқ. Күн шуақ."
+        },
+        {
+          "who": "Ali",
+          "en": "Are you buying something special?",
+          "kk": "Ерекше бір нәрсе сатып аласың ба?"
+        },
+        {
+          "who": "Aida",
+          "en": "Yes, we are. We're buying a cake for Sara.",
+          "kk": "Иә. Сараға торт алғалы жатырмыз."
+        },
+        {
+          "who": "Ali",
+          "en": "Great! I'm coming to join you in ten minutes.",
+          "kk": "Тамаша! Он минутта қосылуға келемін."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Қазақша «Мен қазір сабақ оқимын» деп айтамыз, ал ағылшынша сөйлеп тұрған сәтте I study емес, ==I'm studying== дейміз. Бұл — типтік қате."
+    }
+  ],
+  "vocab": [
+    [
+      "cook",
+      "ас әзірлеу",
+      "/kʊk/"
+    ],
+    [
+      "wait",
+      "күту",
+      "/weɪt/"
+    ],
+    [
+      "talk",
+      "сөйлесу",
+      "/tɔːk/"
+    ],
+    [
+      "draw",
+      "сурет салу",
+      "/drɔː/"
+    ],
+    [
+      "run",
+      "жүгіру",
+      "/rʌn/"
+    ],
+    [
+      "swim",
+      "жүзу",
+      "/swɪm/"
+    ],
+    [
+      "laugh",
+      "күлу",
+      "/lɑːf/"
+    ],
+    [
+      "wear",
+      "киіп жүру",
+      "/weə(r)/"
+    ],
+    [
+      "shine",
+      "жарқырау, шұғылалану",
+      "/ʃaɪn/"
+    ],
+    [
+      "rain",
+      "жаңбыр жауу",
+      "/reɪn/"
+    ],
+    [
+      "at the moment",
+      "қазіргі сәтте",
+      ""
+    ],
+    [
+      "right now",
+      "дәл қазір",
+      ""
+    ],
+    [
+      "in the picture",
+      "суретте",
+      ""
+    ],
+    [
+      "on the phone",
+      "телефонда",
+      ""
+    ]
+  ],
+  "examples": [
+    [
+      "I'm talking on the phone right now.",
+      "Мен дәл қазір телефонмен сөйлесіп жатырмын."
+    ],
+    [
+      "She isn't working today. She's at home.",
+      "Ол бүгін жұмыс істемейді. Ол үйде."
+    ],
+    [
+      "What are the children doing in the picture?",
+      "Суреттегі балалар не істеп жатыр?"
+    ],
+    [
+      "Is he waiting for us at the station?",
+      "Ол бізді вокзалда күтіп тұр ма?"
+    ],
+    [
+      "They are swimming in the lake at the moment.",
+      "Олар қазір көлде жүзіп жатыр."
+    ],
+    [
+      "Look! The man is running after the bus.",
+      "Қара! Ер адам автобустың артынан жүгіріп барады."
+    ]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Be quiet! The baby ___ now.",
+      "options": [
+        "sleeps",
+        "is sleeping",
+        "sleeping",
+        "are sleeping"
+      ],
+      "answer": 1,
+      "why": "Қазір болып жатқан іс: is + sleeping. Baby — жекеше (he/she/it), сондықтан is.",
+      "topic": "Present Continuous"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "passage": "It is Saturday afternoon. Nurlan is at home. He is cooking dinner, and his sister is watching TV. Their parents are not at home. They are visiting a friend.",
+      "q": "What is Nurlan doing now?",
+      "options": [
+        "He is cooking dinner.",
+        "He is watching TV.",
+        "He is visiting a friend.",
+        "He cooks dinner every day."
+      ],
+      "answer": 0,
+      "why": "Мәтінде: «He is cooking dinner» — Нұрлан қазір кешкі ас дайындап жатыр. Теледидар көріп жатқан — оның қарындасы.",
+      "topic": "Оқу"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "What is the correct -ing form of «make»?",
+      "options": [
+        "makeing",
+        "making",
+        "makking",
+        "makeng"
+      ],
+      "answer": 1,
+      "why": "-e-мен біткен етістікте e түсіп қалады: make — making.",
+      "topic": "Емле"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "___ you watching TV at the moment?",
+      "options": [
+        "Do",
+        "Is",
+        "Are",
+        "Does"
+      ],
+      "answer": 2,
+      "why": "you-мен to be түрі are болады; сұрақта are бастауыштың алдына шығады.",
+      "topic": "Сұрақ"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "Look! Dana is ",
+      "after": " (swim) in the river.",
+      "accepted": [
+        "swimming"
+      ],
+      "why": "swim — қысқа дауысты + m, сондықтан m екі еселенеді: swimming. Алдында is тұруы керек.",
+      "topic": "Емле"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "We ",
+      "after": " watching TV now. We are reading.",
+      "accepted": [
+        "aren't",
+        "are not"
+      ],
+      "why": "Болымсыз: are not / aren't + -ing.",
+      "topic": "Болымсыз"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "What are you doing right now",
+      "why": "Wh- сұрақ: what + are + you + doing.",
+      "topic": "Сұрақ"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "She is writing an email",
+      "options": [
+        "She is writing an email",
+        "She writes an email",
+        "She is riding an email",
+        "He is writing an email"
+      ],
+      "answer": 0,
+      "why": "Дауыстап айтылған сөйлемде is writing естіледі: Present Continuous, she.",
+      "topic": "Тыңдау"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "They aren't waiting for the bus",
+      "options": [
+        "They aren't waiting for the bus",
+        "They are waiting for the bus",
+        "They weren't waiting for the bus",
+        "They aren't walking to the bus"
+      ],
+      "answer": 0,
+      "why": "aren't — болымсыз форма. Waiting пен walking дыбысталуы ұқсас, мұқият тыңда.",
+      "topic": "Тыңдау"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I'm talking on the phone at the moment.",
+      "tr": "Мен қазір телефонмен сөйлесіп жатырмын.",
+      "topic": "Қазір не істеп жатырсың?"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "She is cooking dinner in the kitchen.",
+      "tr": "Ол асүйде кешкі ас пісіріп жатыр.",
+      "topic": "Қазір не істеп жатыр?"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Қазақша тапсырма: қазір не істеп жатқаныңды және жаныңдағы бір адамның не істеп жатқанын 2 сөйлемен жаз.",
+      "any": [
+        "i am ",
+        "i'm ",
+        "he is ",
+        "she is ",
+        "he's ",
+        "she's ",
+        "they are ",
+        "they're "
+      ],
+      "model": "I'm studying English now. My brother is playing a game.",
+      "why": "I am/I'm + -ing және he/she is + -ing құрылымы қолданылуы керек.",
+      "topic": "Жазу"
+    }
+  ]
+}

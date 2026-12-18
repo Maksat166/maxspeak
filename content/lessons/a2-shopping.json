@@ -1,0 +1,410 @@
+{
+ "id": "a2-shopping",
+ "title": "Shopping and money",
+ "kk": "Сауда және ақша",
+ "minutes": 40,
+ "skills": [
+  "listening",
+  "speaking",
+  "reading",
+  "writing"
+ ],
+ "intro": "Бүгін дүкенде баға сұрауды, өлшем мен түсті таңдауды, ақша төлеуді және затты қайтаруды үйренесің.",
+ "theory": [
+  {
+   "type": "p",
+   "text": "Дүкенде ең жиі қолданатын сұрақ — бағаны сұрау. Зат жалғыз болса ==How much is...?==, көпше болса ==How much are...?== деп сұраймыз."
+  },
+  {
+   "type": "rule",
+   "title": "How much is / are...?",
+   "text": "Бір зат: ==How much is this jacket?== Көпше: ==How much are these shoes?== Жауап: ==It's 15,000 tenge.== / ==They're 20,000 tenge.=="
+  },
+  {
+   "type": "table",
+   "head": [
+    "Сан",
+    "Ағылшынша"
+   ],
+   "rows": [
+    [
+     "100",
+     "one hundred"
+    ],
+    [
+     "250",
+     "two hundred and fifty"
+    ],
+    [
+     "1,000",
+     "one thousand"
+    ],
+    [
+     "15,000",
+     "fifteen thousand"
+    ],
+    [
+     "100,000",
+     "one hundred thousand"
+    ],
+    [
+     "1,000,000",
+     "one million"
+    ]
+   ]
+  },
+  {
+   "type": "rule",
+   "title": "Өлшем, түс және киіп көру",
+   "text": "==Can I try it on?== — киіп көрсем бола ма? ==Do you have this in a larger size?== — мынау үлкенірек өлшемде бар ма? ==Do you have it in black?== — қара түсті бар ма? Өлшемдер: ==small (S), medium (M), large (L).=="
+  },
+  {
+   "type": "table",
+   "head": [
+    "Төлеу",
+    "Тіркес"
+   ],
+   "rows": [
+    [
+     "Картамен",
+     "Can I pay by card?"
+    ],
+    [
+     "Қолма-қол",
+     "I'll pay in cash."
+    ],
+    [
+     "Қайтарым ақша",
+     "Here's your change."
+    ],
+    [
+     "Чек",
+     "Can I have a receipt, please?"
+    ],
+    [
+     "Жеңілдік",
+     "Is there a discount?"
+    ]
+   ]
+  },
+  {
+   "type": "cmp",
+   "wrong": "How much cost this jacket?",
+   "right": "How much is this jacket?",
+   "why": "Қазақша «қанша тұрады?» деп етістікпен айтамыз, ал ағылшынша баға сұрағында to be (is/are) қолданылады, cost емес."
+  },
+  {
+   "type": "dialog",
+   "title": "Buying a jacket",
+   "lines": [
+    {
+     "who": "Sara",
+     "en": "Excuse me, how much is this blue jacket?",
+     "kk": "Кешіріңіз, мына көк күртке қанша тұрады?"
+    },
+    {
+     "who": "Shop assistant",
+     "en": "It's 45,000 tenge, but today there's a discount.",
+     "kk": "45 000 теңге, бірақ бүгін жеңілдік бар."
+    },
+    {
+     "who": "Sara",
+     "en": "Great. Can I try it on? I'm a medium.",
+     "kk": "Тамаша. Киіп көрсем бола ма? Менің өлшемім — М."
+    },
+    {
+     "who": "Shop assistant",
+     "en": "Of course. The fitting room is over there.",
+     "kk": "Әрине. Киім өлшейтін бөлме анау жақта."
+    },
+    {
+     "who": "Sara",
+     "en": "It's a bit small. Do you have a large?",
+     "kk": "Сәл кішілеу екен. Үлкенірек өлшемі бар ма?"
+    },
+    {
+     "who": "Shop assistant",
+     "en": "Yes, here you are. It's 36,000 tenge with the discount.",
+     "kk": "Иә, мә. Жеңілдікпен ол 36 000 теңге."
+    },
+    {
+     "who": "Sara",
+     "en": "Perfect. Can I pay by card?",
+     "kk": "Керемет. Картамен төлесем бола ма?"
+    },
+    {
+     "who": "Shop assistant",
+     "en": "Yes, of course. And here is your receipt.",
+     "kk": "Иә, әрине. Міне, чегіңіз."
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Returning an item",
+   "lines": [
+    {
+     "who": "Ali",
+     "en": "Hello. I'd like to return these shoes.",
+     "kk": "Сәлеметсіз бе. Мен мына аяқкиімді қайтарғым келеді."
+    },
+    {
+     "who": "Shop assistant",
+     "en": "Is there a problem?",
+     "kk": "Бірдеңе болды ма?"
+    },
+    {
+     "who": "Ali",
+     "en": "They're too small. Here is the receipt.",
+     "kk": "Олар тым кішкентай. Міне, чек."
+    },
+    {
+     "who": "Shop assistant",
+     "en": "No problem. I can give you your money back.",
+     "kk": "Ештеңе етпейді. Ақшаңызды қайтарып бере аламын."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "price",
+   "баға",
+   "/praɪs/"
+  ],
+  [
+   "cheap",
+   "арзан",
+   "/tʃiːp/"
+  ],
+  [
+   "expensive",
+   "қымбат",
+   "/ɪkˈspen.sɪv/"
+  ],
+  [
+   "discount",
+   "жеңілдік",
+   "/ˈdɪs.kaʊnt/"
+  ],
+  [
+   "size",
+   "өлшем",
+   "/saɪz/"
+  ],
+  [
+   "try on",
+   "киіп көру",
+   ""
+  ],
+  [
+   "fitting room",
+   "киім өлшейтін бөлме",
+   ""
+  ],
+  [
+   "receipt",
+   "чек",
+   "/rɪˈsiːt/"
+  ],
+  [
+   "change",
+   "қайтарым ақша",
+   "/tʃeɪndʒ/"
+  ],
+  [
+   "cash",
+   "қолма-қол ақша",
+   "/kæʃ/"
+  ],
+  [
+   "credit card",
+   "несие картасы",
+   "/ˈkred.ɪt kɑːd/"
+  ],
+  [
+   "tenge",
+   "теңге",
+   "/ˈten.ɡeɪ/"
+  ],
+  [
+   "return",
+   "қайтару",
+   "/rɪˈtɜːn/"
+  ],
+  [
+   "too small",
+   "тым кішкентай",
+   ""
+  ]
+ ],
+ "examples": [
+  [
+   "How much are these white sneakers?",
+   "Мына ақ кроссовкалар қанша тұрады?"
+  ],
+  [
+   "It's twenty-five thousand tenge.",
+   "Ол жиырма бес мың теңге."
+  ],
+  [
+   "Do you have this shirt in a larger size?",
+   "Мына көйлектің үлкенірек өлшемі бар ма?"
+  ],
+  [
+   "Can I pay by card or only in cash?",
+   "Картамен төлеуге бола ма, әлде тек қолма-қол ақшамен бе?"
+  ],
+  [
+   "The coat is too expensive for me.",
+   "Пальто мен үшін тым қымбат."
+  ],
+  [
+   "I'd like to return this sweater, please.",
+   "Мен мына свитерді қайтарғым келеді."
+  ]
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "How much ___ these shoes?",
+   "options": [
+    "is",
+    "are",
+    "does",
+    "cost"
+   ],
+   "answer": 1,
+   "why": "Shoes — көпше, сондықтан How much are these shoes?",
+   "topic": "How much is/are"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "Which number is 1,000,000?",
+   "options": [
+    "one hundred thousand",
+    "ten thousand",
+    "one million",
+    "one thousand"
+   ],
+   "answer": 2,
+   "why": "1,000,000 = one million. One hundred thousand = 100,000.",
+   "topic": "Numbers"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "q": "The jacket is too small. You ask:",
+   "options": [
+    "Do you have a larger size?",
+    "How much is it?",
+    "Can I have a receipt?",
+    "Is it cheap?"
+   ],
+   "answer": 0,
+   "why": "Өлшем кішкентай болса, Do you have a larger size? деп сұраймыз.",
+   "topic": "Sizes"
+  },
+  {
+   "type": "choice",
+   "skill": "reading",
+   "passage": "Aida wants a pair of black boots. They are 60,000 tenge, but there is a 20% discount this week. Aida has only 40,000 tenge in cash, so she pays by card. The shop assistant gives her the receipt.",
+   "q": "Why does Aida pay by card?",
+   "options": [
+    "The boots are free",
+    "She has only 40,000 tenge in cash",
+    "She wants a receipt",
+    "The shop has no cash"
+   ],
+   "answer": 1,
+   "why": "Мәтінде: Aida has only 40,000 tenge in cash, so she pays by card.",
+   "topic": "Reading: shopping"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "How much ",
+   "after": " this T-shirt?",
+   "accepted": [
+    "is"
+   ],
+   "why": "T-shirt — жекеше, сондықтан How much is...?",
+   "topic": "How much is"
+  },
+  {
+   "type": "fill",
+   "skill": "writing",
+   "before": "Can I ",
+   "after": " it on, please?",
+   "accepted": [
+    "try"
+   ],
+   "why": "Try on — киіп көру деген тіркесті етістік.",
+   "topic": "Try on"
+  },
+  {
+   "type": "order",
+   "skill": "writing",
+   "sentence": "Can I pay by card",
+   "why": "Can I + етістік: рұқсат сұрау. Pay by card — картамен төлеу.",
+   "topic": "Word order"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's fifteen thousand tenge",
+   "options": [
+    "It's fifteen thousand tenge",
+    "It's fifty thousand tenge",
+    "It's fifteen hundred tenge",
+    "It's fourteen thousand tenge"
+   ],
+   "answer": 0,
+   "why": "Fifteen (15) пен fifty (50) сөздерінің айырмасы: fifTEEN екпіні соңында.",
+   "topic": "Listening: prices"
+  },
+  {
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you have this in black",
+   "options": [
+    "Do you have this in black",
+    "Do you have this in blue",
+    "Do you have this in back",
+    "Do you have these in black"
+   ],
+   "answer": 0,
+   "why": "Black (қара), blue (көк), back (арты) — дыбыстары ұқсас сөздер.",
+   "topic": "Listening: colours"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "How much are these shoes?",
+   "tr": "Бұл аяқкиім қанша тұрады?",
+   "topic": "Speaking: prices"
+  },
+  {
+   "type": "speak",
+   "skill": "speaking",
+   "text": "Can I pay by card, please?",
+   "tr": "Картамен төлесем бола ма?",
+   "topic": "Speaking: paying"
+  },
+  {
+   "type": "write",
+   "skill": "writing",
+   "prompt": "Дүкенде сатушыдан киімнің бағасы мен өлшемі туралы 2 сұрақ жаз (How much...? Do you have...?).",
+   "any": [
+    "how much",
+    "do you have",
+    "can i try"
+   ],
+   "model": "How much is this shirt? Do you have it in a larger size?",
+   "why": "Баға сұрау үшін How much is/are, ал өлшем мен түс үшін Do you have...?",
+   "topic": "Writing: shop questions"
+  }
+ ]
+}

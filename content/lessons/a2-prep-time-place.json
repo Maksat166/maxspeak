@@ -1,0 +1,65 @@
+{
+  "id": "a2-prep-time-place",
+  "title": "Prepositions of time and place",
+  "kk": "Уақыт және орын предлогтары: at, on, in",
+  "minutes": 40,
+  "skills": ["listening", "speaking", "reading", "writing"],
+  "intro": "Бүгін уақыт пен орынды білдіретін at, on, in предлогтарын дұрыс таңдауды үйренесің: «сағат жетіде», «дүйсенбіде», «Алматыда».",
+  "theory": [
+    {"type": "p", "text": "Қазақ тілінде уақыт пен орын жалғаулармен беріледі: «жетіде», «дүйсенбіде», «Алматыда». Ағылшынша бұл жерде үш кішкентай сөз тұрады: at, on, in. Таңдау уақыттың немесе орынның түріне байланысты."},
+    {"type": "table", "head": ["Предлог", "Уақытта", "Мысал"], "rows": [["at", "сағат, түс, түн, демалыс", "at 7:30, at noon, at night, at the weekend"], ["on", "күн, күн-ай (дата)", "on Monday, on 5 May, on Friday evening"], ["in", "ай, жыл, жыл мезгілі, тәулік бөлігі", "in July, in 2025, in winter, in the morning"]]},
+    {"type": "table", "head": ["Предлог", "Орында", "Мысал"], "rows": [["in", "қала, ел, бөлме, жабық кеңістік", "in Almaty, in Kazakhstan, in the kitchen"], ["on", "бет, көше, қабат", "on the table, on Abay Street, on the second floor"], ["at", "нақты нүкте, қызмет орны", "at the station, at home, at work, at school"]]},
+    {"type": "rule", "title": "from … to, until, for, since", "text": "==from nine to five== — тоғыздан беске дейін. ==until Friday== — жұмаға дейін. ==for two weeks== — екі апта бойы. ==since 2020== — 2020 жылдан бері. Мысалы: ==I work from Monday to Friday.== ==I live in Astana since 2020== емес, ==I have lived== (бұл туралы кейін), әзірге since-ті қарапайым күйде жаттап ал."},
+    {"type": "cmp", "wrong": "I have a meeting in Monday.", "right": "I have a meeting on Monday.", "why": "Апта күндерімен on қолданылады: on Monday, on Friday. In — ай мен жылдарға арналған."},
+    {"type": "cmp", "wrong": "I get up at the morning.", "right": "I get up in the morning.", "why": "Тәулік бөлігімен in қолданылады: in the morning, in the afternoon, in the evening. Тек at night және at noon ерекшелік."},
+    {"type": "dialog", "title": "Making an appointment", "lines": [
+      {"who": "Receptionist", "en": "Good morning, City Dental Clinic.", "kk": "Қайырлы таң, City Dental Clinic."},
+      {"who": "Dana", "en": "Hello. Can I make an appointment, please?", "kk": "Сәлеметсіз бе. Қабылдауға жазылуға бола ма?"},
+      {"who": "Receptionist", "en": "Of course. Is Tuesday possible?", "kk": "Әрине. Сейсенбі қолайлы ма?"},
+      {"who": "Dana", "en": "No, I work until five on Tuesdays. Can I come on Wednesday?", "kk": "Жоқ, мен сейсенбіде беске дейін жұмыс істеймін. Сәрсенбіде келсем бола ма?"},
+      {"who": "Receptionist", "en": "Yes. We have a free time at ten in the morning.", "kk": "Иә. Таңертең сағат онда бос уақыт бар."},
+      {"who": "Dana", "en": "Perfect. Where is your clinic exactly?", "kk": "Тамаша. Клиникаңыз дәл қайда орналасқан?"},
+      {"who": "Receptionist", "en": "It's on Abay Street, next to the bus station. We are open at the weekend too, but only on Saturday.", "kk": "Абай көшесінде, автобус бекетінің жанында. Демалыс күндері де ашықпыз, бірақ тек сенбіде."},
+      {"who": "Dana", "en": "Thank you. See you on Wednesday!", "kk": "Рахмет. Сәрсенбіде кездескенше!"}
+    ]},
+    {"type": "tip", "text": "Қазақша «таңертең» деп бір сөзбен айтамыз, сондықтан ағылшынша ==at the morning== дегенге бейімбіз. Есіңде болсын: ==in the morning==, бірақ ==at night== және ==on Monday morning== (нақты күн болса — on)."}
+  ],
+  "vocab": [
+    ["month", "ай", "/mʌnθ/"],
+    ["season", "жыл мезгілі", "/ˈsiː.zən/"],
+    ["date", "күні, дата", "/deɪt/"],
+    ["appointment", "қабылдауға жазылу, кездесу", "/əˈpɔɪnt.mənt/"],
+    ["noon", "түс (сағат 12)", "/nuːn/"],
+    ["weekend", "демалыс күндері", "/ˌwiːkˈend/"],
+    ["station", "бекет, вокзал", "/ˈsteɪ.ʃən/"],
+    ["street", "көше", "/striːt/"],
+    ["bank", "банк", "/bæŋk/"],
+    ["pharmacy", "дәріхана", "/ˈfɑː.mə.si/"],
+    ["library", "кітапхана", "/ˈlaɪ.brər.i/"],
+    ["post office", "пошта", ""],
+    ["until", "дейін", "/ənˈtɪl/"],
+    ["since", "бері", "/sɪns/"]
+  ],
+  "examples": [
+    ["My birthday is on 12 October, in autumn.", "Менің туған күнім күзде, 12 қазанда."],
+    ["The shops open at nine and close at eight in the evening.", "Дүкендер тоғызда ашылып, кешкі сегізде жабылады."],
+    ["We often go to the mountains in winter.", "Біз қыста жиі тауға барамыз."],
+    ["There is a pharmacy on the corner, next to the bank.", "Бұрышта банктің жанында дәріхана бар."],
+    ["She is at the library until six o'clock.", "Ол кітапханада сағат алтыға дейін болады."],
+    ["I was born in Shymkent in 2001.", "Мен 2001 жылы Шымкентте туғанмын."]
+  ],
+  "exercises": [
+    {"type": "choice", "skill": "reading", "q": "My birthday is ___ March.", "options": ["in", "on", "at", "by"], "answer": 0, "why": "Айлармен in қолданылады: in March, in July.", "topic": "Уақыт: in"},
+    {"type": "choice", "skill": "reading", "q": "The film starts ___ half past seven.", "options": ["in", "on", "at", "for"], "answer": 2, "why": "Нақты сағатпен at қолданылады: at half past seven.", "topic": "Уақыт: at"},
+    {"type": "choice", "skill": "reading", "q": "Let's meet ___ Saturday morning.", "options": ["in", "at", "for", "on"], "answer": 3, "why": "Нақты күнмен (Saturday morning) on қолданылады, in емес.", "topic": "Уақыт: on"},
+    {"type": "choice", "skill": "reading", "q": "When is Ali's holiday?", "options": ["In August", "In December", "On Fridays", "At the weekend"], "answer": 0, "why": "Мәтінде: His holiday is in August.", "topic": "Оқу", "passage": "Ali works in an office in Astana. He starts work at nine o'clock and finishes at six. On Fridays he leaves at four. At the weekend he likes to go to the lake. His holiday is in August, and he is staying at the lake until the end of the month."},
+    {"type": "fill", "skill": "writing", "before": "We have English lessons ", "after": " Monday and Thursday.", "accepted": ["on"], "why": "Апта күндерімен on қолданылады: on Monday.", "topic": "Уақыт: on"},
+    {"type": "fill", "skill": "writing", "before": "My sister lives ", "after": " Shymkent, but she works in Almaty.", "accepted": ["in"], "why": "Қалалармен in қолданылады: in Shymkent, in Almaty.", "topic": "Орын: in"},
+    {"type": "order", "skill": "writing", "sentence": "The bank closes at five o'clock", "why": "at + нақты сағат: at five o'clock.", "topic": "Сөйлем құру"},
+    {"type": "listen", "skill": "listening", "text": "I get up at seven in the morning", "options": ["I get up at seven in the morning", "I get up at seven on the morning", "I get up at eleven in the morning", "I get up at seven in the evening"], "answer": 0, "why": "at seven in the morning: сағатпен at, тәулік бөлігімен in. Seven пен eleven, morning мен evening-ті ажырат.", "topic": "Тыңдау"},
+    {"type": "listen", "skill": "listening", "text": "The meeting is on Friday at noon", "options": ["The meeting is on Friday at noon", "The meeting is on Monday at noon", "The meeting is on Friday at nine", "The meeting is in Friday at noon"], "answer": 0, "why": "on Friday (күн) және at noon (түс). Басқа нұсқаларда күн, уақыт немесе предлог басқа.", "topic": "Тыңдау"},
+    {"type": "speak", "skill": "speaking", "text": "My birthday is in April.", "tr": "Менің туған күнім сәуірде.", "topic": "Уақыт"},
+    {"type": "speak", "skill": "speaking", "text": "The lesson starts at nine and finishes at ten.", "tr": "Сабақ тоғызда басталып, онда аяқталады.", "topic": "Уақыт"},
+    {"type": "write", "skill": "writing", "prompt": "Қазақша тапсырма: бір күндегі жоспарыңды 2-3 сөйлемге жаз: қайда, қай уақытта, қай күні. at, on, in қолдан.", "any": ["at ", "on ", "in "], "model": "I go to work at eight in the morning. On Saturday I am at home. In summer I travel.", "why": "Уақытпен және орынмен at, on, in дұрыс қолданылуы керек.", "topic": "Жазу"}
+  ]
+}

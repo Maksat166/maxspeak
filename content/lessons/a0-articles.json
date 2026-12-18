@@ -1,0 +1,204 @@
+{
+  "id": "a0-articles",
+  "title": "Articles: a / an / the",
+  "kk": "Артикльдер: a / an / the",
+  "minutes": 40,
+  "skills": ["reading", "listening", "speaking", "writing"],
+  "intro": "Бүгін a, an және the артикльдерін қашан қою керегін үйренесің. Қазақ тілінде артикль жоқ, сондықтан бұл тақырыпқа ерекше назар аудар.",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Қазақ тілінде артикль жоқ. Ал ағылшынша бір затты айтқанда әдетте ==a== немесе ==an== қойылады: ==a book==. Бұл қазақшадағы «бір» сөзіне ұқсайды: «бір кітап». Қазақша «бір» көбіне түсіп қалады, ал ағылшынша a/an-ды түсіруге болмайды."
+    },
+    {
+      "type": "rule",
+      "title": "a немесе an: әріпке емес, дыбысқа қара",
+      "text": "Сөз дауысты дыбыстан басталса — ==an==: ==an apple==, ==an egg==. Дауыссыз дыбыстан басталса — ==a==: ==a book==, ==a key==. Басты нәрсе — сөздің жазылуы емес, естілуі."
+    },
+    {
+      "type": "table",
+      "head": ["Сөз", "Артикль", "Неге?"],
+      "rows": [
+        ["apple", "an", "a-дан басталады, дауысты дыбыс /æ/"],
+        ["egg", "an", "e-ден басталады, дауысты дыбыс /e/"],
+        ["umbrella", "an", "u дыбысы /ʌ/ — дауысты"],
+        ["hour", "an", "h айтылмайды: /aʊər/, дауысты дыбыс"],
+        ["university", "a", "бастапқы дыбыс /juː/ — дауыссыз (қазақша «ю»)"],
+        ["phone", "a", "бастапқы дыбыс /f/ — дауыссыз"]
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Бірінші рет — a/an, екінші рет — the",
+      "text": "Затты алғаш рет айтсақ — ==a/an==. Сол затты қайта айтсақ немесе тыңдаушы қай зат екенін білсе — ==the==: ==This is a bag. The bag is old.== The қазақшадағы «сол» сөзіне жуық."
+    },
+    {
+      "type": "rule",
+      "title": "Артикль қойылмайтын жерлер",
+      "text": "Көпше түрде a/an қойылмайды: ==They are books.== Адамның есімінің алдында да артикль жоқ: ==Ali is here.== Ал мамандық жекеше болса, a/an керек: ==I am a teacher.== ==He is an engineer.=="
+    },
+    {
+      "type": "cmp",
+      "wrong": "I am student.",
+      "right": "I am a student.",
+      "why": "Қазақша «Мен студентпін» дейміз, «бір» сөзі айтылмайды. Ағылшынша жекеше есімнің алдында a/an міндетті."
+    },
+    {
+      "type": "cmp",
+      "wrong": "She is a engineer.",
+      "right": "She is an engineer.",
+      "why": "Engineer дауысты дыбыс /e/-ден басталады, сондықтан an қойылады."
+    },
+    {
+      "type": "cmp",
+      "wrong": "They are a students.",
+      "right": "They are students.",
+      "why": "Students — көпше түр. Көпше түрдің алдына a/an қойылмайды."
+    },
+    {
+      "type": "dialog",
+      "title": "An umbrella and a phone",
+      "lines": [
+        {"who": "Ali", "en": "Look, Aida. It is an umbrella.", "kk": "Қара, Айда. Бұл — қолшатыр."},
+        {"who": "Aida", "en": "Is the umbrella new?", "kk": "Қолшатыр жаңа ма?"},
+        {"who": "Ali", "en": "No, it is an old umbrella.", "kk": "Жоқ, ол — ескі қолшатыр."},
+        {"who": "Aida", "en": "And what is this?", "kk": "Ал бұл не?"},
+        {"who": "Ali", "en": "It is a phone. The phone is new.", "kk": "Бұл — телефон. Телефон жаңа."},
+        {"who": "Aida", "en": "Oh, it is a good phone!", "kk": "О, бұл — жақсы телефон!"}
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Қазақша «Мен дәрігермін» дейміз, артикль керек емес. Ағылшынша I am a doctor деп a-ны міндетті түрде қой: артиклді ұмыту — қазақ тілді оқушылардың ең жиі қатесі. Сөзді жазылуына емес, дыбысына қарап таңда: an hour, a university."
+    }
+  ],
+  "vocab": [
+    ["bag", "сөмке", "/bæɡ/"],
+    ["pen", "қалам", "/pen/"],
+    ["phone", "телефон", "/fəʊn/"],
+    ["key", "кілт", "/kiː/"],
+    ["umbrella", "қолшатыр", "/ʌmˈbrel.ə/"],
+    ["chair", "орындық", "/tʃeər/"],
+    ["window", "терезе", "/ˈwɪn.dəʊ/"],
+    ["door", "есік", "/dɔː/"],
+    ["orange", "апельсин", "/ˈɒr.ɪndʒ/"],
+    ["egg", "жұмыртқа", "/eɡ/"],
+    ["hour", "сағат (уақыт өлшемі)", "/ˈaʊər/"],
+    ["university", "университет", "/ˌjuː.nɪˈvɜː.sɪ.ti/"],
+    ["apple", "алма", "/ˈæp.əl/"],
+    ["book", "кітап", "/bʊk/"]
+  ],
+  "examples": [
+    ["This is a pen.", "Бұл — қалам."],
+    ["It is an orange.", "Бұл — апельсин."],
+    ["The door is open.", "Есік ашық."],
+    ["I am a student.", "Мен — студентпін."],
+    ["He is an engineer.", "Ол — инженер."],
+    ["It is a university.", "Бұл — университет."]
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "This is ___ umbrella.",
+      "options": ["a", "the", "an", "no article"],
+      "answer": 2,
+      "why": "Umbrella дауысты дыбыс /ʌ/-ден басталады, сондықтан an қойылады.",
+      "topic": "a / an"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "She is ___ university student.",
+      "options": ["an", "a", "the", "no article"],
+      "answer": 1,
+      "why": "University /juː/ дыбысынан басталады, бұл дауыссыз дыбыс. U әрпі дауысты болса да, дыбысы дауыссыз, сондықтан a.",
+      "topic": "a / an"
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Why is it \"The office\" in the last sentence?",
+      "options": ["We already know which office.", "The office is new in the text.", "The word is plural.", "The word is a name."],
+      "answer": 0,
+      "why": "Office сөзі алдыңғы сөйлемде an office деп бірінші рет айтылды. Қайта айтқанда the қойылады.",
+      "topic": "Reading",
+      "passage": "Nurlan is an engineer. He is in an office in Astana. The office is big."
+    },
+    {
+      "type": "choice",
+      "skill": "reading",
+      "q": "Wait here for ___ hour.",
+      "options": ["a", "an", "the", "no article"],
+      "answer": 1,
+      "why": "Hour сөзіндегі h айтылмайды, сөз /aʊ/ дауысты дыбысынан басталады, сондықтан an hour.",
+      "topic": "a / an"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "Ali is ",
+      "after": " engineer.",
+      "accepted": ["an"],
+      "why": "Engineer дауысты дыбыстан басталады: an engineer.",
+      "topic": "a / an"
+    },
+    {
+      "type": "fill",
+      "skill": "writing",
+      "before": "This is a pen. ",
+      "after": " pen is new.",
+      "accepted": ["the"],
+      "why": "Қалам туралы екінші рет айтылып тұр, қай қалам екені белгілі, сондықтан the.",
+      "topic": "the"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "sentence": "He is an engineer",
+      "why": "Бастауыш (he), is, содан кейін an engineer. Мамандықтың алдында an қойылады, себебі engineer дауыстыдан басталады.",
+      "topic": "Word order"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "It is an orange",
+      "options": ["It is a orange", "It is the orange", "It is an orange", "It is an old orange"],
+      "answer": 2,
+      "why": "Дұрыс сөйлем — It is an orange. Дауысты дыбыстан басталатын orange алдында an қойылады.",
+      "topic": "a / an"
+    },
+    {
+      "type": "listen",
+      "skill": "listening",
+      "text": "The bag is old",
+      "options": ["A bag is old", "The bag is old", "The bags are old", "The bag is cold"],
+      "answer": 1,
+      "why": "The bag is old — «сөмке ескі». The мен a-ны, bag пен bags-ты, old пен cold-ты мұқият ажырат.",
+      "topic": "the"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I am a student.",
+      "tr": "Мен — студентпін.",
+      "topic": "a / an"
+    },
+    {
+      "type": "speak",
+      "skill": "speaking",
+      "text": "It is an old umbrella.",
+      "tr": "Бұл — ескі қолшатыр.",
+      "topic": "an"
+    },
+    {
+      "type": "write",
+      "skill": "writing",
+      "prompt": "Екі сөйлем жаз: бірінші сөйлемде өзің немесе досың туралы (мамандығы), екіншісінде бір зат туралы айт. a немесе an қолдан. Мысалы: I am a student. It is a bag.",
+      "any": ["am a ", "am an ", "'m a ", "'m an ", "is a ", "is an "],
+      "model": "I am a student. It is an old bag.",
+      "why": "Жекеше есімнің алдында a/an қойылады: a student, an old bag.",
+      "topic": "a / an"
+    }
+  ]
+}

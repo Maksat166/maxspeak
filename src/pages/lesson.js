@@ -9,12 +9,13 @@ import { on, onInput, navigate, rerender, toast } from '../core/ui.js';
 import { askLater } from './ai-teacher.js';
 
 const L = { id: null, tab: 'video', playing: false, quiz: null };
-const TABS = [
+const ALL_TABS = [
   ['video', 'Видео', 'play'],
   ['theory', 'Теория', 'bookopen'],
   ['vocab', 'Сөздік', 'list'],
   ['practice', 'Жаттығу', 'target'],
 ];
+let TABS = ALL_TABS;
 
 // ---------- quiz engine ----------
 function initCur(ex) {
@@ -127,6 +128,8 @@ const block = (b) => {
   if (b.type === 'tip') return `<div class="tip">${icon('bulb', 18)}<p>${md(b.text)}</p></div>`;
   if (b.type === 'table') return `<div class="tbl-wrap"><table class="tbl"><thead><tr>${b.head.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   if (b.type === 'letters') return `<div class="letters">${b.items.map((x) => `<button class="letter" data-act="say" data-say="${x}" aria-label="${x}"><b>${x}</b><span>${x.toLowerCase()}</span></button>`).join('')}</div><p class="muted small">Әріпті басып, дыбысталуын тыңда.</p>`;
+  if (b.type === 'cmp') return `<div class="cmp"><div class="cmp-no">${icon('x', 16)}<span>${esc(b.wrong)}</span></div><div class="cmp-yes">${icon('check', 16)}<span>${esc(b.right)}</span></div>${b.why ? `<p class="muted small">${md(b.why)}</p>` : ''}</div>`;
+  if (b.type === 'dialog') return `<div class="dlg">${b.title ? `<h4>${esc(b.title)}</h4>` : ''}${b.lines.map((x) => `<div class="dlg-line"><button class="icon-btn" data-act="say" data-say="${esc(x.en)}" aria-label="Тыңдау">${icon('volume', 16)}</button><div><b>${esc(x.who)}:</b> ${esc(x.en)}<span class="muted small">${esc(x.kk)}</span></div></div>`).join('')}</div>`;
   return '';
 };
 
@@ -165,8 +168,9 @@ export const lesson = {
   view(params, query) {
     const l = lessonById(params.id);
     if (!l) return shell('courses', empty('search', 'Сабақ табылмады', 'Бұл сабақ жоқ немесе жойылған.', `<a class="btn primary" href="#/courses">Курстарға оралу</a>`));
+    TABS = l.video ? ALL_TABS : ALL_TABS.filter((t) => t[0] !== 'video');
     if (L.id !== l.id) {
-      Object.assign(L, { id: l.id, tab: TABS.some((t) => t[0] === query.tab) ? query.tab : 'video', playing: false, quiz: null });
+      Object.assign(L, { id: l.id, tab: TABS.some((t) => t[0] === query.tab) ? query.tab : TABS[0][0], playing: false, quiz: null });
     }
     const u = store.user;
     const done = !!u.progress.completed[l.id];
@@ -176,12 +180,12 @@ export const lesson = {
     const fl = u.progress.flags[l.id] || {};
     const mod = MODULES.find((m) => m.id === l.module);
     const steps = [
-      ['Видео көрілді', fl.video],
+      ...(l.video ? [['Видео көрілді', fl.video]] : []),
       ['Теория оқылды', fl.theory],
       ['Сөздік қаралды', fl.vocab],
       ['Жаттығу орындалды', !!u.progress.quiz[l.id]],
     ];
-    const pct = Math.round((steps.filter((s) => s[1]).length / 4) * 100);
+    const pct = Math.round((steps.filter((s) => s[1]).length / steps.length) * 100);
     const body = html`
       <div class="crumbs"><a href="#/courses">${icon('back', 16)}Курстар</a><span>/</span><span>${l.level}</span><span>/</span><span>${mod?.title}</span></div>
       <div class="lesson-head">
