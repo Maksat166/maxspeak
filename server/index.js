@@ -47,7 +47,9 @@ async function whoIs(req) {
       if (r.ok) return { key: 'u:' + (await r.json()).id, max: DAILY };
     } catch {}
   }
-  return { key: 'ip:' + (req.socket.remoteAddress || '?'), max: DAILY_ANON };
+  // Behind Render's proxy the real client IP is the first X-Forwarded-For entry
+  const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim() || req.socket.remoteAddress || '?';
+  return { key: 'ip:' + ip, max: DAILY_ANON };
 }
 
 async function ask(body) {
