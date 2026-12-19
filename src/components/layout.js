@@ -11,6 +11,7 @@ const NAV = [
   { key: 'dashboard', path: '/dashboard', icon: 'home', label: 'Басты бет', short: 'Басты' },
   { key: 'courses', path: '/courses', icon: 'book', label: 'Курстар', short: 'Курстар' },
   { key: 'practice', path: '/practice', icon: 'target', label: 'Практика', short: 'Практика' },
+  { key: 'essay', path: '/essay', icon: 'pen', label: 'Эссе дәптері', short: 'Эссе' },
   { key: 'ai', path: '/ai', icon: 'bot', label: 'AI мұғалім', short: 'AI' },
   { key: 'planner', path: '/planner', icon: 'calendar', label: 'Оқу жоспары', short: 'Жоспар' },
   { key: 'progress', path: '/progress', icon: 'chart', label: 'Прогресс', short: 'Прогресс' },

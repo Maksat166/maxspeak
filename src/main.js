@@ -9,6 +9,7 @@ import { dashboard } from './pages/dashboard.js';
 import { courses } from './pages/courses.js';
 import { lesson } from './pages/lesson.js';
 import { practice } from './pages/practice.js';
+import { essay } from './pages/essay.js';
 import { aiTeacher } from './pages/ai-teacher.js';
 import { planner } from './pages/planner.js';
 import { progress } from './pages/progress.js';
@@ -29,6 +30,7 @@ const ROUTES = [
   ['/courses', courses, 'auth'],
   ['/lesson/:id', lesson, 'auth'],
   ['/practice', practice, 'auth'],
+  ['/essay', essay, 'auth'],
   ['/ai', aiTeacher, 'auth'],
   ['/planner', planner, 'auth'],
   ['/progress', progress, 'auth'],
